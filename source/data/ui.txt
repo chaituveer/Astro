@@ -1,0 +1,76 @@
+home|Hi! I am Astro. Tap the big yellow button, and let us start today's adventure!
+homedone|You finished today's adventure! Now you can play anything you like.
+locked|Let us do today's adventure first. Then this will open!
+games|Pick a game!
+stories|Pick a story. I will read it to you!
+explore|Where shall we go?
+album|Here are your stickers. Put them in the picture!
+friends|These are the sound friends. Tap one to say hello!
+voicetest|Hello! I am Astro. I can not wait to play with you!
+earson|I need my ears on, so I can hear you. Please ask a grown-up to help.
+earsoff|My ears are off. Say it out loud, and then tap the hand.
+nothear|I did not hear you. Try one more time, nice and loud.
+yourturn|Your turn!
+withme|Say it with me.
+munch|Your friend is hungry! Say the word, and feed your friend.
+bubbles|Pop the bubbles! Tap one, and say the word three times.
+rocket|Say each word to give the rocket more power!
+hop|Help your friend cross the river. Say the word, and your friend will hop!
+torch|It is very dark in here! Move the light to find a picture. Then say what it is.
+egg|Something is in the egg! Say the word again and again, to crack it open.
+pairs|Turn over two cards, and say what you see. Can you find all of the pairs?
+race|Let us race to the moon! Roll the dice, and say the word that many times.
+train|Say each word to put it on the train. Then the train can go!
+web|Silky the spider is making a web. Say the word to help her spin.
+which|Listen! Which one did I say?
+silly|Did I say it right? Or was it silly?
+sort|Listen for your friend's sound. Is it in this word?
+machine|Spin the silly machine! Then say the silly sentence.
+echo|This is Echo Cave. Say something, and hear your voice come back!
+volcano|Use the right size voice for each place. Not too soft, and not too loud.
+turtle|Slide slowly, and talk slowly, like a turtle.
+letters|Pick a letter, and let us hear it!
+riddles|I have a riddle for you. What am I?
+jokes|I will knock on the door. You say, who is there?
+knock|Knock, knock!
+whothere|Now you say, who is there?
+talk|Look at the picture, and listen to my question. Then tap the answer.
+mouth|Look at the picture of the mouth. Then make your mouth look the same.
+phrase|Now let us say a little bit more.
+sentence|Listen to the sentence. Then you say it.
+sound|Listen to the sound. Then you make it.
+remember|Can you remember the story?
+theend|The end!
+present|You did it! Pick a present.
+sticker|A new sticker! Where will you put it?
+checkin|Grown-ups, how did it sound today?
+bye|That is enough for today. Well done! See you tomorrow!
+break|Time for a rest. Have a drink, have a stretch, and come back later.
+levelup|You are ready for something harder. Here we go!
+grow|Look! Your friend is growing!
+win|We made it! What a team!
+memory|Now say all of them, one after another!
+listen|Listen.
+again|Have another go.
+nearly|Good listening! Try the other one.
+together|Let us look together.
+softly|A little bit softer.
+louder|A little bit louder.
+justright|That was just right!
+shh|Shh! Not a sound.
+slower|Nice and slow.
+smooth|That was so smooth!
+p1|Great talking!
+p2|You did it!
+p3|Hooray!
+p4|I heard you!
+p5|Super trying!
+p6|Wow, listen to you!
+p7|Keep going!
+p8|Good for you!
+p9|What a voice!
+p10|You are working so hard!
+p11|Yes!
+p12|High five!
+p13|That was fun! One more?
+p14|Your friend loved that!

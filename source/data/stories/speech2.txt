@@ -1,0 +1,276 @@
+# g | The Ghost in Goat's Garden | say:g | ghost
+~ garden: goat@36*1.4 grapes@62 grapes@74 grapes@86 sun@16,64
+Goat had a good garden. She had a golden gate, and green grass, and the biggest grapes in the galaxy. Every night, she gave them a gentle pat. [w:"Good night, grapes,"] said Goat. [w:"Grow, grow, grow!"]
+> Grow, grapes, go and grow!
+~ garden: goat@36*1.4 red-exclamation-mark@50,54*.8 leaf-fluttering-in-wind@74
+But one morning, some of the grapes had gone! There was just a green stalk, and a great big gap. [w:"Good gracious!"] said Goat. [w:"Who has been in my garden?"]
+> Who got my grapes?
+~ garden +night: goat@20*1.2 goose@36*1.2 flashlight@48*.7 grapes@76 grapes@88
+That night, Goat hid by the gate. She got her friend Goose to help her guard. [m:"If I see a grape grabber,"] said Goose, [m:"I will give him such a honk!"] They waited. The garden got dark. The garden got cold.
+~ garden +night: ghost@70,6*1.6 goose@22*1.1 goat@10*1.1 grapes@88*.8
+Then something big and {grey|gray} began to glide over the grass. It had no legs. It had two great big gaping eyes. It went, goooo! [m:"It is a gug... a gug... a ghost!"] said Goose. And he got in the {bin|trash can}.
+> Go, go, go away, ghost!
+~ garden +night: ghost@50,6*1.6 grapes@72,14*.7 goat@16*1.2 wastebasket@30*1.1
+The ghost got hold of the grapes. Gobble, gobble, gulp! A ghost that likes grapes? Goat had never heard of that. [w:"Hmm,"] said Goat. [w:"Ghosts do not get hungry. I am going to get to the bottom of this."]
+~ garden +night: goat@24*1.3 rope=knot@50 toolbox@64 garlic@76 goggles@88
+The next night, Goat got ready. She got some string. She got a gong. She got a big bag of garlic, just in case, and she got Goose out of the {bin|trash can}. [m:"I am going to be so good at this,"] said Goose.
+> Get ready! Get set! Go!
+~ garden +night: ghost@56,4*1.6 goose@24*1.1 goat@40*1.2 dashing-away@74,20 red-exclamation-mark@60,64*.7
+Goooo! Here came the ghost. Goat tugged the string. The ghost tripped on a gourd. Goose hit the gong. Gonnnng! The ghost gave a giant yell, and it began to run around in circles.
+~ garden: gorilla@52*1.6 cloth=ghost@80*.8 goat@20*1.2 goose@34*1
+The ghost ran into the washing line. Its sheet got stuck on a peg. Off it came! And under the sheet was not a ghost. It was a gigantic, embarrassed gorilla, with grape juice all down his front.
+> You are not a ghost!
+~ garden: gorilla@56*1.6 goat@24*1.3 red-heart@40,50*.6 grapes@84*.8
+[b:"I am so sorry,"] said Gorilla. [b:"I get so hungry at night. But I am big, and I look grumpy. I thought that if I asked, you would tell me to go."] Goat looked at Goose. Goose looked at his feet.
+~ garden: gorilla@60*1.5 goat@28*1.3 goose@44*1 grapes@78 grapes@88 bucket@14*.9
+[w:"I would have given you some,"] said Goat. [w:"You only had to ask. But my garden is a lot of digging for one goat..."] Now Gorilla digs, Goat waters, and Goose guards the gate. And at six every night, there are grapes for the whole gang.
+> Good gorilla! Good grapes!
+? What was going missing? | grapes | egg | gate=door
+? Where did Goose hide? | wastebasket | tree=deciduous-tree | bed
+? Who was under the sheet? | gorilla | ghost | tiger
+
+# ng | The King Who Kept On Singing | say:ng | king
+~ castle: person-with-crown@44*1.5 musical-notes@66,50 musical-note@26,52
+There was once a king who loved singing. He was singing in the morning. He was singing in the evening. He was singing in the bath, and he was singing with his mouth full of pudding.
+> Ding, dong, sing a song!
+~ town +night: person-with-crown@34*1.3 musical-notes@50,56 house@78*1.8 zzz@80,64*.7 angry-face@92,40*.7
+The thing is, the king was not good at singing. His singing was wrong. It was long, and it was wrong. All along the street, people were sleeping with their pillows on their ears.
+> Ding, dong, sing a song!
+~ town: person-with-crown@20*1.2 man@48*1.3 grandma@64*1.3 cook@80*1.3
+One morning, the people went marching up to the king. [m:"King, we can't go on,"] said a young man. [m:"My baby is not sleeping."] [w:"My hens are not laying,"] said the cook. [o:"My ears are ringing!"] said a granny.
+~ castle: person-with-crown@50*1.5 broken=crying-face@66,54*.7
+The king stopped singing. His chin was trembling. [m:"Nothing,"] he said, in a tiny voice. [m:"I will sing nothing. Not one thing. From now on, I am only going to be... thinking."] He went in, and he shut the long door.
+~ town: house@20*1.7 house@50*1.7 house@80*1.7 speech=zipper-mouth-face@50,60*.8
+What a quiet spring it was! No singing in the morning. No singing in the evening. At first, it was amazing. People were resting. Hens were laying. But by and by, something was missing.
+~ town: man@24*1.3 grandma@46*1.3 cook@68*1.3 red-question-mark@84,46*.8
+[m:"I keep listening for him,"] said the young man. [w:"I keep burning things,"] said the cook. [w:"I used to know that the eggs were done when he got to the ding dong."] [o:"My ears feel lonely,"] said the granny.
+> Something is missing!
+~ castle: person-with-crown@50*1.4 musical-instrument=yarn@72*.8 yawning-face@30,52*.7
+And the king? He tried painting. He tried skipping. He tried knitting a very long string. But nothing was as much fun as singing. He was sitting by the window, looking at nothing, when he heard something. Ding.
+~ town +night: man@20*1.2 grandma@36*1.2 cook@52*1.2 bell@68*1 drum@82*1 musical-notes@44,60
+Ding, dong! The whole town was standing outside. They were banging pans. They were ringing bells. And they were all singing his song! It was long, and it was wrong, and it was the most amazing thing he had ever heard.
+> Ding, dong, sing a song!
+~ town +night: person-with-crown@50*1.5 man@20*1.2 grandma@34*1.2 cook@70*1.2 musical-notes@60,64
+The king went running down the steps in his {dressing gown|nightgown}. He was laughing, and he was crying. And then he was singing. Everyone was singing! Even the hens were joining in.
+~ town: calendar@26*1 person-with-crown@54*1.4 confetti-ball@78 musical-note@66,56
+So this is the thing they agreed. No singing in the morning, when babies are sleeping. But every evening, when the bell goes ding, everyone comes out and sings along with the king. And the pudding part? He is still working on not doing that.
+> Everyone, sing along!
+? What did the king love doing? | singing=musical-notes | sleeping=sleeping-face | running=person-running
+? Who was not sleeping? | baby | hen=chicken | king=person-with-crown
+? What did the king try knitting? | string=yarn | hat=top-hat | glove=gloves
+
+# f | Elephant's Lost Laugh | say:f | elephant
+~ field: elephant@50*1.8 crying-face@74,54*.8
+Elephant had a famous laugh. It began in his feet, it rumbled up through his front, and it blew leaves off the roof. But on Friday, when Fox told him a funny joke, nothing came out. Just a soft little puff.
+> Find the laugh! Find the laugh!
+~ field: fox@28*1 elephant@66*1.8 feather@48,30*.7
+[m:"You have lost your laugh!"] said Fox. [m:"Fear not, my friend. I am a fantastic finder of things."] He looked in Elephant's left ear. He found a feather, a fork, and a fly. [s:"Shut the door, it's freezing,"] said the fly.
+> Find the laugh! Find the laugh!
+~ river: elephant@66*1.8 fish@24,4*1.1 fish@36,-4*.8 fox@44*.9
+They asked Fish. [w:"Laughs are full of bubbles,"] said Fish. [w:"It might have fallen in the river."] So Elephant put his face in the water. He blew. He fished out five frogs and a flip-flop. But he did not find his laugh.
+~ farm: elephant@66*1.8 farmer=man-farmer:man@30*1.3 frog@46*.8
+They asked the farmer. [m:"Perhaps it flew off,"] said the farmer. [m:"I had a hat that did that."] So Elephant ran round the field, flapping his ears as fast as a fan. He fell flat on a fence.
+> Find the laugh! Find the laugh!
+~ forest: fairy=person-fairy@34*1.4 elephant@68*1.8 sparkles@46,56
+They asked a fairy. She was fixing her wings with a bit of foil. [k:"I can fix a laugh in a flash!"] She flung some fairy dust. Elephant felt a bit fizzy. Then he grew a fluffy pink scarf. [k:"Oops,"] said the fairy. [k:"First day."]
+~ field: elephant@56*1.8 sweat-droplets@70,48*.7 sunset@16,56*1.1
+Elephant sat down on the grass. His face fell. [b:"I will never laugh again,"] he said. [b:"I will be a frowny, flat, forgotten elephant forever and ever."] A fat tear fell on his foot.
+~ field: elephant@60*1.8 mouse@28*.8 feather@40*.6
+[s:"Excuse me,"] said a faint voice. It was a mouse. She was no bigger than his fingernail. [s:"I found this by your left ear. Is it yours?"] She was holding up the feather. She tried to pass it to him, but she was far too small.
+~ field: elephant@60*1.8 mouse@44,-2*.8 feather@50,10*.6 red-exclamation-mark@66,62*.7
+So she climbed on to his foot. She stood on her toes, and she stretched up the feather. It went swish across the soft bit behind Elephant's knee. [b:"Fff,"] said Elephant. [b:"Ffff!"]
+> Fff! Fff! Here it comes!
+~ field: elephant@56*2 mouse@30*.8 rolling-on-the-floor-laughing@80,56*.9 leaf-fluttering-in-wind@16,40 fallen-leaf@90,20
+[b:"Fff... ha! Ha ha! Ha ha ha ha HA!"] It began in his feet. It rumbled up through his front. It blew the leaves off the trees, and the hat off the farmer, and it blew Fox into the middle of next Friday.
+> You found it! You found the laugh!
+~ field: elephant@60*1.8 mouse@44,46*.7 fox@22*1 red-heart@70,64*.6
+[m:"But where was it?"] said Fox, when he got back. Elephant wiped his face. [b:"It was not lost,"] he said. [b:"It was just stuck. I think it needed a friend with a feather."] And the fly in his ear said, [s:"Can you keep it down in there?"]
+> Ha ha! What a funny laugh!
+? What did Fox find in Elephant's ear? | feather | fish | flower=tulip
+? Who helped Elephant laugh? | mouse | fox | fairy=person-fairy
+? Where did the laugh begin? | foot | nose | eye
+
+# v | Vera and the Volcano | say:v | violin
+~ hill: vampire=person-vampire@40*1.5 violin@62*1.1 volcano@82,-2*2.4
+Vera was a very small vampire, and she lived in a village next to a volcano. Vera did not like to bite. Vera liked vegetables. And most of all, Vera loved her violin.
+> I love my violin!
+~ town: person-vampire@30*1.4 violin@44,20*.9 musical-notes@56,60 grandma@76*1.2 goat@90*1.1
+There was just one problem. Vera only had one volume, and it was very, very loud. Vases shivered. Doves dived. The vet's vest fell off. [o:"Vera!"] said every villager. [o:"Have you heard of quiet?"]
+> Very, very loud, Vera!
+~ hill +night: volcano@60*3 fire@60,50*.8 cloud@44,64
+One evening, Vera played her best tune, right by the window. Vroom, vroom, VEEE! It went over the houses. It went over the river. It went all the way to the volcano. And the volcano woke up.
+~ hill +night: volcano@60*3 fire@60,52*1.2 dashing-away@74,60 grandma@14*1.1 minibus@30*1.3
+[b:"WHO,"] said the volcano, [b:"HAS WOKEN ME UP?"] It had been asleep for seven hundred years. Its voice was like heavy gravel. Hot lava began to dribble over the edge. [o:"Everyone get in the van!"] cried the villagers.
+> Move, move! Get in the van!
+~ town +night: minibus@34*2 grandma@58*1.1 man@68*1.2 goat@78*1 seven=person-vampire@90*1.2
+But there were eleven villagers, five goats, and only one van. It would never work. Vera looked at the van. She looked at the lava. [k:"I woke it up,"] said Vera. [k:"So I have to put it back to bed."]
+~ hill +night: volcano@66*3 fire@66,52*1 person-vampire@22*1.3 violin@34,14*.8
+Vera went up the volcano, with her violin on her back. It was very hot, and it was very steep. Her cape got covered in ash. [b:"YOU,"] said the volcano. [b:"ARE YOU THE ONE WITH THE VIOLIN?"] Vera's voice shook. [k:"Yes,"] she said.
+> Be brave, Vera! Be brave!
+~ hill +night: volcano@66*3 person-vampire@22*1.3 violin@34,14*.8 sleepy-face@66,62*.9
+[b:"IT IS VERY LOUD,"] said the volcano. [b:"I HAVE NOT HAD A LULLABY FOR SEVEN HUNDRED YEARS. NOBODY EVER SINGS TO A VOLCANO."] Its lava wobbled. Vera saw that the volcano was not vicious. It was just very, very overtired.
+~ hill +night: volcano@66*3 person-vampire@24*1.3 violin@36,14*.8 musical-note@48,56 crescent-moon@14,64
+So Vera lifted up her violin. She did something she had never, ever done before. She played it softly. It was like velvet. It was like a wave on the sand. It was so quiet that you could hear the leaves listening.
+> Very, very soft, Vera!
+~ hill +night: volcano@60*3 zzz@60,66*1 person-vampire@22*1.3 violin@34,14*.8 star@84,62*.5
+The lava went back in. The smoke gave a little curl. [b:"LOVELY,"] said the volcano. [b:"VERY... LOVE..."] And it began to snore. Vera tiptoed all the way down, over the river, and into the village.
+~ town +night: person-vampire@50*1.4 violin@64,10*.9 grandma@26*1.2 man@80*1.2 vegetables=broccoli@14*.8 red-heart@50,60*.6
+[o:"Vera, you saved every one of us!"] said the villagers. They gave her a vast velvet cake, in the shape of a vegetable. And now, every evening at seven, Vera climbs up and plays the volcano its lullaby. Very, very softly. Well, nearly every evening. On her birthday, she plays it LOUD.
+> Good night, volcano!
+? What did Vera love to play? | violin | drum | trumpet
+? What woke up the volcano? | violin | bell | rooster
+? Why was the volcano cross? | sleepy-face | cold-face | face-savoring-food
+
+# th | Theo and the Thursday Party | say:th | sloth
+~ jungle: sloth@50*1.6 birthday-cake@80 thought-balloon@66,56*1
+Theo was a sloth, and sloths are slow. It took Theo three days to think a thought. On Monday, he got a letter. It said, come to my birthday, on Thursday. Thank you! Love, Panther.
+> I think it is Thursday!
+~ jungle: sloth@36*1.5 envelope@56,20*.8 gift=wrapped-gift@74
+[m:"Thursday,"] thought Theo. [m:"That is three days from now. The path is three hundred steps. That is a hundred steps a day. I had better go this instant."] So he did. He set out at three thirty, on the thirteenth, with a thick red thread tied on a gift.
+~ jungle: sloth@50*1.4 snail@76*1.1 dashing-away@88
+On Monday, Theo did thirty-three steps. A snail went past him. [s:"Morning, Theo,"] said the snail. [m:"Thank you,"] said Theo. It was a very late reply. The snail was three trees away.
+> Thank you! Thank you!
+~ jungle: sloth@40*1.4 spider-web@66,40*1.1 mosquito=butterfly@80,56*.8 zzz@52,58*.7
+On Tuesday, Theo had a think, and a thorough nap. While he was napping, a spider spun a web from his ear to his thumb. Theo did not want to break it. So he waited until the spider had moved out.
+~ jungle +rain: sloth@50*1.4 cloud-with-lightning-and-rain@50,60*1.6 bathtub@80*.9
+On Wednesday, there was thunder. The path was thick with mud. Theo went forward three steps, and he slid back thirteen. [m:"Oh, bother,"] thought Theo. [m:"I think that was the wrong direction."]
+> Both my thumbs are wet!
+~ jungle +night: sloth@50*1.4 crescent-moon@80,62 sweat-droplets@62,40*.7
+It was Thursday. Theo crawled all through the morning. He crawled all through the afternoon. By the time he got to Panther's path, there was nothing but moonlight. [m:"I am thoroughly late,"] said Theo. [m:"They will have gone home."]
+> I think it was Thursday!
+~ jungle +night: sloth@30*1.4 leopard=panther:black-cat@66*1.5 candle@84*.8
+But there was something at the end of the path. It was a thin, warm light. And there was Panther, with thirty friends. They were all sitting on the earth, in the dark, not eating the cake. [w:"There he is!"] said Panther.
+~ jungle +night: sloth@28*1.4 black-cat@60*1.4 monkey@78*1.1 snail@90*.8 birthday-cake@44*1
+[m:"But,"] said Theo. It took a while. [m:"It is nearly not Thursday."] [w:"We thought about starting,"] said Panther. [w:"But a party without Theo is not worth having. So we waited. Then we found out that waiting is rather nice."]
+> Thank you! Thank you all!
+~ jungle +night: black-cat@50*1.4 wrapped-gift@30 hourglass-done@70 sloth@14*1.3
+Theo held out the gift. Panther undid the thread. Inside there was nothing. Nothing at all! [w:"It is empty?"] said Panther. Theo thought hard. [m:"It is... time,"] he said. [m:"I thought you could use some. You are always in such a rush. I have lots."]
+~ jungle +night: sloth@40*1.5 black-cat@64*1.4 birthday-cake@84*.8 red-heart@52,56*.7 glowing-star@16,62*.7
+It was the best thing that anyone gave her. They sat together, and they watched the moon go south. They ate three slices each. And on Sunday, very early in the morning, Theo said, [m:"Happy birthday, Panther."]
+> Happy birthday, Panther!
+? What day was the party? | keycap-4=calendar | sun | moon=full-moon
+? What went past Theo? | snail | racing-car | rabbit
+? What did Theo give to Panther? | time=hourglass-done | tooth | hat=top-hat
+
+# s | Seven Socks for a Snake | say:s | socks
+~ snow: snake@50*1.5 snowflake@22,54 snowflake@78,60 cold-face@74,30*.7
+Sid was a snake, and it was so cold. His nose was cold. His sides were cold. Even his hiss was cold. [m:"Sss-sss-so cold!"] said Sid. [m:"I need something to keep me warm."]
+> Sss! It is so, so cold!
+~ shop: ewe@66*1.4 snake@28*1.3 socks@84,30*.9 scarf@50,34*.9
+Sid set off to the sock shop. A sheep in a smart suit sat behind the desk. [w:"Good day, sir,"] said the sheep. [w:"What size are your feet?"] Sid looked down. [m:"I seem to have come out without any,"] he said.
+~ shop: ewe@70*1.3 snake@34*1.3 socks@50*1
+[w:"That is no problem,"] said the sheep. [w:"One sock should do it."] Sid put it on. It was a nice yellow sock. It sat on the end of his tail like a silly hat. The rest of him was still so cold.
+> Sss! It is so, so cold!
+~ shop: ewe@74*1.3 snake@36*1.3 socks@52*.9 socks@20,30*.8 socks@36,40*.8 socks@60,40*.8
+[w:"Let us say six more,"] said the sheep. So Sid put on a silver sock, a spotty sock, and a stripy sock. He put on a sock with a seal on it. He put on a sock that smelled of soup. Seven socks in all! Now he was warm. But there was one more small problem.
+> One sock, two socks, seven socks!
+~ road: snake@40*1.3 socks@56,16*.8 socks@66*.8 socks@76,10*.8 dashing-away@22
+Snakes slide. Socks slip. Sid went, whoosh! He slid out of the shop. He slid past the bus stop. He slid straight across the ice, and he took a police officer's hat with him. [m:"Sss-sorry!"] said Sid.
+~ town: spider@36*1.1 snake@66*1.3 needle=sewing-needle@50,16*.7 yarn@22*.8
+He came to a stop in some snow, next to a small spider. She was sewing a sleeve. [s:"You need just one sock,"] she said. [s:"One sock, the size of a snake. Sit still, and let me see what I can do."]
+> Sew, sew, sew a sock!
+~ room: spider@30*1.1 yarn@50*1 socks@64*1.2 socks@76,12*1 sewing-needle@44,24*.8
+The spider sewed all Saturday. She sewed all Sunday. She sewed the seven socks together, end to end. The yellow one was sewn to the silver one, and the spotty one was sewn to the stripy one. The soup one, she washed. Twice.
+~ snow: snake@50*1.7 sparkles@24,50 sparkles@80,54
+And there it was. One long, soft, splendid sock! It went from Sid's chin to the last inch of his tail. Sid gave a sigh. [m:"It is so snug,"] he said. [m:"It is so soft. It is so... sss... sssuper."]
+> So soft! So snug! Super sock!
+~ snow: snake@34*1.4 spider@54*1 hedgehog@70*1 mouse@84*.8
+But the wind still blew, and the spider was shivering. So was a small hedgehog. So was a mouse. Sid looked at them. He looked at his sock. [m:"There is some space in here,"] said Sid, [m:"if you do not mind a snake."]
+~ snow +night: snake@50*1.7 mouse@34,26*.7 hedgehog@50,34*.8 spider@66,28*.7 zzz@80,56*.8 crescent-moon@16,64
+So if you see a very long sock in the snow this winter, with seven {colours|colors} and several bumps, please step softly. There is a snake inside it, and a spider, and a mouse, and a hedgehog. And they are all fast asleep.
+> Sss! Sleep well, Sid!
+? How many socks did Sid get? | keycap-7 | keycap-2 | keycap-10
+? Who sewed the socks together? | spider | ewe | snail
+? What did one sock smell of? | soup=pot-of-food | rose | fish
+
+# z | Zoe's Zigzags | say:z | zebra
+~ zoo: zebra@50*1.7 sun@80,64
+Zoe was a zebra, and she lived at the zoo. She had the neatest stripes of all. They went up and down, like rows and rows of black trees. Zoe was always so proud of her stripes.
+~ zoo +rain: zebra@50*1.6 high-voltage=cloud-with-lightning@50,60*1.6
+One night, there was a storm. Fizz! Buzz! Zap! Lightning hit a puddle, and Zoe was standing in it. She was not hurt. But in the morning, she gazed down at her legs. [w:"These are not my stripes!"] said Zoe.
+> Zig, zag, zig, zag!
+~ zoo: zebra@50*1.6 zigzags@50*1.6 lizard@80*1 red-exclamation-mark@30,56*.8
+They were zigzags! Zigzags on her knees! Zigzags on her nose! She was zigzags from her ears to her toes. [m:"Wow,"] said a lazy lizard, with one of his eyes open. [m:"You look like you are buzzing."]
+> Zig, zag, zig, zag!
+~ zoo: zebra@50*1.6 zigzags@50*1.6 bathtub@80*1.1 sponge@24*.8 bubbles@70,46
+Zoe did not want zigzags. She used soap. She used a sneeze. She lay down in the freezer until her toes froze. She asked the lizard to iron her. But the zigzags just went on zigging, and they went on zagging.
+~ zoo: zebra@36*1.5 hippopotamus@80*1.6 rose@58 rose@64*.8
+So Zoe hid. She stood behind some roses, and she closed her eyes. [w:"I am a wallpaper,"] she said. [w:"Please do not look at me."] [b:"Zoe,"] said Hippo, [b:"we can always see your bottom."]
+~ zoo: honeybee@40,50*1 honeybee@56,60*.8 honeybee@30,64*.8 zebra@60*1.6 zigzags@60*1.6
+Then came the bees. Bees are crazy about zigzags. They did a zigzag dance, all around her head. Buzz, buzz, buzz! [s:"You are amazing!"] said the bees. [s:"You look like music!"] Zoe opened one eye. Nobody had ever said that before.
+> Buzz, buzz, zigzag buzz!
+~ zoo: zebra@74*1.4 zigzags@74*1.4 lion@22*1 giraffe@44*1.8 zigzags@43,16*1.2 paintbrush@58*.8 zigzag=hippopotamus@92*1.3
+On Tuesday, Lion's mane was in zigzags. On Wednesday, Giraffe had them, all the way up. By Thursday, all of the animals in the zoo had found some black paint. There were zigzag flamingos! There were zigzag cheese rolls!
+> Zig, zag, zig, zag!
+~ zoo: zebra@50*1.4 zigzags@50*1.4 boy@20*1.2 girl@32*1.2 camera@44,30*.7 confetti-ball@82
+The visitors were dazzled. They {queued|lined up} around the zoo. [k:"Which one is the real zebra?"] they said. Nobody knows. Not even the keepers. Zoe laughed so hard that she had to sit down. It was fun, for a day or two.
+~ zoo +night: zebra@50*1.6 star=glowing-star@20,60*.8 mirror@78*1.2 thought-balloon@64,60*.8
+That night, Zoe gazed into the pool. [w:"It is funny,"] she said to the lizard. [w:"I hated them because no one else had them. Then I loved them because no one else had them. Now everyone has them."] [m:"Zzz,"] said the lizard, who was wise, but always tired.
+~ zoo: zebra@50*1.7 blue-circle@38,36*.4 purple-circle@50,46*.4 red-circle@60,34*.4 green-circle@66,48*.3 star-struck@84,54*.8
+On Friday, there was a little drizzle. Fizz! Buzz! Zap! Zoe opened her eyes, and she gazed down at her legs. Then she grinned. [w:"Oh, please do not tell the others,"] said Zoe. Because today, she was all over spots.
+> Fizz! Buzz! Zoe has spots!
+? What were Zoe's stripes like after the storm? | zigzag=cloud-with-lightning | red-heart | flower=tulip
+? Who said Zoe looked like music? | honeybee | lizard | hippopotamus
+? What did Zoe have at the end? | spots=purple-circle | feathers=feather | wings=wing
+
+# sh | Shark Is Shy | say:sh | shark
+~ sea: shark@50*1.8 bubbles@74,50 spiral-shell@20*.8
+Sean was a shark. He had sharp teeth. He had a shiny fin. And he was shy. He was so shy that when he saw a shrimp, he hid behind a shell. [b:"Shh,"] said Sean. [b:"I am not here."]
+> Shh! Shark is shy!
+~ sea: tropical-fish@30,30 jellyfish@76,40*1.1 shark@54*1.4 music=musical-notes@40,60
+But Sean had a secret. When he was sure that no one was about, he put on a show. He sang in a shipwreck. He did a shimmy. He did a shuffle. He shook his fishy bottom. Shoo-be-doo, shoo-be-doo, shoosh!
+> Shoo-be-doo, shoo-be-doo, shoosh!
+~ sea: crab@50*1.2 scroll@50,40*1 tropical-fish@20,30 jellyfish@80,30
+One day, there was a poster on a shell. It said, Ocean Show! This Saturday! Show us what you can do! All the fish were rushing to sign up. [s:"I shall shake my maracas,"] said Shrimp. [w:"I shall flash,"] said Jellyfish.
+~ sea: shark@44*1.6 tropical-fish@74,20*1 speech-balloon@60,56*.7
+[k:"Should you be in the show, Shark?"] said a small fish. Sean went as white as a sheet. [b:"Me? Sh... sh... sure not,"] he said. [b:"I can't sing. I can't dance. I shall wash the dishes."] He swam off, and he bashed his nose on a ship.
+> Shh! Shark is shy!
+~ sea +dark: crab@30*1.2 shrimp@50*1 jellyfish@70,36*1.1 shark@88,-10*1
+On Saturday, the show began. The crabs did a show about shoes. The jellyfish flashed. Shrimp shook her maracas. Sean stood by the kitchen with a dish cloth, and he watched. Oh, he wished and he wished.
+~ sea +dark: crab@50*1.4 red-question-mark@66,50*.8 megaphone@36
+[m:"And now,"] shouted Crab, [m:"the last act! The one and only... Whoosh, the Singing Swordfish!"] There was a hush. No one came. [m:"Whoosh?"] said Crab. [m:"Has anyone seen Whoosh?"] Whoosh was shut in the bathroom. She was seasick.
+~ sea +dark: tropical-fish@20,10 tropical-fish@32,4*.8 tropical-fish@44,10*.9 shark@76*1.3 musical-note@78,56
+[k:"No finish? What a shame!"] said all the fish, and they began to push off home. Then came a sound. Someone was washing dishes, and he had forgotten to be shy. Shoo-be-doo, shoo-be-doo, shoosh!
+> Shoo-be-doo, shoo-be-doo, shoosh!
+~ sea: shark@50*1.8 tropical-fish@16,20 tropical-fish@84,20 red-exclamation-mark@50,66*.8
+Everyone turned around. Sean stopped. He had a dish on his nose, and he had soap on his chin. He should have dashed away. He wished that he could vanish. Then the small fish began to clap. [k:"Shoo-be-doo?"] she said. And she shook her fishy bottom.
+~ sea: shark@50*1.8 tropical-fish@18,14 crab@30*1 shrimp@74*.9 jellyfish@84,36 musical-notes@34,60 musical-notes@66,64
+Sean shut his eyes. He took a deep breath. Then he sang! He did the shimmy, and he did the shuffle. The fish shook. The crabs shook. The ship itself shook! It was the best finish that the ocean had ever, ever seen.
+> Shake, shake, shoo-be-doo!
+~ sea: shark@44*1.6 tropical-fish@72,24*1.1 1st-place-medal@44,6*.6 red-heart@60,56*.6
+[k:"Are you still shy?"] said the small fish, when they had washed the dishes. Sean had a think. [b:"Yes,"] he said. [b:"I am shy, and I am a shark who sings. I should think there is room for both."] Then he saw a shrimp, and he hid behind a shell.
+> Shh! Good night, Shark!
+? What did Sean do in secret? | singing=musical-notes | cooking | sleeping=sleeping-face
+? What was Sean washing? | dishes=fork-and-knife-with-plate | shoes=running-shoe | shirts=t-shirt
+? Why did the last act not come? | sick=face-with-thermometer | sleeping-face | lost=world-map
+
+# ch | The Chair That Chuckled | say:ch | chair
+~ school: chair@50*1.6 teacher=woman-teacher:teacher@22*1.4 child@80*1.1
+In the corner of the kitchen at Church Hill School, there was a chair. It was a cheap old wooden chair. No one ever chose it. Then one March morning, the teacher sat down on it to munch a cheese sandwich. And the chair chuckled.
+> Ch, ch, ch! Which chair is that?
+~ school: teacher@30*1.4 chair@60*1.6 sandwich@84*.8 red-exclamation-mark@48,54*.8
+[w:"Who was that?"] said the teacher. She checked under the bench. She checked behind the children. She sat down again. Ch, ch, ch! went the chair. Her sandwich shot up in the air, and it stuck to the ceiling.
+~ school: cook@28*1.5 chair@60*1.6 cherries@84
+[m:"Chairs do not chuckle,"] said the chef. [m:"It must have a squeak. Watch me."] He was a big, cheerful man. He sat down with a thud. Ch, ch, hee, hee, ha! The chair laughed so much that it tipped him into the chutney.
+> Ch, ch, ch! The chair can chuckle!
+~ school: child@16*1.1 girl@30*1.1 boy@44*1.1 chair@70*1.6 red-heart@70,56*.6
+Now all of the children wanted a turn. They stood in a line that stretched to the beach. Each child sat down. Each child got a chuckle. Charlie got such a big one that his chewing gum came out of his ear.
+> Can I choose the chair?
+~ school: judge@30*1.4 chair@66*1.6 no=cross-mark@50,56*.8
+But then came Mr Finch. Mr Finch was in charge of chairs. He had a checklist, and he never, ever chuckled. [m:"A chair must be quiet,"] he said. [m:"It must not cheer. It must not chortle. This chair is going to be chopped up for the fireplace."]
+~ school: child@20*1.1 girl@34*1.1 chair@54*1.6 judge@80*1.4 crying-face@27,54*.7
+[k:"You can't!"] said the children. Charlie wrapped his arms around it. A tear ran down his cheek, and it dripped on the chair. The chair stopped chuckling. It was the first time in a week. It just sat there, and it creaked.
+> Please do not chop the chair!
+~ school: judge@50,14*1.3 chair@50*1.6 woman-teacher=teacher@20*1.3
+[w:"At least try it, Mr Finch,"] said the teacher. [w:"Just sit for a moment."] [m:"Such a waste of time,"] said Mr Finch. He brushed the seat. He checked it for crumbs. And he sat down. There was a hush. Nothing happened. Not a chuckle.
+~ school: judge@50,14*1.3 chair@50*1.6 red-question-mark@72,54*.8
+[m:"There, you see,"] said Mr Finch. [m:"It is just a..." ] Then something touched him, right in the middle of his back. It was the chair. It was tickling him! Mr Finch's cheeks went red. His chin began to twitch.
+> Tickle, tickle! Watch his cheeks!
+~ school: judge@50,14*1.3 chair@50*1.6 face-with-tears=rolling-on-the-floor-laughing@50,62*.9 child@18*1.1 girl@82*1.1
+[m:"Ch,"] said Mr Finch. [m:"Ch, ch... ha! Ha, ha, HA!"] It was a rusty chuckle. It had not been used since he was a child. He laughed until his watch fell off. The children cheered. The chair chuckled too, and they could not stop.
+~ school: chair@40*1.6 judge@66*1.4 chocolate-bar@84*.8 child@18*1.1
+Mr Finch took out his checklist. Next to chair, he wrote, keep. Then he wrote, very cheerful. Every Tuesday, he comes to check it. It takes him such a long time, and you can hear him all the way down the street.
+> Ch, ch, ch! What a cheerful chair!
+? What was the teacher eating? | sandwich | cherries | pizza
+? What did Mr Finch want to do to the chair? | axe | paintbrush | kiss=face-blowing-a-kiss
+? How did the chair make Mr Finch laugh? | tickle=raised-hand | song=musical-notes | joke=book

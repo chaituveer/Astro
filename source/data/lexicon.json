@@ -1,0 +1,18595 @@
+[
+{
+"pic": "Ant",
+"grp": "an",
+"us": {
+"w": "ant",
+"art": "a",
+"ph": "ˈænt",
+"pl": {
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ant",
+"art": "a",
+"ph": "ˈant",
+"pl": {
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bat",
+"grp": "an",
+"us": {
+"w": "bat",
+"art": "a",
+"ph": "bˈæt",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bat",
+"art": "a",
+"ph": "bˈat",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Badger",
+"grp": "an",
+"us": {
+"w": "badger",
+"art": "a",
+"ph": "bˈæʤəɹ",
+"pl": {
+"b": [
+"start"
+],
+"r": [
+"end"
+],
+"j": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "badger",
+"art": "a",
+"ph": "bˈaʤə",
+"pl": {
+"b": [
+"start"
+],
+"j": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bear",
+"grp": "an",
+"us": {
+"w": "bear",
+"art": "a",
+"ph": "bˈɛɹ",
+"pl": {
+"b": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bear",
+"art": "a",
+"ph": "bˈɛː",
+"pl": {
+"b": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Beaver",
+"grp": "an",
+"us": {
+"w": "beaver",
+"art": "a",
+"ph": "bˈivəɹ",
+"pl": {
+"b": [
+"start"
+],
+"r": [
+"end"
+],
+"v": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "beaver",
+"art": "a",
+"ph": "bˈiːvə",
+"pl": {
+"b": [
+"start"
+],
+"v": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Honeybee",
+"grp": "an",
+"us": {
+"w": "bee",
+"art": "a",
+"ph": "bˈi",
+"pl": {
+"b": [
+"start"
+]
+}
+},
+"uk": {
+"w": "bee",
+"art": "a",
+"ph": "bˈiː",
+"pl": {
+"b": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Bird",
+"grp": "an",
+"us": {
+"w": "bird",
+"art": "a",
+"ph": "bˈɜɹd",
+"pl": {
+"b": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bird",
+"art": "a",
+"ph": "bˈɜːd",
+"pl": {
+"b": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Water buffalo",
+"grp": "an",
+"us": {
+"w": "buffalo",
+"art": "a",
+"ph": "bˈʌfəlˌO",
+"pl": {
+"b": [
+"start"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "buffalo",
+"art": "a",
+"ph": "bˈʌfəlQ",
+"pl": {
+"b": [
+"start"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Beetle",
+"grp": "an",
+"us": {
+"w": "bug",
+"art": "a",
+"ph": "bˈʌɡ",
+"pl": {
+"b": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bug",
+"art": "a",
+"ph": "bˈʌɡ",
+"pl": {
+"b": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Rabbit face",
+"grp": "an",
+"us": {
+"w": "bunny",
+"art": "a",
+"ph": "bˈʌni",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "bunny",
+"art": "a",
+"ph": "bˈʌni",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Butterfly",
+"grp": "an",
+"us": {
+"w": "butterfly",
+"art": "a",
+"ph": "bˈʌɾəɹflˌI",
+"pl": {
+"b": [
+"start"
+],
+"f": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "butterfly",
+"art": "a",
+"ph": "bˈʌtəflI",
+"pl": {
+"b": [
+"start"
+],
+"f": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cow face",
+"grp": "an",
+"us": {
+"w": "calf",
+"art": "a",
+"ph": "kˈæf",
+"pl": {
+"k": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "calf",
+"art": "a",
+"ph": "kˈɑːf",
+"pl": {
+"k": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Camel",
+"grp": "an",
+"us": {
+"w": "camel",
+"art": "a",
+"ph": "kˈæmᵊl",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "camel",
+"art": "a",
+"ph": "kˈamᵊl",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cat",
+"grp": "an",
+"us": {
+"w": "cat",
+"art": "a",
+"ph": "kˈæt",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "cat",
+"art": "a",
+"ph": "kˈat",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bug",
+"grp": "an",
+"us": {
+"w": "caterpillar",
+"art": "a",
+"ph": "kˈæɾəɹpˌɪləɹ",
+"pl": {
+"k": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+],
+"p": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "caterpillar",
+"art": "a",
+"ph": "kˈatəpɪlə",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"mid"
+],
+"p": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Front-facing baby chick",
+"grp": "an",
+"us": {
+"w": "chick",
+"art": "a",
+"ph": "ʧˈɪk",
+"pl": {
+"ch": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "chick",
+"art": "a",
+"ph": "ʧˈɪk",
+"pl": {
+"ch": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Chicken",
+"grp": "an",
+"us": {
+"w": "chicken",
+"art": "a",
+"ph": "ʧˈɪkən",
+"pl": {
+"ch": [
+"start"
+],
+"n": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "chicken",
+"art": "a",
+"ph": "ʧˈɪkɪn",
+"pl": {
+"ch": [
+"start"
+],
+"n": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Chipmunk",
+"grp": "an",
+"us": {
+"w": "chipmunk",
+"art": "a",
+"ph": "ʧˈɪpmˌʌŋk",
+"pl": {
+"ch": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "chipmunk",
+"art": "a",
+"ph": "ʧˈɪpmʌŋk",
+"pl": {
+"ch": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cow",
+"grp": "an",
+"us": {
+"w": "cow",
+"art": "a",
+"ph": "kˈW",
+"pl": {
+"k": [
+"start"
+]
+}
+},
+"uk": {
+"w": "cow",
+"art": "a",
+"ph": "kˈW",
+"pl": {
+"k": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Crab",
+"grp": "an",
+"us": {
+"w": "crab",
+"art": "a",
+"ph": "kɹˈæb",
+"pl": {
+"rbl": [
+"start"
+],
+"b": [
+"end"
+]
+}
+},
+"uk": {
+"w": "crab",
+"art": "a",
+"ph": "kɹˈab",
+"pl": {
+"rbl": [
+"start"
+],
+"b": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Crocodile",
+"grp": "an",
+"us": {
+"w": "crocodile",
+"art": "a",
+"ph": "kɹˈɑkədˌIl",
+"pl": {
+"rbl": [
+"start"
+],
+"l": [
+"end"
+],
+"k": [
+"mid"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "crocodile",
+"art": "a",
+"ph": "kɹˈɒkədIl",
+"pl": {
+"rbl": [
+"start"
+],
+"l": [
+"end"
+],
+"k": [
+"mid"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Blackbird",
+"grp": "an",
+"us": {
+"w": "crow",
+"art": "a",
+"ph": "kɹˈO",
+"pl": {
+"rbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "crow",
+"art": "a",
+"ph": "kɹˈQ",
+"pl": {
+"rbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Deer",
+"grp": "an",
+"us": {
+"w": "deer",
+"art": "a",
+"ph": "dˈɪɹ",
+"pl": {
+"d": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "deer",
+"art": "a",
+"ph": "dˈɪə",
+"pl": {
+"d": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Sauropod",
+"grp": "an",
+"us": {
+"w": "dinosaur",
+"art": "a",
+"ph": "dˈInəsˌɔɹ",
+"pl": {
+"d": [
+"start"
+],
+"r": [
+"end"
+],
+"n": [
+"mid"
+],
+"s": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "dinosaur",
+"art": "a",
+"ph": "dˈInəsɔː",
+"pl": {
+"d": [
+"start"
+],
+"n": [
+"mid"
+],
+"s": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Dodo",
+"grp": "an",
+"us": {
+"w": "dodo",
+"art": "a",
+"ph": "dˈOdˌO",
+"pl": {
+"d": [
+"mid",
+"start"
+]
+}
+},
+"uk": {
+"w": "dodo",
+"art": "a",
+"ph": "dˈQdQ",
+"pl": {
+"d": [
+"mid",
+"start"
+]
+}
+}
+},
+{
+"pic": "Dog",
+"grp": "an",
+"us": {
+"w": "dog",
+"art": "a",
+"ph": "dˈɔɡ",
+"pl": {
+"d": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "dog",
+"art": "a",
+"ph": "dˈɒɡ",
+"pl": {
+"d": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Dolphin",
+"grp": "an",
+"us": {
+"w": "dolphin",
+"art": "a",
+"ph": "dˈɑlfən",
+"pl": {
+"d": [
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "dolphin",
+"art": "a",
+"ph": "dˈɒlfɪn",
+"pl": {
+"d": [
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Donkey",
+"grp": "an",
+"us": {
+"w": "donkey",
+"art": "a",
+"ph": "dˈɔŋki",
+"pl": {
+"d": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "donkey",
+"art": "a",
+"ph": "dˈɒŋki",
+"pl": {
+"d": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Dove",
+"grp": "an",
+"us": {
+"w": "dove",
+"art": "a",
+"ph": "dˈʌv",
+"pl": {
+"d": [
+"start"
+],
+"v": [
+"end"
+]
+}
+},
+"uk": {
+"w": "dove",
+"art": "a",
+"ph": "dˈʌv",
+"pl": {
+"d": [
+"start"
+],
+"v": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Dragon",
+"grp": "an",
+"us": {
+"w": "dragon",
+"art": "a",
+"ph": "dɹˈæɡən",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "dragon",
+"art": "a",
+"ph": "dɹˈaɡᵊn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Duck",
+"grp": "an",
+"us": {
+"w": "duck",
+"art": "a",
+"ph": "dˈʌk",
+"pl": {
+"d": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "duck",
+"art": "a",
+"ph": "dˈʌk",
+"pl": {
+"d": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Eagle",
+"grp": "an",
+"us": {
+"w": "eagle",
+"art": "a",
+"ph": "ˈiɡəl",
+"pl": {
+"l": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "eagle",
+"art": "a",
+"ph": "ˈiːɡᵊl",
+"pl": {
+"l": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Elephant",
+"grp": "an",
+"us": {
+"w": "elephant",
+"art": "a",
+"ph": "ˈɛləfənt",
+"pl": {
+"t": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "elephant",
+"art": "a",
+"ph": "ˈɛlɪfᵊnt",
+"pl": {
+"t": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Fish",
+"grp": "an",
+"us": {
+"w": "fish",
+"art": "a",
+"ph": "fˈɪʃ",
+"pl": {
+"f": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+},
+"uk": {
+"w": "fish",
+"art": "a",
+"ph": "fˈɪʃ",
+"pl": {
+"f": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Flamingo",
+"grp": "an",
+"us": {
+"w": "flamingo",
+"art": "a",
+"ph": "fləmˈɪŋɡO",
+"pl": {
+"lbl": [
+"start"
+],
+"g": [
+"mid"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "flamingo",
+"art": "a",
+"ph": "fləmˈɪŋɡQ",
+"pl": {
+"lbl": [
+"start"
+],
+"g": [
+"mid"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Fly",
+"grp": "an",
+"us": {
+"w": "fly",
+"art": "a",
+"ph": "flˈI",
+"pl": {
+"lbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "fly",
+"art": "a",
+"ph": "flˈI",
+"pl": {
+"lbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Fox",
+"grp": "an",
+"us": {
+"w": "fox",
+"art": "a",
+"ph": "fˈɑks",
+"pl": {
+"f": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "fox",
+"art": "a",
+"ph": "fˈɒks",
+"pl": {
+"f": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Frog",
+"grp": "an",
+"us": {
+"w": "frog",
+"art": "a",
+"ph": "fɹˈɔɡ",
+"pl": {
+"rbl": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "frog",
+"art": "a",
+"ph": "fɹˈɒɡ",
+"pl": {
+"rbl": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Giraffe",
+"grp": "an",
+"us": {
+"w": "giraffe",
+"art": "a",
+"ph": "ʤəɹˈæf",
+"pl": {
+"j": [
+"start"
+],
+"f": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "giraffe",
+"art": "a",
+"ph": "ʤɪɹˈɑːf",
+"pl": {
+"j": [
+"start"
+],
+"f": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Goat",
+"grp": "an",
+"us": {
+"w": "goat",
+"art": "a",
+"ph": "ɡˈOt",
+"pl": {
+"g": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "goat",
+"art": "a",
+"ph": "ɡˈQt",
+"pl": {
+"g": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Goose",
+"grp": "an",
+"us": {
+"w": "goose",
+"art": "a",
+"ph": "ɡˈus",
+"pl": {
+"g": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "goose",
+"art": "a",
+"ph": "ɡˈuːs",
+"pl": {
+"g": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Gorilla",
+"grp": "an",
+"us": {
+"w": "gorilla",
+"art": "a",
+"ph": "ɡəɹˈɪlə",
+"pl": {
+"g": [
+"start"
+],
+"r": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "gorilla",
+"art": "a",
+"ph": "ɡəɹˈɪlə",
+"pl": {
+"g": [
+"start"
+],
+"r": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cricket",
+"grp": "an",
+"us": {
+"w": "grasshopper",
+"art": "a",
+"ph": "ɡɹˈæshˌɑpəɹ",
+"pl": {
+"rbl": [
+"start"
+],
+"r": [
+"end"
+],
+"h": [
+"mid"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "grasshopper",
+"art": "a",
+"ph": "ɡɹˈɑːshˌɒpə",
+"pl": {
+"rbl": [
+"start"
+],
+"h": [
+"mid"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hamster",
+"grp": "an",
+"us": {
+"w": "hamster",
+"art": "a",
+"ph": "hˈæmpstəɹ",
+"pl": {
+"h": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hamster",
+"art": "a",
+"ph": "hˈampstə",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hedgehog",
+"grp": "an",
+"us": {
+"w": "hedgehog",
+"art": "a",
+"ph": "hˈɛʤhˌɔɡ",
+"pl": {
+"h": [
+"start"
+],
+"g": [
+"end"
+],
+"j": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hedgehog",
+"art": "a",
+"ph": "hˈɛʤhɒɡ",
+"pl": {
+"h": [
+"start"
+],
+"g": [
+"end"
+],
+"j": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hippopotamus",
+"grp": "an",
+"us": {
+"w": "hippo",
+"art": "a",
+"ph": "hˈɪpO",
+"pl": {
+"h": [
+"start"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hippo",
+"art": "a",
+"ph": "hˈɪpQ",
+"pl": {
+"h": [
+"start"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Horse",
+"grp": "an",
+"us": {
+"w": "horse",
+"art": "a",
+"ph": "hˈɔɹs",
+"pl": {
+"h": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "horse",
+"art": "a",
+"ph": "hˈɔːs",
+"pl": {
+"h": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Jellyfish",
+"grp": "an",
+"us": {
+"w": "jellyfish",
+"art": "a",
+"ph": "ʤˈɛlifˌɪʃ",
+"pl": {
+"j": [
+"start"
+],
+"sh": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "jellyfish",
+"art": "a",
+"ph": "ʤˈɛlɪfɪʃ",
+"pl": {
+"j": [
+"start"
+],
+"sh": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Kangaroo",
+"grp": "an",
+"us": {
+"w": "kangaroo",
+"art": "a",
+"ph": "kˌæŋɡəɹˈu",
+"pl": {
+"k": [
+"start"
+],
+"g": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "kangaroo",
+"art": "a",
+"ph": "kˌaŋɡəɹˈuː",
+"pl": {
+"k": [
+"start"
+],
+"g": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cat face",
+"grp": "an",
+"us": {
+"w": "kitten",
+"art": "a",
+"ph": "kˈɪtn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "kitten",
+"art": "a",
+"ph": "kˈɪtᵊn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Koala",
+"grp": "an",
+"us": {
+"w": "koala",
+"art": "a",
+"ph": "kOˈɑlə",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "koala",
+"art": "a",
+"ph": "kQˈɑːlə",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Lady beetle",
+"grp": "an",
+"us": {
+"w": "ladybug",
+"art": "a",
+"ph": "lˈAdibˌʌɡ",
+"pl": {
+"l": [
+"start"
+],
+"g": [
+"end"
+],
+"d": [
+"mid"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ladybird",
+"art": "a",
+"ph": "lˈAdɪbəːd",
+"pl": {
+"l": [
+"start"
+],
+"d": [
+"end",
+"mid"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Leopard",
+"grp": "an",
+"us": {
+"w": "leopard",
+"art": "a",
+"ph": "lˈɛpəɹd",
+"pl": {
+"l": [
+"start"
+],
+"d": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "leopard",
+"art": "a",
+"ph": "lˈɛpəd",
+"pl": {
+"l": [
+"start"
+],
+"d": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Lion",
+"grp": "an",
+"us": {
+"w": "lion",
+"art": "a",
+"ph": "lˈIən",
+"pl": {
+"l": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "lion",
+"art": "a",
+"ph": "lˈIən",
+"pl": {
+"l": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Lizard",
+"grp": "an",
+"us": {
+"w": "lizard",
+"art": "a",
+"ph": "lˈɪzəɹd",
+"pl": {
+"l": [
+"start"
+],
+"d": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "lizard",
+"art": "a",
+"ph": "lˈɪzəd",
+"pl": {
+"l": [
+"start"
+],
+"d": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Llama",
+"grp": "an",
+"us": {
+"w": "llama",
+"art": "a",
+"ph": "lˈɑmə",
+"pl": {
+"l": [
+"start"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "llama",
+"art": "a",
+"ph": "lˈɑːmə",
+"pl": {
+"l": [
+"start"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Lobster",
+"grp": "an",
+"us": {
+"w": "lobster",
+"art": "a",
+"ph": "lˈɑbstəɹ",
+"pl": {
+"l": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "lobster",
+"art": "a",
+"ph": "lˈɒbstə",
+"pl": {
+"l": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Mammoth",
+"grp": "an",
+"us": {
+"w": "mammoth",
+"art": "a",
+"ph": "mˈæməθ",
+"pl": {
+"m": [
+"mid",
+"start"
+],
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "mammoth",
+"art": "a",
+"ph": "mˈaməθ",
+"pl": {
+"m": [
+"mid",
+"start"
+],
+"th": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Monkey",
+"grp": "an",
+"us": {
+"w": "monkey",
+"art": "a",
+"ph": "mˈʌŋki",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "monkey",
+"art": "a",
+"ph": "mˈʌŋki",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Moose",
+"grp": "an",
+"us": {
+"w": "moose",
+"art": "a",
+"ph": "mˈus",
+"pl": {
+"m": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "moose",
+"art": "a",
+"ph": "mˈuːs",
+"pl": {
+"m": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Mosquito",
+"grp": "an",
+"us": {
+"w": "mosquito",
+"art": "a",
+"ph": "məskˈiɾO",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "mosquito",
+"art": "a",
+"ph": "mɒskˈiːtQ",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Mouse",
+"grp": "an",
+"us": {
+"w": "mouse",
+"art": "a",
+"ph": "mˈWs",
+"pl": {
+"m": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "mouse",
+"art": "a",
+"ph": "mˈWs",
+"pl": {
+"m": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Octopus",
+"grp": "an",
+"us": {
+"w": "octopus",
+"art": "a",
+"ph": "ˈɑktəpəs",
+"pl": {
+"s": [
+"end"
+],
+"t": [
+"mid"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "octopus",
+"art": "a",
+"ph": "ˈɒktəpəs",
+"pl": {
+"s": [
+"end"
+],
+"t": [
+"mid"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Otter",
+"grp": "an",
+"us": {
+"w": "otter",
+"art": "a",
+"ph": "ˈɑɾəɹ",
+"pl": {
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "otter",
+"art": "a",
+"ph": "ˈɒtə",
+"pl": {
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Owl",
+"grp": "an",
+"us": {
+"w": "owl",
+"art": "a",
+"ph": "ˈWl",
+"pl": {
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "owl",
+"art": "a",
+"ph": "ˈWl",
+"pl": {
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Panda",
+"grp": "an",
+"us": {
+"w": "panda",
+"art": "a",
+"ph": "pˈændə",
+"pl": {
+"p": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "panda",
+"art": "a",
+"ph": "pˈandə",
+"pl": {
+"p": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Parrot",
+"grp": "an",
+"us": {
+"w": "parrot",
+"art": "a",
+"ph": "pˈɛɹət",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "parrot",
+"art": "a",
+"ph": "pˈaɹət",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Peacock",
+"grp": "an",
+"us": {
+"w": "peacock",
+"art": "a",
+"ph": "pˈikˌɑk",
+"pl": {
+"p": [
+"start"
+],
+"k": [
+"end",
+"mid"
+]
+}
+},
+"uk": {
+"w": "peacock",
+"art": "a",
+"ph": "pˈiːkɒk",
+"pl": {
+"p": [
+"start"
+],
+"k": [
+"end",
+"mid"
+]
+}
+}
+},
+{
+"pic": "Penguin",
+"grp": "an",
+"us": {
+"w": "penguin",
+"art": "a",
+"ph": "pˈɛŋɡwᵊn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "penguin",
+"art": "a",
+"ph": "pˈɛŋɡwɪn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Pig",
+"grp": "an",
+"us": {
+"w": "pig",
+"art": "a",
+"ph": "pˈɪɡ",
+"pl": {
+"p": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pig",
+"art": "a",
+"ph": "pˈɪɡ",
+"pl": {
+"p": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Polar bear",
+"grp": "an",
+"us": {
+"w": "polar bear",
+"art": "a",
+"ph": "pˈOləɹ bˈɛɹ",
+"pl": {
+"p": [
+"start"
+],
+"r": [
+"end"
+],
+"l": [
+"mid"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "polar bear",
+"art": "a",
+"ph": "pˈQlə bˈɛː",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"mid"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Horse face",
+"grp": "an",
+"us": {
+"w": "pony",
+"art": "a",
+"ph": "pˈOni",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "pony",
+"art": "a",
+"ph": "pˈQni",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Poodle",
+"grp": "an",
+"us": {
+"w": "poodle",
+"art": "a",
+"ph": "pˈudᵊl",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "poodle",
+"art": "a",
+"ph": "pˈuːdᵊl",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Dog face",
+"grp": "an",
+"us": {
+"w": "puppy",
+"art": "a",
+"ph": "pˈʌpi",
+"pl": {
+"p": [
+"mid",
+"start"
+]
+}
+},
+"uk": {
+"w": "puppy",
+"art": "a",
+"ph": "pˈʌpi",
+"pl": {
+"p": [
+"mid",
+"start"
+]
+}
+}
+},
+{
+"pic": "Rabbit",
+"grp": "an",
+"us": {
+"w": "rabbit",
+"art": "a",
+"ph": "ɹˈæbət",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "rabbit",
+"art": "a",
+"ph": "ɹˈabɪt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Raccoon",
+"grp": "an",
+"us": {
+"w": "raccoon",
+"art": "a",
+"ph": "ɹækˈun",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "raccoon",
+"art": "a",
+"ph": "ɹəkˈuːn",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Rat",
+"grp": "an",
+"us": {
+"w": "rat",
+"art": "a",
+"ph": "ɹˈæt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "rat",
+"art": "a",
+"ph": "ɹˈat",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Rhinoceros",
+"grp": "an",
+"us": {
+"w": "rhino",
+"art": "a",
+"ph": "ɹˈInO",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "rhino",
+"art": "a",
+"ph": "ɹˈInQ",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Rooster",
+"grp": "an",
+"us": {
+"w": "rooster",
+"art": "a",
+"ph": "ɹˈustəɹ",
+"pl": {
+"r": [
+"end",
+"start"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "rooster",
+"art": "a",
+"ph": "ɹˈuːstə",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Scorpion",
+"grp": "an",
+"us": {
+"w": "scorpion",
+"art": "a",
+"ph": "skˈɔɹpiən",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "scorpion",
+"art": "a",
+"ph": "skˈɔːpɪən",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Seal",
+"grp": "an",
+"us": {
+"w": "seal",
+"art": "a",
+"ph": "sˈiᵊl",
+"pl": {
+"s": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "seal",
+"art": "a",
+"ph": "sˈiːl",
+"pl": {
+"s": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Shark",
+"grp": "an",
+"us": {
+"w": "shark",
+"art": "a",
+"ph": "ʃˈɑɹk",
+"pl": {
+"sh": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shark",
+"art": "a",
+"ph": "ʃˈɑːk",
+"pl": {
+"sh": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Ewe",
+"grp": "an",
+"us": {
+"w": "sheep",
+"art": "a",
+"ph": "ʃˈip",
+"pl": {
+"sh": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sheep",
+"art": "a",
+"ph": "ʃˈiːp",
+"pl": {
+"sh": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Shrimp",
+"grp": "an",
+"us": {
+"w": "shrimp",
+"art": "a",
+"ph": "ʃɹˈɪmp",
+"pl": {
+"rbl": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "prawn",
+"art": "a",
+"ph": "pɹˈɔːn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Skunk",
+"grp": "an",
+"us": {
+"w": "skunk",
+"art": "a",
+"ph": "skˈʌŋk",
+"pl": {
+"sbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "skunk",
+"art": "a",
+"ph": "skˈʌŋk",
+"pl": {
+"sbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sloth",
+"grp": "an",
+"us": {
+"w": "sloth",
+"art": "a",
+"ph": "slˈɔθ",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sloth",
+"art": "a",
+"ph": "slˈQθ",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"th": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Snail",
+"grp": "an",
+"us": {
+"w": "snail",
+"art": "a",
+"ph": "snˈAl",
+"pl": {
+"sbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "snail",
+"art": "a",
+"ph": "snˈAl",
+"pl": {
+"sbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Snake",
+"grp": "an",
+"us": {
+"w": "snake",
+"art": "a",
+"ph": "snˈAk",
+"pl": {
+"sbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "snake",
+"art": "a",
+"ph": "snˈAk",
+"pl": {
+"sbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Spider",
+"grp": "an",
+"us": {
+"w": "spider",
+"art": "a",
+"ph": "spˈIdəɹ",
+"pl": {
+"sbl": [
+"start"
+],
+"r": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "spider",
+"art": "a",
+"ph": "spˈIdə",
+"pl": {
+"sbl": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Squid",
+"grp": "an",
+"us": {
+"w": "squid",
+"art": "a",
+"ph": "skwˈɪd",
+"pl": {
+"sbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "squid",
+"art": "a",
+"ph": "skwˈɪd",
+"pl": {
+"sbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Swan",
+"grp": "an",
+"us": {
+"w": "swan",
+"art": "a",
+"ph": "swˈɑn",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "swan",
+"art": "a",
+"ph": "swˈɒn",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Tiger",
+"grp": "an",
+"us": {
+"w": "tiger",
+"art": "a",
+"ph": "tˈIɡəɹ",
+"pl": {
+"t": [
+"start"
+],
+"r": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "tiger",
+"art": "a",
+"ph": "tˈIɡə",
+"pl": {
+"t": [
+"start"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Turkey",
+"grp": "an",
+"us": {
+"w": "turkey",
+"art": "a",
+"ph": "tˈɜɹki",
+"pl": {
+"t": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "turkey",
+"art": "a",
+"ph": "tˈɜːki",
+"pl": {
+"t": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Turtle",
+"grp": "an",
+"us": {
+"w": "turtle",
+"art": "a",
+"ph": "tˈɜɹɾᵊl",
+"pl": {
+"t": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "turtle",
+"art": "a",
+"ph": "tˈɜːtᵊl",
+"pl": {
+"t": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Unicorn",
+"grp": "an",
+"us": {
+"w": "unicorn",
+"art": "a",
+"ph": "jˈunəkˌɔɹn",
+"pl": {
+"y": [
+"start"
+],
+"n": [
+"end",
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "unicorn",
+"art": "a",
+"ph": "jˈuːnɪkɔːn",
+"pl": {
+"y": [
+"start"
+],
+"n": [
+"end",
+"mid"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Spouting whale",
+"grp": "an",
+"us": {
+"w": "whale",
+"art": "a",
+"ph": "wˈAl",
+"pl": {
+"w": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "whale",
+"art": "a",
+"ph": "wˈAl",
+"pl": {
+"w": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wolf",
+"grp": "an",
+"us": {
+"w": "wolf",
+"art": "a",
+"ph": "wˈʊlf",
+"pl": {
+"w": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wolf",
+"art": "a",
+"ph": "wˈʊlf",
+"pl": {
+"w": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Worm",
+"grp": "an",
+"us": {
+"w": "worm",
+"art": "a",
+"ph": "wˈɜɹm",
+"pl": {
+"w": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "worm",
+"art": "a",
+"ph": "wˈɜːm",
+"pl": {
+"w": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Zebra",
+"grp": "an",
+"us": {
+"w": "zebra",
+"art": "a",
+"ph": "zˈibɹə",
+"pl": {
+"z": [
+"start"
+]
+}
+},
+"uk": {
+"w": "zebra",
+"art": "a",
+"ph": "zˈɛbɹə",
+"pl": {
+"z": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Red apple",
+"grp": "fo",
+"us": {
+"w": "apple",
+"art": "a",
+"ph": "ˈæpᵊl",
+"pl": {
+"l": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "apple",
+"art": "a",
+"ph": "ˈapᵊl",
+"pl": {
+"l": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Avocado",
+"grp": "fo",
+"us": {
+"w": "avocado",
+"art": "a",
+"ph": "ˌɑvəkˈɑdO",
+"pl": {
+"v": [
+"mid"
+],
+"k": [
+"mid"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "avocado",
+"art": "a",
+"ph": "ˌavəkˈɑːdQ",
+"pl": {
+"v": [
+"mid"
+],
+"k": [
+"mid"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bagel",
+"grp": "fo",
+"us": {
+"w": "bagel",
+"art": "a",
+"ph": "bˈAɡᵊl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "bagel",
+"art": "a",
+"ph": "bˈAɡᵊl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Banana",
+"grp": "fo",
+"us": {
+"w": "banana",
+"art": "a",
+"ph": "bənˈænə",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "banana",
+"art": "a",
+"ph": "bənˈɑːnə",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Beans",
+"grp": "fo",
+"us": {
+"w": "beans",
+"art": "s",
+"ph": "bˈinz",
+"pl": {
+"b": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "beans",
+"art": "s",
+"ph": "bˈiːnz",
+"pl": {
+"b": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Blueberries",
+"grp": "fo",
+"us": {
+"w": "blueberries",
+"art": "s",
+"ph": "blˈubˌɛɹiz",
+"pl": {
+"lbl": [
+"start"
+],
+"z": [
+"end"
+],
+"b": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "blueberries",
+"art": "s",
+"ph": "blˈuːbəɹiz",
+"pl": {
+"lbl": [
+"start"
+],
+"z": [
+"end"
+],
+"b": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Baby bottle",
+"grp": "th",
+"us": {
+"w": "bottle",
+"art": "a",
+"ph": "bˈɑɾəl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "bottle",
+"art": "a",
+"ph": "bˈɒtᵊl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bread",
+"grp": "fo",
+"us": {
+"w": "bread",
+"art": "s",
+"ph": "bɹˈɛd",
+"pl": {
+"rbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bread",
+"art": "s",
+"ph": "bɹˈɛd",
+"pl": {
+"rbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Broccoli",
+"grp": "fo",
+"us": {
+"w": "broccoli",
+"art": "s",
+"ph": "bɹˈɑkəli",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "broccoli",
+"art": "s",
+"ph": "bɹˈɒkəli",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hamburger",
+"grp": "fo",
+"us": {
+"w": "burger",
+"art": "a",
+"ph": "bˈɜɹɡəɹ",
+"pl": {
+"b": [
+"start"
+],
+"r": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "burger",
+"art": "a",
+"ph": "bˈɜːɡə",
+"pl": {
+"b": [
+"start"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Butter",
+"grp": "fo",
+"us": {
+"w": "butter",
+"art": "s",
+"ph": "bˈʌɾəɹ",
+"pl": {
+"b": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "butter",
+"art": "s",
+"ph": "bˈʌtə",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Birthday cake",
+"grp": "fo",
+"us": {
+"w": "cake",
+"art": "a",
+"ph": "kˈAk",
+"pl": {
+"k": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "cake",
+"art": "a",
+"ph": "kˈAk",
+"pl": {
+"k": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Candy",
+"grp": "fo",
+"us": {
+"w": "candy",
+"art": "s",
+"ph": "kˈændi",
+"pl": {
+"k": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "sweet",
+"art": "a",
+"ph": "swˈiːt",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Carrot",
+"grp": "fo",
+"us": {
+"w": "carrot",
+"art": "a",
+"ph": "kˈɛɹət",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "carrot",
+"art": "a",
+"ph": "kˈaɹət",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cheese wedge",
+"grp": "fo",
+"us": {
+"w": "cheese",
+"art": "s",
+"ph": "ʧˈiz",
+"pl": {
+"ch": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "cheese",
+"art": "s",
+"ph": "ʧˈiːz",
+"pl": {
+"ch": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cherries",
+"grp": "fo",
+"us": {
+"w": "cherries",
+"art": "s",
+"ph": "ʧˈɛɹiz",
+"pl": {
+"ch": [
+"start"
+],
+"z": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "cherries",
+"art": "s",
+"ph": "ʧˈɛɹiz",
+"pl": {
+"ch": [
+"start"
+],
+"z": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hot pepper",
+"grp": "fo",
+"us": {
+"w": "chilli",
+"art": "a",
+"ph": "ʧˈɪli",
+"pl": {
+"ch": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "chilli",
+"art": "a",
+"ph": "ʧˈɪli",
+"pl": {
+"ch": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Chocolate bar",
+"grp": "fo",
+"us": {
+"w": "chocolate",
+"art": "s",
+"ph": "ʧˈɑkᵊlət",
+"pl": {
+"ch": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "chocolate",
+"art": "s",
+"ph": "ʧˈɒkᵊlət",
+"pl": {
+"ch": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Coconut",
+"grp": "fo",
+"us": {
+"w": "coconut",
+"art": "a",
+"ph": "kˈOkənˌʌt",
+"pl": {
+"k": [
+"mid",
+"start"
+],
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "coconut",
+"art": "a",
+"ph": "kˈQkənʌt",
+"pl": {
+"k": [
+"mid",
+"start"
+],
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hot beverage",
+"grp": "fo",
+"us": {
+"w": "coffee",
+"art": "s",
+"ph": "kˈɔfi",
+"pl": {
+"k": [
+"start"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "coffee",
+"art": "s",
+"ph": "kˈɒfi",
+"pl": {
+"k": [
+"start"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Soft ice cream",
+"grp": "fo",
+"us": {
+"w": "cone",
+"art": "a",
+"ph": "kˈOn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "cone",
+"art": "a",
+"ph": "kˈQn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cookie",
+"grp": "fo",
+"us": {
+"w": "cookie",
+"art": "a",
+"ph": "kˈʊki",
+"pl": {
+"k": [
+"mid",
+"start"
+]
+}
+},
+"uk": {
+"w": "cookie",
+"art": "a",
+"ph": "kˈʊki",
+"pl": {
+"k": [
+"mid",
+"start"
+]
+}
+}
+},
+{
+"pic": "Ear of corn",
+"grp": "fo",
+"us": {
+"w": "corn",
+"art": "s",
+"ph": "kˈɔɹn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "corn",
+"art": "s",
+"ph": "kˈɔːn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cucumber",
+"grp": "fo",
+"us": {
+"w": "cucumber",
+"art": "a",
+"ph": "kjˈukˌʌmbəɹ",
+"pl": {
+"k": [
+"mid",
+"start"
+],
+"r": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "cucumber",
+"art": "a",
+"ph": "kjˈuːkʌmbə",
+"pl": {
+"k": [
+"mid",
+"start"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cup with straw",
+"grp": "th",
+"us": {
+"w": "cup",
+"art": "a",
+"ph": "kˈʌp",
+"pl": {
+"k": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "cup",
+"art": "a",
+"ph": "kˈʌp",
+"pl": {
+"k": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cupcake",
+"grp": "fo",
+"us": {
+"w": "cupcake",
+"art": "a",
+"ph": "kˈʌpkˌAk",
+"pl": {
+"k": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "cupcake",
+"art": "a",
+"ph": "kˈʌpkAk",
+"pl": {
+"k": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Shortcake",
+"grp": "fo",
+"us": {
+"w": "dessert",
+"art": "s",
+"ph": "dəzˈɜɹt",
+"pl": {
+"d": [
+"start"
+],
+"t": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "dessert",
+"art": "s",
+"ph": "dɪzˈɜːt",
+"pl": {
+"d": [
+"start"
+],
+"t": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Shallow pan of food",
+"grp": "fo",
+"us": {
+"w": "dish",
+"art": "a",
+"ph": "dˈɪʃ",
+"pl": {
+"d": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+},
+"uk": {
+"w": "dish",
+"art": "a",
+"ph": "dˈɪʃ",
+"pl": {
+"d": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Doughnut",
+"grp": "fo",
+"us": {
+"w": "donut",
+"art": "a",
+"ph": "dˈOnʌt",
+"pl": {
+"d": [
+"start"
+],
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "donut",
+"art": "a",
+"ph": "dˈQnʌt",
+"pl": {
+"d": [
+"start"
+],
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Dumpling",
+"grp": "fo",
+"us": {
+"w": "dumpling",
+"art": "a",
+"ph": "dˈʌmplɪŋ",
+"pl": {
+"d": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+},
+"uk": {
+"w": "dumpling",
+"art": "a",
+"ph": "dˈʌmplɪŋ",
+"pl": {
+"d": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Egg",
+"grp": "fo",
+"us": {
+"w": "egg",
+"art": "a",
+"ph": "ˈɛɡ",
+"pl": {
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "egg",
+"art": "a",
+"ph": "ˈɛɡ",
+"pl": {
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "French fries",
+"grp": "fo",
+"us": {
+"w": "fries",
+"art": "s",
+"ph": "fɹˈIz",
+"pl": {
+"rbl": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "chips",
+"art": "s",
+"ph": "ʧˈɪps",
+"pl": {
+"ch": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Garlic",
+"grp": "fo",
+"us": {
+"w": "garlic",
+"art": "s",
+"ph": "ɡˈɑɹlɪk",
+"pl": {
+"g": [
+"start"
+],
+"k": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "garlic",
+"art": "s",
+"ph": "ɡˈɑːlɪk",
+"pl": {
+"g": [
+"start"
+],
+"k": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Ginger root",
+"grp": "fo",
+"us": {
+"w": "ginger",
+"art": "s",
+"ph": "ʤˈɪnʤəɹ",
+"pl": {
+"j": [
+"mid",
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ginger",
+"art": "s",
+"ph": "ʤˈɪnʤə",
+"pl": {
+"j": [
+"mid",
+"start"
+]
+}
+}
+},
+{
+"pic": "Grapes",
+"grp": "fo",
+"us": {
+"w": "grapes",
+"art": "s",
+"ph": "ɡɹˈAps",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "grapes",
+"art": "s",
+"ph": "ɡɹˈAps",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Honey pot",
+"grp": "fo",
+"us": {
+"w": "honey",
+"art": "s",
+"ph": "hˈʌni",
+"pl": {
+"h": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "honey",
+"art": "s",
+"ph": "hˈʌni",
+"pl": {
+"h": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Ice cream",
+"grp": "fo",
+"us": {
+"w": "ice cream",
+"art": "a",
+"ph": "ˈIs kɹˈim",
+"pl": {
+"m": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ice cream",
+"art": "a",
+"ph": "ˈIs kɹˈiːm",
+"pl": {
+"m": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Beverage box",
+"grp": "fo",
+"us": {
+"w": "juice",
+"art": "s",
+"ph": "ʤˈus",
+"pl": {
+"j": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "juice",
+"art": "s",
+"ph": "ʤˈuːs",
+"pl": {
+"j": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Kiwi fruit",
+"grp": "fo",
+"us": {
+"w": "kiwi",
+"art": "a",
+"ph": "kˈiwi",
+"pl": {
+"k": [
+"start"
+],
+"w": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "kiwi",
+"art": "a",
+"ph": "kˈiːwiː",
+"pl": {
+"k": [
+"start"
+],
+"w": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Lemon",
+"grp": "fo",
+"us": {
+"w": "lemon",
+"art": "a",
+"ph": "lˈɛmən",
+"pl": {
+"l": [
+"start"
+],
+"n": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "lemon",
+"art": "a",
+"ph": "lˈɛmən",
+"pl": {
+"l": [
+"start"
+],
+"n": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Leafy green",
+"grp": "fo",
+"us": {
+"w": "lettuce",
+"art": "s",
+"ph": "lˈɛɾəs",
+"pl": {
+"l": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "lettuce",
+"art": "s",
+"ph": "lˈɛtɪs",
+"pl": {
+"l": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Lime",
+"grp": "fo",
+"us": {
+"w": "lime",
+"art": "a",
+"ph": "lˈIm",
+"pl": {
+"l": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "lime",
+"art": "a",
+"ph": "lˈIm",
+"pl": {
+"l": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Lollipop",
+"grp": "fo",
+"us": {
+"w": "lollipop",
+"art": "a",
+"ph": "lˈɑlipˌɑp",
+"pl": {
+"l": [
+"mid",
+"start"
+],
+"p": [
+"end",
+"mid"
+]
+}
+},
+"uk": {
+"w": "lollipop",
+"art": "a",
+"ph": "lˈɒlɪpɒp",
+"pl": {
+"l": [
+"mid",
+"start"
+],
+"p": [
+"end",
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bento box",
+"grp": "fo",
+"us": {
+"w": "lunch",
+"art": "s",
+"ph": "lˈʌnʧ",
+"pl": {
+"l": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+},
+"uk": {
+"w": "lunch",
+"art": "s",
+"ph": "lˈʌnʧ",
+"pl": {
+"l": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Mango",
+"grp": "fo",
+"us": {
+"w": "mango",
+"art": "a",
+"ph": "mˈæŋɡO",
+"pl": {
+"m": [
+"start"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "mango",
+"art": "a",
+"ph": "mˈaŋɡQ",
+"pl": {
+"m": [
+"start"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Melon",
+"grp": "fo",
+"us": {
+"w": "melon",
+"art": "a",
+"ph": "mˈɛlən",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "melon",
+"art": "a",
+"ph": "mˈɛlən",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Glass of milk",
+"grp": "fo",
+"us": {
+"w": "milk",
+"art": "s",
+"ph": "mˈɪlk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "milk",
+"art": "s",
+"ph": "mˈɪlk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Mushroom",
+"grp": "fo",
+"us": {
+"w": "mushroom",
+"art": "a",
+"ph": "mˈʌʃɹˌum",
+"pl": {
+"m": [
+"end",
+"start"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "mushroom",
+"art": "a",
+"ph": "mˈʌʃɹuːm",
+"pl": {
+"m": [
+"end",
+"start"
+],
+"sh": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Steaming bowl",
+"grp": "fo",
+"us": {
+"w": "noodles",
+"art": "s",
+"ph": "nˈudᵊlz",
+"pl": {
+"n": [
+"start"
+],
+"z": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "noodles",
+"art": "s",
+"ph": "nˈuːdᵊlz",
+"pl": {
+"n": [
+"start"
+],
+"z": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Chestnut",
+"grp": "fo",
+"us": {
+"w": "nut",
+"art": "a",
+"ph": "nˈʌt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "nut",
+"art": "a",
+"ph": "nˈʌt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Olive",
+"grp": "fo",
+"us": {
+"w": "olive",
+"art": "a",
+"ph": "ˈɑləv",
+"pl": {
+"v": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "olive",
+"art": "a",
+"ph": "ˈɒlɪv",
+"pl": {
+"v": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Onion",
+"grp": "fo",
+"us": {
+"w": "onion",
+"art": "a",
+"ph": "ˈʌnjᵊn",
+"pl": {
+"n": [
+"end"
+],
+"y": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "onion",
+"art": "a",
+"ph": "ˈʌnjən",
+"pl": {
+"n": [
+"end"
+],
+"y": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Tangerine",
+"grp": "fo",
+"us": {
+"w": "orange",
+"art": "a",
+"ph": "ˈɔɹᵊnʤ",
+"pl": {
+"j": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "orange",
+"art": "a",
+"ph": "ˈɒɹɪnʤ",
+"pl": {
+"j": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cooking",
+"grp": "th",
+"us": {
+"w": "pan",
+"art": "a",
+"ph": "pˈæn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pan",
+"art": "a",
+"ph": "pˈan",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Pancakes",
+"grp": "fo",
+"us": {
+"w": "pancakes",
+"art": "s",
+"ph": "pˈænkˌAks",
+"pl": {
+"p": [
+"start"
+],
+"s": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "pancakes",
+"art": "s",
+"ph": "pˈankAks",
+"pl": {
+"p": [
+"start"
+],
+"s": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Peach",
+"grp": "fo",
+"us": {
+"w": "peach",
+"art": "a",
+"ph": "pˈiʧ",
+"pl": {
+"p": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+},
+"uk": {
+"w": "peach",
+"art": "a",
+"ph": "pˈiːʧ",
+"pl": {
+"p": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Peanuts",
+"grp": "fo",
+"us": {
+"w": "peanuts",
+"art": "s",
+"ph": "pˈinˌʌts",
+"pl": {
+"p": [
+"start"
+],
+"s": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "peanuts",
+"art": "s",
+"ph": "pˈiːnʌts",
+"pl": {
+"p": [
+"start"
+],
+"s": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Pear",
+"grp": "fo",
+"us": {
+"w": "pear",
+"art": "a",
+"ph": "pˈɛɹ",
+"pl": {
+"p": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pear",
+"art": "a",
+"ph": "pˈɛː",
+"pl": {
+"p": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Pea pod",
+"grp": "fo",
+"us": {
+"w": "peas",
+"art": "s",
+"ph": "pˈiz",
+"pl": {
+"p": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "peas",
+"art": "s",
+"ph": "pˈiːz",
+"pl": {
+"p": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bell pepper",
+"grp": "fo",
+"us": {
+"w": "pepper",
+"art": "a",
+"ph": "pˈɛpəɹ",
+"pl": {
+"p": [
+"mid",
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pepper",
+"art": "a",
+"ph": "pˈɛpə",
+"pl": {
+"p": [
+"mid",
+"start"
+]
+}
+}
+},
+{
+"pic": "Pie",
+"grp": "fo",
+"us": {
+"w": "pie",
+"art": "a",
+"ph": "pˈI",
+"pl": {
+"p": [
+"start"
+]
+}
+},
+"uk": {
+"w": "pie",
+"art": "a",
+"ph": "pˈI",
+"pl": {
+"p": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Pineapple",
+"grp": "fo",
+"us": {
+"w": "pineapple",
+"art": "a",
+"ph": "pˈInˌæpᵊl",
+"pl": {
+"p": [
+"mid",
+"start"
+],
+"l": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "pineapple",
+"art": "a",
+"ph": "pˈInˌapᵊl",
+"pl": {
+"p": [
+"mid",
+"start"
+],
+"l": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Pizza",
+"grp": "fo",
+"us": {
+"w": "pizza",
+"art": "s",
+"ph": "pˈitsə",
+"pl": {
+"p": [
+"start"
+]
+}
+},
+"uk": {
+"w": "pizza",
+"art": "s",
+"ph": "pˈiːtsə",
+"pl": {
+"p": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Popcorn",
+"grp": "fo",
+"us": {
+"w": "popcorn",
+"art": "s",
+"ph": "pˈɑpkˌɔɹn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "popcorn",
+"art": "s",
+"ph": "pˈɒpkɔːn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Pot of food",
+"grp": "th",
+"us": {
+"w": "pot",
+"art": "a",
+"ph": "pˈɑt",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pot",
+"art": "a",
+"ph": "pˈɒt",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Potato",
+"grp": "fo",
+"us": {
+"w": "potato",
+"art": "a",
+"ph": "pətˈAɾO",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "potato",
+"art": "a",
+"ph": "pətˈAtQ",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Pretzel",
+"grp": "fo",
+"us": {
+"w": "pretzel",
+"art": "a",
+"ph": "pɹˈɛtsᵊl",
+"pl": {
+"rbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pretzel",
+"art": "a",
+"ph": "pɹˈɛtsᵊl",
+"pl": {
+"rbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Custard",
+"grp": "fo",
+"us": {
+"w": "pudding",
+"art": "s",
+"ph": "pˈʊdɪŋ",
+"pl": {
+"p": [
+"start"
+],
+"ng": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "pudding",
+"art": "s",
+"ph": "pˈʊdɪŋ",
+"pl": {
+"p": [
+"start"
+],
+"ng": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Jack-o-lantern",
+"grp": "fo",
+"us": {
+"w": "pumpkin",
+"art": "a",
+"ph": "pˈʌmpkᵊn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pumpkin",
+"art": "a",
+"ph": "pˈʌmpkɪn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cooked rice",
+"grp": "fo",
+"us": {
+"w": "rice",
+"art": "s",
+"ph": "ɹˈIs",
+"pl": {
+"r": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "rice",
+"art": "s",
+"ph": "ɹˈIs",
+"pl": {
+"r": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Green salad",
+"grp": "fo",
+"us": {
+"w": "salad",
+"art": "s",
+"ph": "sˈæləd",
+"pl": {
+"s": [
+"start"
+],
+"d": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "salad",
+"art": "s",
+"ph": "sˈaləd",
+"pl": {
+"s": [
+"start"
+],
+"d": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Salt",
+"grp": "fo",
+"us": {
+"w": "salt",
+"art": "s",
+"ph": "sˈɔlt",
+"pl": {
+"s": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "salt",
+"art": "s",
+"ph": "sˈɒlt",
+"pl": {
+"s": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sandwich",
+"grp": "fo",
+"us": {
+"w": "sandwich",
+"art": "a",
+"ph": "sˈændwˌɪʧ",
+"pl": {
+"s": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sandwich",
+"art": "a",
+"ph": "sˈandwɪʧ",
+"pl": {
+"s": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bowl with spoon",
+"grp": "fo",
+"us": {
+"w": "soup",
+"art": "s",
+"ph": "sˈup",
+"pl": {
+"s": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "soup",
+"art": "s",
+"ph": "sˈuːp",
+"pl": {
+"s": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Spaghetti",
+"grp": "fo",
+"us": {
+"w": "spaghetti",
+"art": "s",
+"ph": "spəɡˈɛɾi",
+"pl": {
+"sbl": [
+"start"
+],
+"g": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "spaghetti",
+"art": "s",
+"ph": "spəɡˈɛti",
+"pl": {
+"sbl": [
+"start"
+],
+"g": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Strawberry",
+"grp": "fo",
+"us": {
+"w": "strawberry",
+"art": "a",
+"ph": "stɹˈɔbˌɛɹi",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"b": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "strawberry",
+"art": "a",
+"ph": "stɹˈɔːbəɹi",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"b": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Sushi",
+"grp": "fo",
+"us": {
+"w": "sushi",
+"art": "s",
+"ph": "sˈuʃi",
+"pl": {
+"s": [
+"start"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "sushi",
+"art": "s",
+"ph": "sˈuːʃi",
+"pl": {
+"s": [
+"start"
+],
+"sh": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Taco",
+"grp": "fo",
+"us": {
+"w": "taco",
+"art": "a",
+"ph": "tˈɑkO",
+"pl": {
+"t": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "taco",
+"art": "a",
+"ph": "tˈakQ",
+"pl": {
+"t": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Teacup without handle",
+"grp": "fo",
+"us": {
+"w": "tea",
+"art": "s",
+"ph": "tˈi",
+"pl": {
+"t": [
+"start"
+]
+}
+},
+"uk": {
+"w": "tea",
+"art": "s",
+"ph": "tˈiː",
+"pl": {
+"t": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Tomato",
+"grp": "fo",
+"us": {
+"w": "tomato",
+"art": "a",
+"ph": "təmˈAɾO",
+"pl": {
+"t": [
+"mid",
+"start"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "tomato",
+"art": "a",
+"ph": "təmˈɑːtQ",
+"pl": {
+"t": [
+"mid",
+"start"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Waffle",
+"grp": "fo",
+"us": {
+"w": "waffle",
+"art": "a",
+"ph": "wˈɑfəl",
+"pl": {
+"w": [
+"start"
+],
+"l": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "waffle",
+"art": "a",
+"ph": "wˈɒfᵊl",
+"pl": {
+"w": [
+"start"
+],
+"l": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Watermelon",
+"grp": "fo",
+"us": {
+"w": "watermelon",
+"art": "a",
+"ph": "wˈɔɾəɹmˌɛlən",
+"pl": {
+"w": [
+"start"
+],
+"n": [
+"end"
+],
+"t": [
+"mid"
+],
+"m": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "watermelon",
+"art": "a",
+"ph": "wˈɔːtəmˌɛlən",
+"pl": {
+"w": [
+"start"
+],
+"n": [
+"end"
+],
+"t": [
+"mid"
+],
+"m": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Burrito",
+"grp": "fo",
+"us": {
+"w": "wrap",
+"art": "a",
+"ph": "ɹˈæp",
+"pl": {
+"r": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wrap",
+"art": "a",
+"ph": "ɹˈap",
+"pl": {
+"r": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Beach with umbrella",
+"grp": "pl",
+"us": {
+"w": "beach",
+"art": "t",
+"ph": "bˈiʧ",
+"pl": {
+"b": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+},
+"uk": {
+"w": "beach",
+"art": "t",
+"ph": "bˈiːʧ",
+"pl": {
+"b": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bone",
+"grp": "th",
+"us": {
+"w": "bone",
+"art": "a",
+"ph": "bˈOn",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bone",
+"art": "a",
+"ph": "bˈQn",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bubbles",
+"grp": "na",
+"us": {
+"w": "bubbles",
+"art": "s",
+"ph": "bˈʌbᵊlz",
+"pl": {
+"b": [
+"mid",
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bubbles",
+"art": "s",
+"ph": "bˈʌbᵊlz",
+"pl": {
+"b": [
+"mid",
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cactus",
+"grp": "na",
+"us": {
+"w": "cactus",
+"art": "a",
+"ph": "kˈæktəs",
+"pl": {
+"k": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "cactus",
+"art": "a",
+"ph": "kˈaktəs",
+"pl": {
+"k": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cloud",
+"grp": "na",
+"us": {
+"w": "cloud",
+"art": "a",
+"ph": "klˈWd",
+"pl": {
+"lbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "cloud",
+"art": "a",
+"ph": "klˈWd",
+"pl": {
+"lbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Four leaf clover",
+"grp": "na",
+"us": {
+"w": "clover",
+"art": "a",
+"ph": "klˈOvəɹ",
+"pl": {
+"lbl": [
+"start"
+],
+"r": [
+"end"
+],
+"v": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "clover",
+"art": "a",
+"ph": "klˈQvə",
+"pl": {
+"lbl": [
+"start"
+],
+"v": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Comet",
+"grp": "na",
+"us": {
+"w": "comet",
+"art": "a",
+"ph": "kˈɑmət",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "comet",
+"art": "a",
+"ph": "kˈɒmɪt",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Desert",
+"grp": "pl",
+"us": {
+"w": "desert",
+"art": "t",
+"ph": "dˈɛzəɹt",
+"pl": {
+"d": [
+"start"
+],
+"t": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "desert",
+"art": "t",
+"ph": "dˈɛzət",
+"pl": {
+"d": [
+"start"
+],
+"t": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Globe showing asia-australia",
+"grp": "na",
+"us": {
+"w": "Earth",
+"art": "t",
+"ph": "ˈɜɹθ",
+"pl": {
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "Earth",
+"art": "t",
+"ph": "ˈɜːθ",
+"pl": {
+"th": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Feather",
+"grp": "na",
+"us": {
+"w": "feather",
+"art": "a",
+"ph": "fˈɛðəɹ",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "feather",
+"art": "a",
+"ph": "fˈɛðə",
+"pl": {
+"f": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Fire",
+"grp": "na",
+"us": {
+"w": "fire",
+"art": "a",
+"ph": "fˈIəɹ",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "fire",
+"art": "a",
+"ph": "fˈIə",
+"pl": {
+"f": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Hibiscus",
+"grp": "na",
+"us": {
+"w": "flower",
+"art": "a",
+"ph": "flˈWəɹ",
+"pl": {
+"lbl": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "flower",
+"art": "a",
+"ph": "flˈWə",
+"pl": {
+"lbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Fog",
+"grp": "na",
+"us": {
+"w": "fog",
+"art": "t",
+"ph": "fˈɔɡ",
+"pl": {
+"f": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "fog",
+"art": "t",
+"ph": "fˈɒɡ",
+"pl": {
+"f": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Globe showing europe-africa",
+"grp": "th",
+"us": {
+"w": "globe",
+"art": "a",
+"ph": "ɡlˈOb",
+"pl": {
+"lbl": [
+"start"
+],
+"b": [
+"end"
+]
+}
+},
+"uk": {
+"w": "globe",
+"art": "a",
+"ph": "ɡlˈQb",
+"pl": {
+"lbl": [
+"start"
+],
+"b": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Hole",
+"grp": "na",
+"us": {
+"w": "hole",
+"art": "a",
+"ph": "hˈOl",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "hole",
+"art": "a",
+"ph": "hˈQl",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Ice",
+"grp": "na",
+"us": {
+"w": "ice",
+"art": "s",
+"ph": "ˈIs",
+"pl": {
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ice",
+"art": "s",
+"ph": "ˈIs",
+"pl": {
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Desert island",
+"grp": "pl",
+"us": {
+"w": "island",
+"art": "a",
+"ph": "ˈIlənd",
+"pl": {
+"d": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "island",
+"art": "a",
+"ph": "ˈIlənd",
+"pl": {
+"d": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Leaf fluttering in wind",
+"grp": "na",
+"us": {
+"w": "leaf",
+"art": "a",
+"ph": "lˈif",
+"pl": {
+"l": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "leaf",
+"art": "a",
+"ph": "lˈiːf",
+"pl": {
+"l": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Fallen leaf",
+"grp": "na",
+"us": {
+"w": "leaves",
+"art": "s",
+"ph": "lˈivz",
+"pl": {
+"l": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "leaves",
+"art": "s",
+"ph": "lˈiːvz",
+"pl": {
+"l": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wood",
+"grp": "na",
+"us": {
+"w": "log",
+"art": "a",
+"ph": "lˈɔɡ",
+"pl": {
+"l": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "log",
+"art": "a",
+"ph": "lˈɒɡ",
+"pl": {
+"l": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Lotus",
+"grp": "na",
+"us": {
+"w": "lotus",
+"art": "a",
+"ph": "lˈOɾəs",
+"pl": {
+"l": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "lotus",
+"art": "a",
+"ph": "lˈQtəs",
+"pl": {
+"l": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Crescent moon",
+"grp": "na",
+"us": {
+"w": "moon",
+"art": "t",
+"ph": "mˈun",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "moon",
+"art": "t",
+"ph": "mˈuːn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Mountain",
+"grp": "na",
+"us": {
+"w": "mountain",
+"art": "a",
+"ph": "mˈWntᵊn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "mountain",
+"art": "a",
+"ph": "mˈWntɪn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Nest with eggs",
+"grp": "na",
+"us": {
+"w": "nest",
+"art": "a",
+"ph": "nˈɛst",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "nest",
+"art": "a",
+"ph": "nˈɛst",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Night with stars",
+"grp": "na",
+"us": {
+"w": "night",
+"art": "t",
+"ph": "nˈIt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "night",
+"art": "t",
+"ph": "nˈIt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Palm tree",
+"grp": "na",
+"us": {
+"w": "palm tree",
+"art": "a",
+"ph": "pˈɑlm tɹˈi",
+"pl": {
+"p": [
+"start"
+]
+}
+},
+"uk": {
+"w": "palm tree",
+"art": "a",
+"ph": "pˈɑːm tɹˈiː",
+"pl": {
+"p": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Ringed planet",
+"grp": "na",
+"us": {
+"w": "planet",
+"art": "a",
+"ph": "plˈænət",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "planet",
+"art": "a",
+"ph": "plˈanɪt",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Potted plant",
+"grp": "na",
+"us": {
+"w": "plant",
+"art": "a",
+"ph": "plˈænt",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "plant",
+"art": "a",
+"ph": "plˈɑːnt",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cloud with rain",
+"grp": "na",
+"us": {
+"w": "rain",
+"art": "t",
+"ph": "ɹˈAn",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "rain",
+"art": "t",
+"ph": "ɹˈAn",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Rainbow",
+"grp": "na",
+"us": {
+"w": "rainbow",
+"art": "a",
+"ph": "ɹˈAnbˌO",
+"pl": {
+"r": [
+"start"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "rainbow",
+"art": "a",
+"ph": "ɹˈAnbQ",
+"pl": {
+"r": [
+"start"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Rock",
+"grp": "na",
+"us": {
+"w": "rock",
+"art": "a",
+"ph": "ɹˈɑk",
+"pl": {
+"r": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "rock",
+"art": "a",
+"ph": "ɹˈɒk",
+"pl": {
+"r": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Rose",
+"grp": "na",
+"us": {
+"w": "rose",
+"art": "a",
+"ph": "ɹˈOz",
+"pl": {
+"r": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "rose",
+"art": "a",
+"ph": "ɹˈQz",
+"pl": {
+"r": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Spiral shell",
+"grp": "na",
+"us": {
+"w": "shell",
+"art": "a",
+"ph": "ʃˈɛl",
+"pl": {
+"sh": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shell",
+"art": "a",
+"ph": "ʃˈɛl",
+"pl": {
+"sh": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cloud with snow",
+"grp": "na",
+"us": {
+"w": "snow",
+"art": "t",
+"ph": "snˈO",
+"pl": {
+"sbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "snow",
+"art": "t",
+"ph": "snˈQ",
+"pl": {
+"sbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Snowflake",
+"grp": "na",
+"us": {
+"w": "snowflake",
+"art": "a",
+"ph": "snˈOflˌAk",
+"pl": {
+"sbl": [
+"start"
+],
+"k": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "snowflake",
+"art": "a",
+"ph": "snˈQflAk",
+"pl": {
+"sbl": [
+"start"
+],
+"k": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Snowman",
+"grp": "na",
+"us": {
+"w": "snowman",
+"art": "a",
+"ph": "snˈOmˌæn",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "snowman",
+"art": "a",
+"ph": "snˈQman",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Star",
+"grp": "na",
+"us": {
+"w": "star",
+"art": "a",
+"ph": "stˈɑɹ",
+"pl": {
+"sbl": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "star",
+"art": "a",
+"ph": "stˈɑː",
+"pl": {
+"sbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Cloud with lightning and rain",
+"grp": "na",
+"us": {
+"w": "storm",
+"art": "a",
+"ph": "stˈɔɹm",
+"pl": {
+"sbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "storm",
+"art": "a",
+"ph": "stˈɔːm",
+"pl": {
+"sbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sun",
+"grp": "na",
+"us": {
+"w": "sun",
+"art": "t",
+"ph": "sˈʌn",
+"pl": {
+"s": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sun",
+"art": "t",
+"ph": "sˈʌn",
+"pl": {
+"s": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sunflower",
+"grp": "na",
+"us": {
+"w": "sunflower",
+"art": "a",
+"ph": "sˈʌnflˌWəɹ",
+"pl": {
+"s": [
+"start"
+],
+"r": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "sunflower",
+"art": "a",
+"ph": "sˈʌnflˌWə",
+"pl": {
+"s": [
+"start"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Sunset",
+"grp": "na",
+"us": {
+"w": "sunset",
+"art": "a",
+"ph": "sˈʌnsˌɛt",
+"pl": {
+"s": [
+"mid",
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sunset",
+"art": "a",
+"ph": "sˈʌnsɛt",
+"pl": {
+"s": [
+"mid",
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cloud with lightning",
+"grp": "na",
+"us": {
+"w": "thunder",
+"art": "s",
+"ph": "θˈʌndəɹ",
+"pl": {
+"th": [
+"start"
+],
+"r": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "thunder",
+"art": "s",
+"ph": "θˈʌndə",
+"pl": {
+"th": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Tornado",
+"grp": "na",
+"us": {
+"w": "tornado",
+"art": "a",
+"ph": "tɔɹnˈAdO",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"mid"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "tornado",
+"art": "a",
+"ph": "tɔːnˈAdQ",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"mid"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Deciduous tree",
+"grp": "na",
+"us": {
+"w": "tree",
+"art": "a",
+"ph": "tɹˈi",
+"pl": {
+"rbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "tree",
+"art": "a",
+"ph": "tɹˈiː",
+"pl": {
+"rbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Tulip",
+"grp": "na",
+"us": {
+"w": "tulip",
+"art": "a",
+"ph": "tˈuləp",
+"pl": {
+"t": [
+"start"
+],
+"p": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "tulip",
+"art": "a",
+"ph": "tjˈuːlɪp",
+"pl": {
+"p": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Volcano",
+"grp": "na",
+"us": {
+"w": "volcano",
+"art": "a",
+"ph": "vɑlkˈAnO",
+"pl": {
+"v": [
+"start"
+],
+"k": [
+"mid"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "volcano",
+"art": "a",
+"ph": "vɒlkˈAnQ",
+"pl": {
+"v": [
+"start"
+],
+"k": [
+"mid"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Droplet",
+"grp": "na",
+"us": {
+"w": "water",
+"art": "s",
+"ph": "wˈɔɾəɹ",
+"pl": {
+"w": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "water",
+"art": "s",
+"ph": "wˈɔːtə",
+"pl": {
+"w": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Water wave",
+"grp": "na",
+"us": {
+"w": "wave",
+"art": "a",
+"ph": "wˈAv",
+"pl": {
+"w": [
+"start"
+],
+"v": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wave",
+"art": "a",
+"ph": "wˈAv",
+"pl": {
+"w": [
+"start"
+],
+"v": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Spider web",
+"grp": "na",
+"us": {
+"w": "web",
+"art": "a",
+"ph": "wˈɛb",
+"pl": {
+"w": [
+"start"
+],
+"b": [
+"end"
+]
+}
+},
+"uk": {
+"w": "web",
+"art": "a",
+"ph": "wˈɛb",
+"pl": {
+"w": [
+"start"
+],
+"b": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wind face",
+"grp": "na",
+"us": {
+"w": "wind",
+"art": "t",
+"ph": "wˈɪnd",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wind",
+"art": "t",
+"ph": "wˈɪnd",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Ambulance",
+"grp": "ve",
+"us": {
+"w": "ambulance",
+"art": "a",
+"ph": "ˈæmbjələns",
+"pl": {
+"s": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ambulance",
+"art": "a",
+"ph": "ˈambjʊləns",
+"pl": {
+"s": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bicycle",
+"grp": "ve",
+"us": {
+"w": "bike",
+"art": "a",
+"ph": "bˈIk",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bike",
+"art": "a",
+"ph": "bˈIk",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sailboat",
+"grp": "ve",
+"us": {
+"w": "boat",
+"art": "a",
+"ph": "bˈOt",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "boat",
+"art": "a",
+"ph": "bˈQt",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bus",
+"grp": "ve",
+"us": {
+"w": "bus",
+"art": "a",
+"ph": "bˈʌs",
+"pl": {
+"b": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bus",
+"art": "a",
+"ph": "bˈʌs",
+"pl": {
+"b": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Canoe",
+"grp": "ve",
+"us": {
+"w": "canoe",
+"art": "a",
+"ph": "kənˈu",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "canoe",
+"art": "a",
+"ph": "kənˈuː",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Automobile",
+"grp": "ve",
+"us": {
+"w": "car",
+"art": "a",
+"ph": "kˈɑɹ",
+"pl": {
+"k": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "car",
+"art": "a",
+"ph": "kˈɑː",
+"pl": {
+"k": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Ferry",
+"grp": "ve",
+"us": {
+"w": "ferry",
+"art": "a",
+"ph": "fˈɛɹi",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ferry",
+"art": "a",
+"ph": "fˈɛɹi",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Fire engine",
+"grp": "ve",
+"us": {
+"w": "fire engine",
+"art": "a",
+"ph": "fˈIəɹ ˈɛnʤən",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+],
+"j": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "fire engine",
+"art": "a",
+"ph": "fˈIə ˈɛnʤɪn",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+],
+"j": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Helicopter",
+"grp": "ve",
+"us": {
+"w": "helicopter",
+"art": "a",
+"ph": "hˈɛləkˌɑptəɹ",
+"pl": {
+"h": [
+"start"
+],
+"r": [
+"end"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "helicopter",
+"art": "a",
+"ph": "hˈɛlɪkɒptə",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Sport utility vehicle",
+"grp": "ve",
+"us": {
+"w": "jeep",
+"art": "a",
+"ph": "ʤˈip",
+"pl": {
+"j": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "jeep",
+"art": "a",
+"ph": "ʤˈiːp",
+"pl": {
+"j": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Small airplane",
+"grp": "ve",
+"us": {
+"w": "jet",
+"art": "a",
+"ph": "ʤˈɛt",
+"pl": {
+"j": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "jet",
+"art": "a",
+"ph": "ʤˈɛt",
+"pl": {
+"j": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Motorcycle",
+"grp": "ve",
+"us": {
+"w": "motorbike",
+"art": "a",
+"ph": "mˈOɾəɹbˌIk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+],
+"t": [
+"mid"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "motorbike",
+"art": "a",
+"ph": "mˈQtəbIk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+],
+"t": [
+"mid"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Parachute",
+"grp": "ve",
+"us": {
+"w": "parachute",
+"art": "a",
+"ph": "pˈɛɹəʃˌut",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+],
+"sh": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "parachute",
+"art": "a",
+"ph": "pˈaɹəʃuːt",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+],
+"sh": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Airplane",
+"grp": "ve",
+"us": {
+"w": "plane",
+"art": "a",
+"ph": "plˈAn",
+"pl": {
+"lbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "plane",
+"art": "a",
+"ph": "plˈAn",
+"pl": {
+"lbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Police car",
+"grp": "ve",
+"us": {
+"w": "police car",
+"art": "a",
+"ph": "pəlˈis kˈɑɹ",
+"pl": {
+"p": [
+"start"
+],
+"r": [
+"end"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "police car",
+"art": "a",
+"ph": "pʊlˈiːs kˈɑː",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Racing car",
+"grp": "ve",
+"us": {
+"w": "race car",
+"art": "a",
+"ph": "ɹˈAs kˈɑɹ",
+"pl": {
+"r": [
+"end",
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "race car",
+"art": "a",
+"ph": "ɹˈAs kˈɑː",
+"pl": {
+"r": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Auto rickshaw",
+"grp": "ve",
+"us": {
+"w": "rickshaw",
+"art": "a",
+"ph": "ɹˈɪkʃɔ",
+"pl": {
+"r": [
+"start"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "rickshaw",
+"art": "a",
+"ph": "ɹˈɪkʃɔː",
+"pl": {
+"r": [
+"start"
+],
+"sh": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Rocket",
+"grp": "ve",
+"us": {
+"w": "rocket",
+"art": "a",
+"ph": "ɹˈɑkət",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "rocket",
+"art": "a",
+"ph": "ɹˈɒkɪt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Kick scooter",
+"grp": "ve",
+"us": {
+"w": "scooter",
+"art": "a",
+"ph": "skˈuɾəɹ",
+"pl": {
+"sbl": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "scooter",
+"art": "a",
+"ph": "skˈuːtə",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Passenger ship",
+"grp": "ve",
+"us": {
+"w": "ship",
+"art": "a",
+"ph": "ʃˈɪp",
+"pl": {
+"sh": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ship",
+"art": "a",
+"ph": "ʃˈɪp",
+"pl": {
+"sh": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Skateboard",
+"grp": "ve",
+"us": {
+"w": "skateboard",
+"art": "a",
+"ph": "skˈAtbˌɔɹd",
+"pl": {
+"sbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "skateboard",
+"art": "a",
+"ph": "skˈAtbɔːd",
+"pl": {
+"sbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sled",
+"grp": "ve",
+"us": {
+"w": "sled",
+"art": "a",
+"ph": "slˈɛd",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sledge",
+"art": "a",
+"ph": "slˈɛʤ",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"j": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Flying saucer",
+"grp": "ve",
+"us": {
+"w": "spaceship",
+"art": "a",
+"ph": "spˈAsʃˌɪp",
+"pl": {
+"sbl": [
+"start"
+],
+"p": [
+"end"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "spaceship",
+"art": "a",
+"ph": "spˈAsʃɪp",
+"pl": {
+"sbl": [
+"start"
+],
+"p": [
+"end"
+],
+"sh": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Speedboat",
+"grp": "ve",
+"us": {
+"w": "speedboat",
+"art": "a",
+"ph": "spˈidbˌOt",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "speedboat",
+"art": "a",
+"ph": "spˈiːdbQt",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Taxi",
+"grp": "ve",
+"us": {
+"w": "taxi",
+"art": "a",
+"ph": "tˈæksi",
+"pl": {
+"t": [
+"start"
+],
+"s": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "taxi",
+"art": "a",
+"ph": "tˈaksi",
+"pl": {
+"t": [
+"start"
+],
+"s": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Tractor",
+"grp": "ve",
+"us": {
+"w": "tractor",
+"art": "a",
+"ph": "tɹˈæktəɹ",
+"pl": {
+"rbl": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "tractor",
+"art": "a",
+"ph": "tɹˈaktə",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Locomotive",
+"grp": "ve",
+"us": {
+"w": "train",
+"art": "a",
+"ph": "tɹˈAn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "train",
+"art": "a",
+"ph": "tɹˈAn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Tram",
+"grp": "ve",
+"us": {
+"w": "tram",
+"art": "a",
+"ph": "tɹˈæm",
+"pl": {
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "tram",
+"art": "a",
+"ph": "tɹˈam",
+"pl": {
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Delivery truck",
+"grp": "ve",
+"us": {
+"w": "truck",
+"art": "a",
+"ph": "tɹˈʌk",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "truck",
+"art": "a",
+"ph": "tɹˈʌk",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Minibus",
+"grp": "ve",
+"us": {
+"w": "van",
+"art": "a",
+"ph": "vˈæn",
+"pl": {
+"v": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "van",
+"art": "a",
+"ph": "vˈan",
+"pl": {
+"v": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wheel",
+"grp": "th",
+"us": {
+"w": "wheel",
+"art": "a",
+"ph": "wˈil",
+"pl": {
+"w": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wheel",
+"art": "a",
+"ph": "wˈiːl",
+"pl": {
+"w": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Anchor",
+"grp": "th",
+"us": {
+"w": "anchor",
+"art": "a",
+"ph": "ˈæŋkəɹ",
+"pl": {
+"r": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "anchor",
+"art": "a",
+"ph": "ˈaŋkə",
+"pl": {
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Backpack",
+"grp": "th",
+"us": {
+"w": "backpack",
+"art": "a",
+"ph": "bˈækpˌæk",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "backpack",
+"art": "a",
+"ph": "bˈakpak",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Name badge",
+"grp": "th",
+"us": {
+"w": "badge",
+"art": "a",
+"ph": "bˈæʤ",
+"pl": {
+"b": [
+"start"
+],
+"j": [
+"end"
+]
+}
+},
+"uk": {
+"w": "badge",
+"art": "a",
+"ph": "bˈaʤ",
+"pl": {
+"b": [
+"start"
+],
+"j": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Handbag",
+"grp": "th",
+"us": {
+"w": "bag",
+"art": "a",
+"ph": "bˈæɡ",
+"pl": {
+"b": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bag",
+"art": "a",
+"ph": "bˈaɡ",
+"pl": {
+"b": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Soccer ball",
+"grp": "th",
+"us": {
+"w": "ball",
+"art": "a",
+"ph": "bˈɔl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ball",
+"art": "a",
+"ph": "bˈɔːl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Balloon",
+"grp": "th",
+"us": {
+"w": "balloon",
+"art": "a",
+"ph": "bəlˈun",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "balloon",
+"art": "a",
+"ph": "bəlˈuːn",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Adhesive bandage",
+"grp": "th",
+"us": {
+"w": "bandage",
+"art": "a",
+"ph": "bˈændɪʤ",
+"pl": {
+"b": [
+"start"
+],
+"j": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "plaster",
+"art": "a",
+"ph": "plˈɑːstə",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Banjo",
+"grp": "th",
+"us": {
+"w": "banjo",
+"art": "a",
+"ph": "bˈænʤO",
+"pl": {
+"b": [
+"start"
+],
+"j": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "banjo",
+"art": "a",
+"ph": "bˈanʤQ",
+"pl": {
+"b": [
+"start"
+],
+"j": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Oil drum",
+"grp": "th",
+"us": {
+"w": "barrel",
+"art": "a",
+"ph": "bˈɛɹəl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "barrel",
+"art": "a",
+"ph": "bˈaɹəl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Baseball",
+"grp": "th",
+"us": {
+"w": "baseball",
+"art": "a",
+"ph": "bˈAsbˌɔl",
+"pl": {
+"b": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "baseball",
+"art": "a",
+"ph": "bˈAsbɔːl",
+"pl": {
+"b": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Basket",
+"grp": "th",
+"us": {
+"w": "basket",
+"art": "a",
+"ph": "bˈæskət",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "basket",
+"art": "a",
+"ph": "bˈɑːskɪt",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bathtub",
+"grp": "th",
+"us": {
+"w": "bath",
+"art": "a",
+"ph": "bˈæθ",
+"pl": {
+"b": [
+"start"
+],
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bath",
+"art": "a",
+"ph": "bˈɑːθ",
+"pl": {
+"b": [
+"start"
+],
+"th": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Battery",
+"grp": "th",
+"us": {
+"w": "battery",
+"art": "a",
+"ph": "bˈæɾəɹi",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "battery",
+"art": "a",
+"ph": "bˈatəɹi",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bed",
+"grp": "th",
+"us": {
+"w": "bed",
+"art": "a",
+"ph": "bˈɛd",
+"pl": {
+"b": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bed",
+"art": "a",
+"ph": "bˈɛd",
+"pl": {
+"b": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bell",
+"grp": "th",
+"us": {
+"w": "bell",
+"art": "a",
+"ph": "bˈɛl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bell",
+"art": "a",
+"ph": "bˈɛl",
+"pl": {
+"b": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wastebasket",
+"grp": "th",
+"us": {
+"w": "bin",
+"art": "a",
+"ph": "bˈɪn",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bin",
+"art": "a",
+"ph": "bˈɪn",
+"pl": {
+"b": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Open book",
+"grp": "th",
+"us": {
+"w": "book",
+"art": "a",
+"ph": "bˈʊk",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "book",
+"art": "a",
+"ph": "bˈʊk",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Boomerang",
+"grp": "th",
+"us": {
+"w": "boomerang",
+"art": "a",
+"ph": "bˈuməɹˌæŋ",
+"pl": {
+"b": [
+"start"
+],
+"ng": [
+"end"
+],
+"m": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "boomerang",
+"art": "a",
+"ph": "bˈuːməɹaŋ",
+"pl": {
+"b": [
+"start"
+],
+"ng": [
+"end"
+],
+"m": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hiking boot",
+"grp": "cl",
+"us": {
+"w": "boot",
+"art": "a",
+"ph": "bˈut",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "boot",
+"art": "a",
+"ph": "bˈuːt",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bowling",
+"grp": "do",
+"us": {
+"w": "bowling",
+"art": "0",
+"ph": "bˈOlɪŋ",
+"pl": {
+"b": [
+"start"
+],
+"ng": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "bowling",
+"art": "0",
+"ph": "bˈQlɪŋ",
+"pl": {
+"b": [
+"start"
+],
+"ng": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Package",
+"grp": "th",
+"us": {
+"w": "box",
+"art": "a",
+"ph": "bˈɑks",
+"pl": {
+"b": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "box",
+"art": "a",
+"ph": "bˈɒks",
+"pl": {
+"b": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Brick",
+"grp": "th",
+"us": {
+"w": "brick",
+"art": "a",
+"ph": "bɹˈɪk",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "brick",
+"art": "a",
+"ph": "bɹˈɪk",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bridge at night",
+"grp": "pl",
+"us": {
+"w": "bridge",
+"art": "a",
+"ph": "bɹˈɪʤ",
+"pl": {
+"rbl": [
+"start"
+],
+"j": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bridge",
+"art": "a",
+"ph": "bɹˈɪʤ",
+"pl": {
+"rbl": [
+"start"
+],
+"j": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Broom",
+"grp": "th",
+"us": {
+"w": "broom",
+"art": "a",
+"ph": "bɹˈum",
+"pl": {
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "broom",
+"art": "a",
+"ph": "bɹˈuːm",
+"pl": {
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Bucket",
+"grp": "th",
+"us": {
+"w": "bucket",
+"art": "a",
+"ph": "bˈʌkət",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "bucket",
+"art": "a",
+"ph": "bˈʌkɪt",
+"pl": {
+"b": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Camera",
+"grp": "th",
+"us": {
+"w": "camera",
+"art": "a",
+"ph": "kˈæməɹə",
+"pl": {
+"k": [
+"start"
+],
+"m": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "camera",
+"art": "a",
+"ph": "kˈaməɹə",
+"pl": {
+"k": [
+"start"
+],
+"m": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Candle",
+"grp": "th",
+"us": {
+"w": "candle",
+"art": "a",
+"ph": "kˈændᵊl",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "candle",
+"art": "a",
+"ph": "kˈandᵊl",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Billed cap",
+"grp": "cl",
+"us": {
+"w": "cap",
+"art": "a",
+"ph": "kˈæp",
+"pl": {
+"k": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "cap",
+"art": "a",
+"ph": "kˈap",
+"pl": {
+"k": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Castle",
+"grp": "pl",
+"us": {
+"w": "castle",
+"art": "a",
+"ph": "kˈæsᵊl",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"end"
+],
+"s": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "castle",
+"art": "a",
+"ph": "kˈɑːsᵊl",
+"pl": {
+"k": [
+"start"
+],
+"l": [
+"end"
+],
+"s": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Chains",
+"grp": "th",
+"us": {
+"w": "chain",
+"art": "a",
+"ph": "ʧˈAn",
+"pl": {
+"ch": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "chain",
+"art": "a",
+"ph": "ʧˈAn",
+"pl": {
+"ch": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Chair",
+"grp": "th",
+"us": {
+"w": "chair",
+"art": "a",
+"ph": "ʧˈɛɹ",
+"pl": {
+"ch": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "chair",
+"art": "a",
+"ph": "ʧˈɛː",
+"pl": {
+"ch": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Chess pawn",
+"grp": "do",
+"us": {
+"w": "chess",
+"art": "0",
+"ph": "ʧˈɛs",
+"pl": {
+"ch": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "chess",
+"art": "0",
+"ph": "ʧˈɛs",
+"pl": {
+"ch": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Chopsticks",
+"grp": "th",
+"us": {
+"w": "chopsticks",
+"art": "s",
+"ph": "ʧˈɑpstˌɪks",
+"pl": {
+"ch": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "chopsticks",
+"art": "s",
+"ph": "ʧˈɒpstɪks",
+"pl": {
+"ch": [
+"start"
+],
+"s": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Alarm clock",
+"grp": "th",
+"us": {
+"w": "clock",
+"art": "a",
+"ph": "klˈɑk",
+"pl": {
+"lbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "clock",
+"art": "a",
+"ph": "klˈɒk",
+"pl": {
+"lbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Coat",
+"grp": "cl",
+"us": {
+"w": "coat",
+"art": "a",
+"ph": "kˈOt",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "coat",
+"art": "a",
+"ph": "kˈQt",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Coin",
+"grp": "th",
+"us": {
+"w": "coin",
+"art": "a",
+"ph": "kˈYn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "coin",
+"art": "a",
+"ph": "kˈYn",
+"pl": {
+"k": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Hair pick",
+"grp": "th",
+"us": {
+"w": "comb",
+"art": "a",
+"ph": "kˈOm",
+"pl": {
+"k": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "comb",
+"art": "a",
+"ph": "kˈQm",
+"pl": {
+"k": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Compass",
+"grp": "th",
+"us": {
+"w": "compass",
+"art": "a",
+"ph": "kˈʌmpəs",
+"pl": {
+"k": [
+"start"
+],
+"s": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "compass",
+"art": "a",
+"ph": "kˈʌmpəs",
+"pl": {
+"k": [
+"start"
+],
+"s": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Couch and lamp",
+"grp": "th",
+"us": {
+"w": "couch",
+"art": "a",
+"ph": "kˈWʧ",
+"pl": {
+"k": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+},
+"uk": {
+"w": "couch",
+"art": "a",
+"ph": "kˈWʧ",
+"pl": {
+"k": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Crayon",
+"grp": "th",
+"us": {
+"w": "crayon",
+"art": "a",
+"ph": "kɹˈAˌɑn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "crayon",
+"art": "a",
+"ph": "kɹˈAən",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cricket game",
+"grp": "do",
+"us": {
+"w": "cricket",
+"art": "0",
+"ph": "kɹˈɪkɪt",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "cricket",
+"art": "0",
+"ph": "kɹˈɪkɪt",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"end"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Crown",
+"grp": "cl",
+"us": {
+"w": "crown",
+"art": "a",
+"ph": "kɹˈWn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "crown",
+"art": "a",
+"ph": "kɹˈWn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Game die",
+"grp": "th",
+"us": {
+"w": "dice",
+"art": "a",
+"ph": "dˈIs",
+"pl": {
+"d": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "dice",
+"art": "a",
+"ph": "dˈIs",
+"pl": {
+"d": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Door",
+"grp": "th",
+"us": {
+"w": "door",
+"art": "a",
+"ph": "dˈɔɹ",
+"pl": {
+"d": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "door",
+"art": "a",
+"ph": "dˈɔː",
+"pl": {
+"d": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Dress",
+"grp": "cl",
+"us": {
+"w": "dress",
+"art": "a",
+"ph": "dɹˈɛs",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "dress",
+"art": "a",
+"ph": "dɹˈɛs",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Drum",
+"grp": "th",
+"us": {
+"w": "drum",
+"art": "a",
+"ph": "dɹˈʌm",
+"pl": {
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "drum",
+"art": "a",
+"ph": "dɹˈʌm",
+"pl": {
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Incoming envelope",
+"grp": "th",
+"us": {
+"w": "envelope",
+"art": "a",
+"ph": "ˈɛnvəlˌOp",
+"pl": {
+"p": [
+"end"
+],
+"v": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "envelope",
+"art": "a",
+"ph": "ˈɛnvəlQp",
+"pl": {
+"p": [
+"end"
+],
+"v": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Folding hand fan",
+"grp": "th",
+"us": {
+"w": "fan",
+"art": "a",
+"ph": "fˈæn",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "fan",
+"art": "a",
+"ph": "fˈan",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Fireworks",
+"grp": "th",
+"us": {
+"w": "fireworks",
+"art": "s",
+"ph": "fˈIəɹwˌɜɹks",
+"pl": {
+"f": [
+"start"
+],
+"s": [
+"end"
+],
+"w": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "fireworks",
+"art": "s",
+"ph": "fˈIəwəːks",
+"pl": {
+"f": [
+"start"
+],
+"s": [
+"end"
+],
+"w": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Triangular flag",
+"grp": "th",
+"us": {
+"w": "flag",
+"art": "a",
+"ph": "flˈæɡ",
+"pl": {
+"lbl": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "flag",
+"art": "a",
+"ph": "flˈaɡ",
+"pl": {
+"lbl": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Flashlight",
+"grp": "th",
+"us": {
+"w": "flashlight",
+"art": "a",
+"ph": "flˈæʃlˌIt",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "torch",
+"art": "a",
+"ph": "tˈɔːʧ",
+"pl": {
+"t": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Thong sandal",
+"grp": "cl",
+"us": {
+"w": "flip-flop",
+"art": "a",
+"ph": "flˈɪpflˌɑp",
+"pl": {
+"lbl": [
+"start"
+],
+"p": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "flip-flop",
+"art": "a",
+"ph": "flˈɪpflɒp",
+"pl": {
+"lbl": [
+"start"
+],
+"p": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Flute",
+"grp": "th",
+"us": {
+"w": "flute",
+"art": "a",
+"ph": "flˈut",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "flute",
+"art": "a",
+"ph": "flˈuːt",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Fountain",
+"grp": "pl",
+"us": {
+"w": "fountain",
+"art": "a",
+"ph": "fˈWntᵊn",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "fountain",
+"art": "a",
+"ph": "fˈWntɪn",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Video game",
+"grp": "th",
+"us": {
+"w": "game",
+"art": "a",
+"ph": "ɡˈAm",
+"pl": {
+"g": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "game",
+"art": "a",
+"ph": "ɡˈAm",
+"pl": {
+"g": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Gear",
+"grp": "th",
+"us": {
+"w": "gear",
+"art": "a",
+"ph": "ɡˈɪɹ",
+"pl": {
+"g": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "gear",
+"art": "a",
+"ph": "ɡˈɪə",
+"pl": {
+"g": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Gem stone",
+"grp": "th",
+"us": {
+"w": "gem",
+"art": "a",
+"ph": "ʤˈɛm",
+"pl": {
+"j": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "gem",
+"art": "a",
+"ph": "ʤˈɛm",
+"pl": {
+"j": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wrapped gift",
+"grp": "th",
+"us": {
+"w": "gift",
+"art": "a",
+"ph": "ɡˈɪft",
+"pl": {
+"g": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "gift",
+"art": "a",
+"ph": "ɡˈɪft",
+"pl": {
+"g": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Glasses",
+"grp": "cl",
+"us": {
+"w": "glasses",
+"art": "s",
+"ph": "ɡlˈæsᵻz",
+"pl": {
+"lbl": [
+"start"
+],
+"z": [
+"end"
+],
+"s": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "glasses",
+"art": "s",
+"ph": "ɡlˈɑːsɪz",
+"pl": {
+"lbl": [
+"start"
+],
+"z": [
+"end"
+],
+"s": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Boxing glove",
+"grp": "cl",
+"us": {
+"w": "glove",
+"art": "a",
+"ph": "ɡlˈʌv",
+"pl": {
+"lbl": [
+"start"
+],
+"v": [
+"end"
+]
+}
+},
+"uk": {
+"w": "glove",
+"art": "a",
+"ph": "ɡlˈʌv",
+"pl": {
+"lbl": [
+"start"
+],
+"v": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Gloves",
+"grp": "cl",
+"us": {
+"w": "gloves",
+"art": "s",
+"ph": "ɡlˈʌvz",
+"pl": {
+"lbl": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "gloves",
+"art": "s",
+"ph": "ɡlˈʌvz",
+"pl": {
+"lbl": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Goggles",
+"grp": "cl",
+"us": {
+"w": "goggles",
+"art": "s",
+"ph": "ɡˈɑɡᵊlz",
+"pl": {
+"g": [
+"mid",
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "goggles",
+"art": "s",
+"ph": "ɡˈɒɡᵊlz",
+"pl": {
+"g": [
+"mid",
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Guitar",
+"grp": "th",
+"us": {
+"w": "guitar",
+"art": "a",
+"ph": "ɡətˈɑɹ",
+"pl": {
+"g": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "guitar",
+"art": "a",
+"ph": "ɡɪtˈɑː",
+"pl": {
+"g": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hammer",
+"grp": "th",
+"us": {
+"w": "hammer",
+"art": "a",
+"ph": "hˈæməɹ",
+"pl": {
+"h": [
+"start"
+],
+"r": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hammer",
+"art": "a",
+"ph": "hˈamə",
+"pl": {
+"h": [
+"start"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Top hat",
+"grp": "cl",
+"us": {
+"w": "hat",
+"art": "a",
+"ph": "hˈæt",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "hat",
+"art": "a",
+"ph": "hˈat",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Headphone",
+"grp": "th",
+"us": {
+"w": "headphones",
+"art": "s",
+"ph": "hˈɛdfˌOnz",
+"pl": {
+"h": [
+"start"
+],
+"z": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "headphones",
+"art": "s",
+"ph": "hˈɛdfQnz",
+"pl": {
+"h": [
+"start"
+],
+"z": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Red heart",
+"grp": "bo",
+"us": {
+"w": "heart",
+"art": "a",
+"ph": "hˈɑɹt",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "heart",
+"art": "a",
+"ph": "hˈɑːt",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Field hockey",
+"grp": "do",
+"us": {
+"w": "hockey",
+"art": "0",
+"ph": "hˈɑki",
+"pl": {
+"h": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hockey",
+"art": "0",
+"ph": "hˈɒki",
+"pl": {
+"h": [
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hook",
+"grp": "th",
+"us": {
+"w": "hook",
+"art": "a",
+"ph": "hˈʊk",
+"pl": {
+"h": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "hook",
+"art": "a",
+"ph": "hˈʊk",
+"pl": {
+"h": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "House",
+"grp": "pl",
+"us": {
+"w": "house",
+"art": "a",
+"ph": "hˈWs",
+"pl": {
+"h": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "house",
+"art": "a",
+"ph": "hˈWs",
+"pl": {
+"h": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Hut",
+"grp": "pl",
+"us": {
+"w": "hut",
+"art": "a",
+"ph": "hˈʌt",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "hut",
+"art": "a",
+"ph": "hˈʌt",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Jar",
+"grp": "th",
+"us": {
+"w": "jar",
+"art": "a",
+"ph": "ʤˈɑɹ",
+"pl": {
+"j": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "jar",
+"art": "a",
+"ph": "ʤˈɑː",
+"pl": {
+"j": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Jeans",
+"grp": "cl",
+"us": {
+"w": "jeans",
+"art": "s",
+"ph": "ʤˈinz",
+"pl": {
+"j": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "jeans",
+"art": "s",
+"ph": "ʤˈiːnz",
+"pl": {
+"j": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Martial arts uniform",
+"grp": "do",
+"us": {
+"w": "karate",
+"art": "0",
+"ph": "kəɹˈɑɾi",
+"pl": {
+"k": [
+"start"
+],
+"r": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "karate",
+"art": "0",
+"ph": "kəɹˈɑːti",
+"pl": {
+"k": [
+"start"
+],
+"r": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Key",
+"grp": "th",
+"us": {
+"w": "key",
+"art": "a",
+"ph": "kˈi",
+"pl": {
+"k": [
+"start"
+]
+}
+},
+"uk": {
+"w": "key",
+"art": "a",
+"ph": "kˈiː",
+"pl": {
+"k": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Keyboard",
+"grp": "th",
+"us": {
+"w": "keyboard",
+"art": "a",
+"ph": "kˈibˌɔɹd",
+"pl": {
+"k": [
+"start"
+],
+"d": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "keyboard",
+"art": "a",
+"ph": "kˈiːbɔːd",
+"pl": {
+"k": [
+"start"
+],
+"d": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Kite",
+"grp": "th",
+"us": {
+"w": "kite",
+"art": "a",
+"ph": "kˈIt",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "kite",
+"art": "a",
+"ph": "kˈIt",
+"pl": {
+"k": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Knot",
+"grp": "th",
+"us": {
+"w": "knot",
+"art": "a",
+"ph": "nˈɑt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "knot",
+"art": "a",
+"ph": "nˈɒt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Ladder",
+"grp": "th",
+"us": {
+"w": "ladder",
+"art": "a",
+"ph": "lˈædəɹ",
+"pl": {
+"l": [
+"start"
+],
+"r": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ladder",
+"art": "a",
+"ph": "lˈadə",
+"pl": {
+"l": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Diya lamp",
+"grp": "th",
+"us": {
+"w": "lamp",
+"art": "a",
+"ph": "lˈæmp",
+"pl": {
+"l": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "lamp",
+"art": "a",
+"ph": "lˈamp",
+"pl": {
+"l": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Laptop",
+"grp": "th",
+"us": {
+"w": "laptop",
+"art": "a",
+"ph": "lˈæptˌɑp",
+"pl": {
+"l": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "laptop",
+"art": "a",
+"ph": "lˈaptɒp",
+"pl": {
+"l": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Envelope",
+"grp": "th",
+"us": {
+"w": "letter",
+"art": "a",
+"ph": "lˈɛɾəɹ",
+"pl": {
+"l": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "letter",
+"art": "a",
+"ph": "lˈɛtə",
+"pl": {
+"l": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Light bulb",
+"grp": "th",
+"us": {
+"w": "light",
+"art": "a",
+"ph": "lˈIt",
+"pl": {
+"l": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "light",
+"art": "a",
+"ph": "lˈIt",
+"pl": {
+"l": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Lipstick",
+"grp": "th",
+"us": {
+"w": "lipstick",
+"art": "a",
+"ph": "lˈɪpstˌɪk",
+"pl": {
+"l": [
+"start"
+],
+"k": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "lipstick",
+"art": "a",
+"ph": "lˈɪpstɪk",
+"pl": {
+"l": [
+"start"
+],
+"k": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Locked",
+"grp": "th",
+"us": {
+"w": "lock",
+"art": "a",
+"ph": "lˈɑk",
+"pl": {
+"l": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "lock",
+"art": "a",
+"ph": "lˈɒk",
+"pl": {
+"l": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Lotion bottle",
+"grp": "th",
+"us": {
+"w": "lotion",
+"art": "s",
+"ph": "lˈOʃən",
+"pl": {
+"l": [
+"start"
+],
+"n": [
+"end"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "lotion",
+"art": "s",
+"ph": "lˈQʃᵊn",
+"pl": {
+"l": [
+"start"
+],
+"n": [
+"end"
+],
+"sh": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Magnet",
+"grp": "th",
+"us": {
+"w": "magnet",
+"art": "a",
+"ph": "mˈæɡnət",
+"pl": {
+"m": [
+"start"
+],
+"t": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "magnet",
+"art": "a",
+"ph": "mˈaɡnɪt",
+"pl": {
+"m": [
+"start"
+],
+"t": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "World map",
+"grp": "th",
+"us": {
+"w": "map",
+"art": "a",
+"ph": "mˈæp",
+"pl": {
+"m": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "map",
+"art": "a",
+"ph": "mˈap",
+"pl": {
+"m": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Diving mask",
+"grp": "cl",
+"us": {
+"w": "mask",
+"art": "a",
+"ph": "mˈæsk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "mask",
+"art": "a",
+"ph": "mˈɑːsk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sports medal",
+"grp": "th",
+"us": {
+"w": "medal",
+"art": "a",
+"ph": "mˈɛdᵊl",
+"pl": {
+"m": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "medal",
+"art": "a",
+"ph": "mˈɛdᵊl",
+"pl": {
+"m": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Megaphone",
+"grp": "th",
+"us": {
+"w": "megaphone",
+"art": "a",
+"ph": "mˈɛɡəfˌOn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"g": [
+"mid"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "megaphone",
+"art": "a",
+"ph": "mˈɛɡəfQn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"g": [
+"mid"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Microphone",
+"grp": "th",
+"us": {
+"w": "microphone",
+"art": "a",
+"ph": "mˈIkɹəfˌOn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "microphone",
+"art": "a",
+"ph": "mˈIkɹəfQn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Microscope",
+"grp": "th",
+"us": {
+"w": "microscope",
+"art": "a",
+"ph": "mˈIkɹəskˌOp",
+"pl": {
+"m": [
+"start"
+],
+"p": [
+"end"
+],
+"r": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "microscope",
+"art": "a",
+"ph": "mˈIkɹəskQp",
+"pl": {
+"m": [
+"start"
+],
+"p": [
+"end"
+],
+"r": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Mirror",
+"grp": "th",
+"us": {
+"w": "mirror",
+"art": "a",
+"ph": "mˈɪɹəɹ",
+"pl": {
+"m": [
+"start"
+],
+"r": [
+"end",
+"mid"
+]
+}
+},
+"uk": {
+"w": "mirror",
+"art": "a",
+"ph": "mˈɪɹə",
+"pl": {
+"m": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Money bag",
+"grp": "th",
+"us": {
+"w": "money",
+"art": "s",
+"ph": "mˈʌni",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "money",
+"art": "s",
+"ph": "mˈʌni",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Clapper board",
+"grp": "th",
+"us": {
+"w": "movie",
+"art": "a",
+"ph": "mˈuvi",
+"pl": {
+"m": [
+"start"
+],
+"v": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "film",
+"art": "a",
+"ph": "fˈɪlm",
+"pl": {
+"f": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Musical notes",
+"grp": "th",
+"us": {
+"w": "music",
+"art": "s",
+"ph": "mjˈuzɪk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "music",
+"art": "s",
+"ph": "mjˈuːzɪk",
+"pl": {
+"m": [
+"start"
+],
+"k": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Sewing needle",
+"grp": "th",
+"us": {
+"w": "needle",
+"art": "a",
+"ph": "nˈidᵊl",
+"pl": {
+"n": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "needle",
+"art": "a",
+"ph": "nˈiːdᵊl",
+"pl": {
+"n": [
+"start"
+],
+"l": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Goal net",
+"grp": "th",
+"us": {
+"w": "net",
+"art": "a",
+"ph": "nˈɛt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "net",
+"art": "a",
+"ph": "nˈɛt",
+"pl": {
+"n": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Newspaper",
+"grp": "th",
+"us": {
+"w": "newspaper",
+"art": "a",
+"ph": "nˈuzpˌApəɹ",
+"pl": {
+"n": [
+"start"
+],
+"r": [
+"end"
+],
+"z": [
+"mid"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "newspaper",
+"art": "a",
+"ph": "njˈuːzpApə",
+"pl": {
+"z": [
+"mid"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Notebook",
+"grp": "th",
+"us": {
+"w": "notebook",
+"art": "a",
+"ph": "nˈOtbˌʊk",
+"pl": {
+"n": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "notebook",
+"art": "a",
+"ph": "nˈQtbʊk",
+"pl": {
+"n": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Page facing up",
+"grp": "th",
+"us": {
+"w": "page",
+"art": "a",
+"ph": "pˈAʤ",
+"pl": {
+"p": [
+"start"
+],
+"j": [
+"end"
+]
+}
+},
+"uk": {
+"w": "page",
+"art": "a",
+"ph": "pˈAʤ",
+"pl": {
+"p": [
+"start"
+],
+"j": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Artist palette",
+"grp": "th",
+"us": {
+"w": "paint",
+"art": "s",
+"ph": "pˈAnt",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "paint",
+"art": "s",
+"ph": "pˈAnt",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Paintbrush",
+"grp": "th",
+"us": {
+"w": "paintbrush",
+"art": "a",
+"ph": "pˈAntbɹˌʌʃ",
+"pl": {
+"p": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+},
+"uk": {
+"w": "paintbrush",
+"art": "a",
+"ph": "pˈAntbɹʌʃ",
+"pl": {
+"p": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Paperclip",
+"grp": "th",
+"us": {
+"w": "paperclip",
+"art": "a",
+"ph": "pˈApəɹklˌɪp",
+"pl": {
+"p": [
+"end",
+"mid",
+"start"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "paperclip",
+"art": "a",
+"ph": "pˈApəklˌɪp",
+"pl": {
+"p": [
+"end",
+"mid",
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Party popper",
+"grp": "do",
+"us": {
+"w": "party",
+"art": "a",
+"ph": "pˈɑɹɾi",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "party",
+"art": "a",
+"ph": "pˈɑːti",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Pen",
+"grp": "th",
+"us": {
+"w": "pen",
+"art": "a",
+"ph": "pˈɛn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pen",
+"art": "a",
+"ph": "pˈɛn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Pencil",
+"grp": "th",
+"us": {
+"w": "pencil",
+"art": "a",
+"ph": "pˈɛnsᵊl",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"end"
+],
+"s": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "pencil",
+"art": "a",
+"ph": "pˈɛnsᵊl",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"end"
+],
+"s": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Mobile phone",
+"grp": "th",
+"us": {
+"w": "phone",
+"art": "a",
+"ph": "fˈOn",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "phone",
+"art": "a",
+"ph": "fˈQn",
+"pl": {
+"f": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Musical keyboard",
+"grp": "th",
+"us": {
+"w": "piano",
+"art": "a",
+"ph": "piˈænO",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "piano",
+"art": "a",
+"ph": "pɪˈanQ",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Framed picture",
+"grp": "th",
+"us": {
+"w": "picture",
+"art": "a",
+"ph": "pˈɪkʧəɹ",
+"pl": {
+"p": [
+"start"
+],
+"r": [
+"end"
+],
+"ch": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "picture",
+"art": "a",
+"ph": "pˈɪkʧə",
+"pl": {
+"p": [
+"start"
+],
+"ch": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Pushpin",
+"grp": "th",
+"us": {
+"w": "pin",
+"art": "a",
+"ph": "pˈɪn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "pin",
+"art": "a",
+"ph": "pˈɪn",
+"pl": {
+"p": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Fork and knife with plate",
+"grp": "th",
+"us": {
+"w": "plate",
+"art": "a",
+"ph": "plˈAt",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "plate",
+"art": "a",
+"ph": "plˈAt",
+"pl": {
+"lbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Postbox",
+"grp": "th",
+"us": {
+"w": "mailbox",
+"art": "a",
+"ph": "mˈAlbˌɑks",
+"pl": {
+"m": [
+"start"
+],
+"s": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "postbox",
+"art": "a",
+"ph": "pˈQstbɒks",
+"pl": {
+"p": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Printer",
+"grp": "th",
+"us": {
+"w": "printer",
+"art": "a",
+"ph": "pɹˈɪntəɹ",
+"pl": {
+"rbl": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "printer",
+"art": "a",
+"ph": "pɹˈɪntə",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Purse",
+"grp": "th",
+"us": {
+"w": "purse",
+"art": "a",
+"ph": "pˈɜɹs",
+"pl": {
+"p": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "purse",
+"art": "a",
+"ph": "pˈɜːs",
+"pl": {
+"p": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Puzzle piece",
+"grp": "th",
+"us": {
+"w": "puzzle",
+"art": "a",
+"ph": "pˈʌzᵊl",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "puzzle",
+"art": "a",
+"ph": "pˈʌzᵊl",
+"pl": {
+"p": [
+"start"
+],
+"l": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Radio",
+"grp": "th",
+"us": {
+"w": "radio",
+"art": "a",
+"ph": "ɹˈAdiO",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "radio",
+"art": "a",
+"ph": "ɹˈAdɪQ",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Ribbon",
+"grp": "th",
+"us": {
+"w": "ribbon",
+"art": "a",
+"ph": "ɹˈɪbən",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ribbon",
+"art": "a",
+"ph": "ɹˈɪbᵊn",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Ring",
+"grp": "th",
+"us": {
+"w": "ring",
+"art": "a",
+"ph": "ɹˈɪŋ",
+"pl": {
+"r": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ring",
+"art": "a",
+"ph": "ɹˈɪŋ",
+"pl": {
+"r": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Robot",
+"grp": "th",
+"us": {
+"w": "robot",
+"art": "a",
+"ph": "ɹˈObˌɑt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "robot",
+"art": "a",
+"ph": "ɹˈQbɒt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Roller coaster",
+"grp": "pl",
+"us": {
+"w": "roller coaster",
+"art": "a",
+"ph": "ɹˈOləɹ kˈOstəɹ",
+"pl": {
+"r": [
+"end",
+"start"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "roller coaster",
+"art": "a",
+"ph": "ɹˈQlə kˈQstə",
+"pl": {
+"r": [
+"start"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Roller skate",
+"grp": "th",
+"us": {
+"w": "roller skate",
+"art": "a",
+"ph": "ɹˈOləɹ skˈAt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "roller skate",
+"art": "a",
+"ph": "ɹˈQlə skˈAt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Straight ruler",
+"grp": "th",
+"us": {
+"w": "ruler",
+"art": "a",
+"ph": "ɹˈuləɹ",
+"pl": {
+"r": [
+"end",
+"start"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ruler",
+"art": "a",
+"ph": "ɹˈuːlə",
+"pl": {
+"r": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Sari",
+"grp": "cl",
+"us": {
+"w": "sari",
+"art": "a",
+"ph": "sˈɑɹi",
+"pl": {
+"s": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "sari",
+"art": "a",
+"ph": "sˈɑːɹi",
+"pl": {
+"s": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Carpentry saw",
+"grp": "th",
+"us": {
+"w": "saw",
+"art": "a",
+"ph": "sˈɔ",
+"pl": {
+"s": [
+"start"
+]
+}
+},
+"uk": {
+"w": "saw",
+"art": "a",
+"ph": "sˈɔː",
+"pl": {
+"s": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Saxophone",
+"grp": "th",
+"us": {
+"w": "saxophone",
+"art": "a",
+"ph": "sˈæksəfˌOn",
+"pl": {
+"s": [
+"mid",
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "saxophone",
+"art": "a",
+"ph": "sˈaksəfQn",
+"pl": {
+"s": [
+"mid",
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Scarf",
+"grp": "cl",
+"us": {
+"w": "scarf",
+"art": "a",
+"ph": "skˈɑɹf",
+"pl": {
+"sbl": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "scarf",
+"art": "a",
+"ph": "skˈɑːf",
+"pl": {
+"sbl": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Scissors",
+"grp": "th",
+"us": {
+"w": "scissors",
+"art": "s",
+"ph": "sˈɪzəɹz",
+"pl": {
+"s": [
+"start"
+],
+"z": [
+"end",
+"mid"
+]
+}
+},
+"uk": {
+"w": "scissors",
+"art": "s",
+"ph": "sˈɪzəz",
+"pl": {
+"s": [
+"start"
+],
+"z": [
+"end",
+"mid"
+]
+}
+}
+},
+{
+"pic": "Screwdriver",
+"grp": "th",
+"us": {
+"w": "screwdriver",
+"art": "a",
+"ph": "skɹˈudɹˌIvəɹ",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"r": [
+"end"
+],
+"v": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "screwdriver",
+"art": "a",
+"ph": "skɹˈuːdɹIvə",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"v": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Shield",
+"grp": "th",
+"us": {
+"w": "shield",
+"art": "a",
+"ph": "ʃˈild",
+"pl": {
+"sh": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shield",
+"art": "a",
+"ph": "ʃˈiːld",
+"pl": {
+"sh": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "T-shirt",
+"grp": "cl",
+"us": {
+"w": "shirt",
+"art": "a",
+"ph": "ʃˈɜɹt",
+"pl": {
+"sh": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shirt",
+"art": "a",
+"ph": "ʃˈɜːt",
+"pl": {
+"sh": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Running shoe",
+"grp": "cl",
+"us": {
+"w": "shoe",
+"art": "a",
+"ph": "ʃˈu",
+"pl": {
+"sh": [
+"start"
+]
+}
+},
+"uk": {
+"w": "shoe",
+"art": "a",
+"ph": "ʃˈuː",
+"pl": {
+"sh": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Shopping cart",
+"grp": "th",
+"us": {
+"w": "shopping cart",
+"art": "a",
+"ph": "ʃˈɑpɪŋ kˈɑɹt",
+"pl": {
+"sh": [
+"start"
+],
+"t": [
+"end"
+],
+"p": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "trolley",
+"art": "a",
+"ph": "tɹˈɒli",
+"pl": {
+"rbl": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Shorts",
+"grp": "cl",
+"us": {
+"w": "shorts",
+"art": "s",
+"ph": "ʃˈɔɹts",
+"pl": {
+"sh": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shorts",
+"art": "s",
+"ph": "ʃˈɔːts",
+"pl": {
+"sh": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Shower",
+"grp": "th",
+"us": {
+"w": "shower",
+"art": "a",
+"ph": "ʃˈWəɹ",
+"pl": {
+"sh": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shower",
+"art": "a",
+"ph": "ʃˈWə",
+"pl": {
+"sh": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Ice skate",
+"grp": "th",
+"us": {
+"w": "skate",
+"art": "a",
+"ph": "skˈAt",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "skate",
+"art": "a",
+"ph": "skˈAt",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Playground slide",
+"grp": "pl",
+"us": {
+"w": "slide",
+"art": "a",
+"ph": "slˈId",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "slide",
+"art": "a",
+"ph": "slˈId",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Soap",
+"grp": "th",
+"us": {
+"w": "soap",
+"art": "s",
+"ph": "sˈOp",
+"pl": {
+"s": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "soap",
+"art": "s",
+"ph": "sˈQp",
+"pl": {
+"s": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Socks",
+"grp": "cl",
+"us": {
+"w": "socks",
+"art": "s",
+"ph": "sˈɑks",
+"pl": {
+"s": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "socks",
+"art": "s",
+"ph": "sˈɒks",
+"pl": {
+"s": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Sponge",
+"grp": "th",
+"us": {
+"w": "sponge",
+"art": "a",
+"ph": "spˈʌnʤ",
+"pl": {
+"sbl": [
+"start"
+],
+"j": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sponge",
+"art": "a",
+"ph": "spˈʌnʤ",
+"pl": {
+"sbl": [
+"start"
+],
+"j": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Spoon",
+"grp": "th",
+"us": {
+"w": "spoon",
+"art": "a",
+"ph": "spˈun",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "spoon",
+"art": "a",
+"ph": "spˈuːn",
+"pl": {
+"sbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Statue of liberty",
+"grp": "pl",
+"us": {
+"w": "statue",
+"art": "a",
+"ph": "stˈæʧu",
+"pl": {
+"sbl": [
+"start"
+],
+"ch": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "statue",
+"art": "a",
+"ph": "stˈaʧuː",
+"pl": {
+"sbl": [
+"start"
+],
+"ch": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Stethoscope",
+"grp": "th",
+"us": {
+"w": "stethoscope",
+"art": "a",
+"ph": "stˈɛθəskˌOp",
+"pl": {
+"sbl": [
+"start"
+],
+"p": [
+"end"
+],
+"th": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "stethoscope",
+"art": "a",
+"ph": "stˈɛθəskQp",
+"pl": {
+"sbl": [
+"start"
+],
+"p": [
+"end"
+],
+"th": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Luggage",
+"grp": "th",
+"us": {
+"w": "suitcase",
+"art": "a",
+"ph": "sˈutkˌAs",
+"pl": {
+"s": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "suitcase",
+"art": "a",
+"ph": "sˈuːtkAs",
+"pl": {
+"s": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Sunglasses",
+"grp": "cl",
+"us": {
+"w": "sunglasses",
+"art": "s",
+"ph": "sˈʌnɡlˌæsᵻz",
+"pl": {
+"s": [
+"mid",
+"start"
+],
+"z": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "sunglasses",
+"art": "s",
+"ph": "sˈʌnɡlˌɑːsɪz",
+"pl": {
+"s": [
+"mid",
+"start"
+],
+"z": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "One-piece swimsuit",
+"grp": "cl",
+"us": {
+"w": "swimsuit",
+"art": "a",
+"ph": "swˈɪmsˌut",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"end"
+],
+"s": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "swimsuit",
+"art": "a",
+"ph": "swˈɪmsjuːt",
+"pl": {
+"sbl": [
+"start"
+],
+"t": [
+"end"
+],
+"y": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Teapot",
+"grp": "th",
+"us": {
+"w": "teapot",
+"art": "a",
+"ph": "tˈipˌɑt",
+"pl": {
+"t": [
+"end",
+"start"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "teapot",
+"art": "a",
+"ph": "tˈiːpɒt",
+"pl": {
+"t": [
+"end",
+"start"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Teddy bear",
+"grp": "th",
+"us": {
+"w": "teddy",
+"art": "a",
+"ph": "tˈɛdi",
+"pl": {
+"t": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "teddy",
+"art": "a",
+"ph": "tˈɛdi",
+"pl": {
+"t": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Telephone",
+"grp": "th",
+"us": {
+"w": "telephone",
+"art": "a",
+"ph": "tˈɛləfˌOn",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "telephone",
+"art": "a",
+"ph": "tˈɛlɪfQn",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Telescope",
+"grp": "th",
+"us": {
+"w": "telescope",
+"art": "a",
+"ph": "tˈɛləskˌOp",
+"pl": {
+"t": [
+"start"
+],
+"p": [
+"end"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "telescope",
+"art": "a",
+"ph": "tˈɛlɪskQp",
+"pl": {
+"t": [
+"start"
+],
+"p": [
+"end"
+],
+"l": [
+"mid"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Television",
+"grp": "th",
+"us": {
+"w": "television",
+"art": "a",
+"ph": "tˈɛləvˌɪʒən",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"end"
+],
+"v": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "television",
+"art": "a",
+"ph": "tˈɛlɪvˌɪʒᵊn",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"end"
+],
+"v": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Tennis",
+"grp": "do",
+"us": {
+"w": "tennis",
+"art": "0",
+"ph": "tˈɛnəs",
+"pl": {
+"t": [
+"start"
+],
+"s": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "tennis",
+"art": "0",
+"ph": "tˈɛnɪs",
+"pl": {
+"t": [
+"start"
+],
+"s": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Tent",
+"grp": "pl",
+"us": {
+"w": "tent",
+"art": "a",
+"ph": "tˈɛnt",
+"pl": {
+"t": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "tent",
+"art": "a",
+"ph": "tˈɛnt",
+"pl": {
+"t": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Thermometer",
+"grp": "th",
+"us": {
+"w": "thermometer",
+"art": "a",
+"ph": "θəɹmˈɑməɾəɹ",
+"pl": {
+"th": [
+"start"
+],
+"r": [
+"end"
+],
+"m": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "thermometer",
+"art": "a",
+"ph": "θəmˈɒmɪtə",
+"pl": {
+"th": [
+"start"
+],
+"m": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Thread",
+"grp": "th",
+"us": {
+"w": "thread",
+"art": "s",
+"ph": "θɹˈɛd",
+"pl": {
+"rbl": [
+"start"
+],
+"d": [
+"end"
+],
+"th": [
+"start"
+]
+}
+},
+"uk": {
+"w": "thread",
+"art": "s",
+"ph": "θɹˈɛd",
+"pl": {
+"rbl": [
+"start"
+],
+"d": [
+"end"
+],
+"th": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Ticket",
+"grp": "th",
+"us": {
+"w": "ticket",
+"art": "a",
+"ph": "tˈɪkət",
+"pl": {
+"t": [
+"end",
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ticket",
+"art": "a",
+"ph": "tˈɪkɪt",
+"pl": {
+"t": [
+"end",
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Necktie",
+"grp": "cl",
+"us": {
+"w": "tie",
+"art": "a",
+"ph": "tˈI",
+"pl": {
+"t": [
+"start"
+]
+}
+},
+"uk": {
+"w": "tie",
+"art": "a",
+"ph": "tˈI",
+"pl": {
+"t": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Timer clock",
+"grp": "th",
+"us": {
+"w": "timer",
+"art": "a",
+"ph": "tˈIməɹ",
+"pl": {
+"t": [
+"start"
+],
+"r": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "timer",
+"art": "a",
+"ph": "tˈImə",
+"pl": {
+"t": [
+"start"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Roll of paper",
+"grp": "th",
+"us": {
+"w": "tissue",
+"art": "a",
+"ph": "tˈɪʃu",
+"pl": {
+"t": [
+"start"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "tissue",
+"art": "a",
+"ph": "tˈɪʃjuː",
+"pl": {
+"t": [
+"start"
+],
+"sh": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Toilet",
+"grp": "th",
+"us": {
+"w": "toilet",
+"art": "a",
+"ph": "tˈYlət",
+"pl": {
+"t": [
+"end",
+"start"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "toilet",
+"art": "a",
+"ph": "tˈYlɪt",
+"pl": {
+"t": [
+"end",
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Toolbox",
+"grp": "th",
+"us": {
+"w": "toolbox",
+"art": "a",
+"ph": "tˈulbˌɑks",
+"pl": {
+"t": [
+"start"
+],
+"s": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "toolbox",
+"art": "a",
+"ph": "tˈuːlbɒks",
+"pl": {
+"t": [
+"start"
+],
+"s": [
+"end"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Toothbrush",
+"grp": "th",
+"us": {
+"w": "toothbrush",
+"art": "a",
+"ph": "tˈuθbɹˌʌʃ",
+"pl": {
+"t": [
+"start"
+],
+"sh": [
+"end"
+],
+"th": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "toothbrush",
+"art": "a",
+"ph": "tˈuːθbɹʌʃ",
+"pl": {
+"t": [
+"start"
+],
+"sh": [
+"end"
+],
+"th": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Vertical traffic light",
+"grp": "th",
+"us": {
+"w": "traffic light",
+"art": "a",
+"ph": "tɹˈæfɪk lˈIt",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "traffic light",
+"art": "a",
+"ph": "tɹˈafɪk lˈIt",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"end"
+],
+"f": [
+"mid"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Trophy",
+"grp": "th",
+"us": {
+"w": "trophy",
+"art": "a",
+"ph": "tɹˈOfi",
+"pl": {
+"rbl": [
+"start"
+],
+"f": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "trophy",
+"art": "a",
+"ph": "tɹˈQfi",
+"pl": {
+"rbl": [
+"start"
+],
+"f": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Trumpet",
+"grp": "th",
+"us": {
+"w": "trumpet",
+"art": "a",
+"ph": "tɹˈʌmpət",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "trumpet",
+"art": "a",
+"ph": "tɹˈʌmpɪt",
+"pl": {
+"rbl": [
+"start"
+],
+"t": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Test tube",
+"grp": "th",
+"us": {
+"w": "tube",
+"art": "a",
+"ph": "tˈub",
+"pl": {
+"t": [
+"start"
+],
+"b": [
+"end"
+]
+}
+},
+"uk": {
+"w": "tube",
+"art": "a",
+"ph": "tjˈuːb",
+"pl": {
+"b": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Umbrella",
+"grp": "th",
+"us": {
+"w": "umbrella",
+"art": "a",
+"ph": "ˌʌmbɹˈɛlə",
+"pl": {
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "umbrella",
+"art": "a",
+"ph": "ʌmbɹˈɛlə",
+"pl": {
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Amphora",
+"grp": "th",
+"us": {
+"w": "vase",
+"art": "a",
+"ph": "vˈAs",
+"pl": {
+"v": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "vase",
+"art": "a",
+"ph": "vˈɑːz",
+"pl": {
+"v": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Safety vest",
+"grp": "cl",
+"us": {
+"w": "vest",
+"art": "a",
+"ph": "vˈɛst",
+"pl": {
+"v": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "vest",
+"art": "a",
+"ph": "vˈɛst",
+"pl": {
+"v": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Movie camera",
+"grp": "th",
+"us": {
+"w": "video",
+"art": "a",
+"ph": "vˈɪdiO",
+"pl": {
+"v": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "video",
+"art": "a",
+"ph": "vˈɪdɪQ",
+"pl": {
+"v": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Violin",
+"grp": "th",
+"us": {
+"w": "violin",
+"art": "a",
+"ph": "vˌIəlˈɪn",
+"pl": {
+"v": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "violin",
+"art": "a",
+"ph": "vˌIəlˈɪn",
+"pl": {
+"v": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Volleyball",
+"grp": "th",
+"us": {
+"w": "volleyball",
+"art": "a",
+"ph": "vˈɑlibˌɔl",
+"pl": {
+"v": [
+"start"
+],
+"l": [
+"end",
+"mid"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "volleyball",
+"art": "a",
+"ph": "vˈɒlɪbɔːl",
+"pl": {
+"v": [
+"start"
+],
+"l": [
+"end",
+"mid"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Magic wand",
+"grp": "th",
+"us": {
+"w": "wand",
+"art": "a",
+"ph": "wˈɑnd",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wand",
+"art": "a",
+"ph": "wˈɒnd",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Watch",
+"grp": "cl",
+"us": {
+"w": "watch",
+"art": "a",
+"ph": "wˈɑʧ",
+"pl": {
+"w": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+},
+"uk": {
+"w": "watch",
+"art": "a",
+"ph": "wˈɒʧ",
+"pl": {
+"w": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Window",
+"grp": "th",
+"us": {
+"w": "window",
+"art": "a",
+"ph": "wˈɪndO",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "window",
+"art": "a",
+"ph": "wˈɪndQ",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Yarn",
+"grp": "th",
+"us": {
+"w": "yarn",
+"art": "s",
+"ph": "jˈɑɹn",
+"pl": {
+"y": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wool",
+"art": "s",
+"ph": "wˈʊl",
+"pl": {
+"w": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Yo-yo",
+"grp": "th",
+"us": {
+"w": "yo-yo",
+"art": "a",
+"ph": "jˈOjˌO",
+"pl": {
+"y": [
+"mid",
+"start"
+]
+}
+},
+"uk": {
+"w": "yo-yo",
+"art": "a",
+"ph": "jˈQjQ",
+"pl": {
+"y": [
+"mid",
+"start"
+]
+}
+}
+},
+{
+"pic": "Alien",
+"grp": "pe",
+"us": {
+"w": "alien",
+"art": "a",
+"ph": "ˈAljən",
+"pl": {
+"n": [
+"end"
+],
+"y": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "alien",
+"art": "a",
+"ph": "ˈAlɪən",
+"pl": {
+"n": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Astronaut",
+"grp": "pe",
+"us": {
+"w": "astronaut",
+"art": "a",
+"ph": "ˈæstɹənˌɔt",
+"pl": {
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "astronaut",
+"art": "a",
+"ph": "ˈastɹənɔːt",
+"pl": {
+"t": [
+"end"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Baby",
+"grp": "pe",
+"us": {
+"w": "baby",
+"art": "a",
+"ph": "bˈAbi",
+"pl": {
+"b": [
+"mid",
+"start"
+]
+}
+},
+"uk": {
+"w": "baby",
+"art": "a",
+"ph": "bˈAbi",
+"pl": {
+"b": [
+"mid",
+"start"
+]
+}
+}
+},
+{
+"pic": "Boy",
+"grp": "pe",
+"us": {
+"w": "boy",
+"art": "a",
+"ph": "bˈY",
+"pl": {
+"b": [
+"start"
+]
+}
+},
+"uk": {
+"w": "boy",
+"art": "a",
+"ph": "bˈY",
+"pl": {
+"b": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Construction worker",
+"grp": "pe",
+"us": {
+"w": "builder",
+"art": "a",
+"ph": "bˈɪldəɹ",
+"pl": {
+"b": [
+"start"
+],
+"r": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "builder",
+"art": "a",
+"ph": "bˈɪldə",
+"pl": {
+"b": [
+"start"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cook",
+"grp": "pe",
+"us": {
+"w": "chef",
+"art": "a",
+"ph": "ʃˈɛf",
+"pl": {
+"sh": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "chef",
+"art": "a",
+"ph": "ʃˈɛf",
+"pl": {
+"sh": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Child",
+"grp": "pe",
+"us": {
+"w": "child",
+"art": "a",
+"ph": "ʧˈIld",
+"pl": {
+"ch": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "child",
+"art": "a",
+"ph": "ʧˈIld",
+"pl": {
+"ch": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Clown face",
+"grp": "pe",
+"us": {
+"w": "clown",
+"art": "a",
+"ph": "klˈWn",
+"pl": {
+"lbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "clown",
+"art": "a",
+"ph": "klˈWn",
+"pl": {
+"lbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cowboy hat face",
+"grp": "pe",
+"us": {
+"w": "cowboy",
+"art": "a",
+"ph": "kˈWbˌY",
+"pl": {
+"k": [
+"start"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "cowboy",
+"art": "a",
+"ph": "kˈWbY",
+"pl": {
+"k": [
+"start"
+],
+"b": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Woman health worker",
+"grp": "pe",
+"us": {
+"w": "doctor",
+"art": "a",
+"ph": "dˈɑktəɹ",
+"pl": {
+"d": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "doctor",
+"art": "a",
+"ph": "dˈɒktə",
+"pl": {
+"d": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Person elf",
+"grp": "pe",
+"us": {
+"w": "elf",
+"art": "a",
+"ph": "ˈɛlf",
+"pl": {
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "elf",
+"art": "a",
+"ph": "ˈɛlf",
+"pl": {
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person fairy",
+"grp": "pe",
+"us": {
+"w": "fairy",
+"art": "a",
+"ph": "fˈɛɹi",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "fairy",
+"art": "a",
+"ph": "fˈɛːɹi",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Farmer",
+"grp": "pe",
+"us": {
+"w": "farmer",
+"art": "a",
+"ph": "fˈɑɹməɹ",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "farmer",
+"art": "a",
+"ph": "fˈɑːmə",
+"pl": {
+"f": [
+"start"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Firefighter",
+"grp": "pe",
+"us": {
+"w": "firefighter",
+"art": "a",
+"ph": "fˈIəɹfˌIɾəɹ",
+"pl": {
+"f": [
+"mid",
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "firefighter",
+"art": "a",
+"ph": "fˈIəfˌItə",
+"pl": {
+"f": [
+"mid",
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Person genie",
+"grp": "pe",
+"us": {
+"w": "genie",
+"art": "a",
+"ph": "ʤˈini",
+"pl": {
+"j": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "genie",
+"art": "a",
+"ph": "ʤˈiːni",
+"pl": {
+"j": [
+"start"
+],
+"n": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Ghost",
+"grp": "pe",
+"us": {
+"w": "ghost",
+"art": "a",
+"ph": "ɡˈOst",
+"pl": {
+"g": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ghost",
+"art": "a",
+"ph": "ɡˈQst",
+"pl": {
+"g": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Girl",
+"grp": "pe",
+"us": {
+"w": "girl",
+"art": "a",
+"ph": "ɡˈɜɹl",
+"pl": {
+"g": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "girl",
+"art": "a",
+"ph": "ɡˈɜːl",
+"pl": {
+"g": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Old woman",
+"grp": "pe",
+"us": {
+"w": "grandma",
+"art": "0",
+"ph": "ɡɹˈændmˌɑ",
+"pl": {
+"rbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "grandma",
+"art": "0",
+"ph": "ɡɹˈandmɑː",
+"pl": {
+"rbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Old man",
+"grp": "pe",
+"us": {
+"w": "grandpa",
+"art": "0",
+"ph": "ɡɹˈændpˌɑ",
+"pl": {
+"rbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "grandpa",
+"art": "0",
+"ph": "ɡɹˈandpɑː",
+"pl": {
+"rbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Person superhero",
+"grp": "pe",
+"us": {
+"w": "hero",
+"art": "a",
+"ph": "hˈɪɹO",
+"pl": {
+"h": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hero",
+"art": "a",
+"ph": "hˈɪəɹQ",
+"pl": {
+"h": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Judge",
+"grp": "pe",
+"us": {
+"w": "judge",
+"art": "a",
+"ph": "ʤˈʌʤ",
+"pl": {
+"j": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "judge",
+"art": "a",
+"ph": "ʤˈʌʤ",
+"pl": {
+"j": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Person with crown",
+"grp": "pe",
+"us": {
+"w": "king",
+"art": "a",
+"ph": "kˈɪŋ",
+"pl": {
+"k": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+},
+"uk": {
+"w": "king",
+"art": "a",
+"ph": "kˈɪŋ",
+"pl": {
+"k": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Man",
+"grp": "pe",
+"us": {
+"w": "man",
+"art": "a",
+"ph": "mˈæn",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "man",
+"art": "a",
+"ph": "mˈan",
+"pl": {
+"m": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Woman merpeople",
+"grp": "pe",
+"us": {
+"w": "mermaid",
+"art": "a",
+"ph": "mˈɜɹmˌAd",
+"pl": {
+"m": [
+"mid",
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "mermaid",
+"art": "a",
+"ph": "mˈɜːmAd",
+"pl": {
+"m": [
+"mid",
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Alien monster",
+"grp": "pe",
+"us": {
+"w": "monster",
+"art": "a",
+"ph": "mˈɑnstəɹ",
+"pl": {
+"m": [
+"start"
+],
+"r": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "monster",
+"art": "a",
+"ph": "mˈɒnstə",
+"pl": {
+"m": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Ninja",
+"grp": "pe",
+"us": {
+"w": "ninja",
+"art": "a",
+"ph": "nˈɪnʤə",
+"pl": {
+"n": [
+"start"
+],
+"j": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "ninja",
+"art": "a",
+"ph": "nˈɪnʤə",
+"pl": {
+"n": [
+"start"
+],
+"j": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Pilot",
+"grp": "pe",
+"us": {
+"w": "pilot",
+"art": "a",
+"ph": "pˈIlət",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "pilot",
+"art": "a",
+"ph": "pˈIlət",
+"pl": {
+"p": [
+"start"
+],
+"t": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Prince",
+"grp": "pe",
+"us": {
+"w": "prince",
+"art": "a",
+"ph": "pɹˈɪns",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "prince",
+"art": "a",
+"ph": "pɹˈɪns",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Princess",
+"grp": "pe",
+"us": {
+"w": "princess",
+"art": "a",
+"ph": "pɹˈɪnsɛs",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end",
+"mid"
+]
+}
+},
+"uk": {
+"w": "princess",
+"art": "a",
+"ph": "pɹɪnsˈɛs",
+"pl": {
+"rbl": [
+"start"
+],
+"s": [
+"end",
+"mid"
+]
+}
+}
+},
+{
+"pic": "Singer",
+"grp": "pe",
+"us": {
+"w": "singer",
+"art": "a",
+"ph": "sˈɪŋəɹ",
+"pl": {
+"s": [
+"start"
+],
+"r": [
+"end"
+],
+"ng": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "singer",
+"art": "a",
+"ph": "sˈɪŋə",
+"pl": {
+"s": [
+"start"
+],
+"ng": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Detective",
+"grp": "pe",
+"us": {
+"w": "spy",
+"art": "a",
+"ph": "spˈI",
+"pl": {
+"sbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "spy",
+"art": "a",
+"ph": "spˈI",
+"pl": {
+"sbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Teacher",
+"grp": "pe",
+"us": {
+"w": "teacher",
+"art": "a",
+"ph": "tˈiʧəɹ",
+"pl": {
+"t": [
+"start"
+],
+"r": [
+"end"
+],
+"ch": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "teacher",
+"art": "a",
+"ph": "tˈiːʧə",
+"pl": {
+"t": [
+"start"
+],
+"ch": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Person vampire",
+"grp": "pe",
+"us": {
+"w": "vampire",
+"art": "a",
+"ph": "vˈæmpˌIəɹ",
+"pl": {
+"v": [
+"start"
+],
+"r": [
+"end"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "vampire",
+"art": "a",
+"ph": "vˈampIə",
+"pl": {
+"v": [
+"start"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Woman mage",
+"grp": "pe",
+"us": {
+"w": "witch",
+"art": "a",
+"ph": "wˈɪʧ",
+"pl": {
+"w": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+},
+"uk": {
+"w": "witch",
+"art": "a",
+"ph": "wˈɪʧ",
+"pl": {
+"w": [
+"start"
+],
+"ch": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Man mage",
+"grp": "pe",
+"us": {
+"w": "wizard",
+"art": "a",
+"ph": "wˈɪzəɹd",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "wizard",
+"art": "a",
+"ph": "wˈɪzəd",
+"pl": {
+"w": [
+"start"
+],
+"d": [
+"end"
+],
+"z": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Woman",
+"grp": "pe",
+"us": {
+"w": "woman",
+"art": "a",
+"ph": "wˈʊmən",
+"pl": {
+"w": [
+"start"
+],
+"n": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "woman",
+"art": "a",
+"ph": "wˈʊmən",
+"pl": {
+"w": [
+"start"
+],
+"n": [
+"end"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Bank",
+"grp": "pl",
+"us": {
+"w": "bank",
+"art": "a",
+"ph": "bˈæŋk",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "bank",
+"art": "a",
+"ph": "bˈaŋk",
+"pl": {
+"b": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Circus tent",
+"grp": "pl",
+"us": {
+"w": "circus",
+"art": "a",
+"ph": "sˈɜɹkəs",
+"pl": {
+"s": [
+"end",
+"start"
+],
+"k": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "circus",
+"art": "a",
+"ph": "sˈɜːkəs",
+"pl": {
+"s": [
+"end",
+"start"
+],
+"k": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cityscape",
+"grp": "pl",
+"us": {
+"w": "city",
+"art": "a",
+"ph": "sˈɪɾi",
+"pl": {
+"s": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "city",
+"art": "a",
+"ph": "sˈɪti",
+"pl": {
+"s": [
+"start"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Factory",
+"grp": "pl",
+"us": {
+"w": "factory",
+"art": "a",
+"ph": "fˈæktəɹi",
+"pl": {
+"f": [
+"start"
+],
+"t": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "factory",
+"art": "a",
+"ph": "fˈaktəɹi",
+"pl": {
+"f": [
+"start"
+],
+"t": [
+"mid"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "House with garden",
+"grp": "pl",
+"us": {
+"w": "garden",
+"art": "a",
+"ph": "ɡˈɑɹdən",
+"pl": {
+"g": [
+"start"
+],
+"n": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "garden",
+"art": "a",
+"ph": "ɡˈɑːdᵊn",
+"pl": {
+"g": [
+"start"
+],
+"n": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hospital",
+"grp": "pl",
+"us": {
+"w": "hospital",
+"art": "a",
+"ph": "hˈɑspˌɪɾᵊl",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"end"
+],
+"p": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hospital",
+"art": "a",
+"ph": "hˈɒspɪtᵊl",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"end"
+],
+"p": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hotel",
+"grp": "pl",
+"us": {
+"w": "hotel",
+"art": "a",
+"ph": "hOtˈɛl",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hotel",
+"art": "a",
+"ph": "hˌQtˈɛl",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"end"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Classical building",
+"grp": "pl",
+"us": {
+"w": "museum",
+"art": "a",
+"ph": "mjuzˈiəm",
+"pl": {
+"m": [
+"end",
+"start"
+],
+"z": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "museum",
+"art": "a",
+"ph": "mjuːzˈiːəm",
+"pl": {
+"m": [
+"end",
+"start"
+],
+"z": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Motorway",
+"grp": "pl",
+"us": {
+"w": "road",
+"art": "a",
+"ph": "ɹˈOd",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "road",
+"art": "a",
+"ph": "ɹˈQd",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "School",
+"grp": "pl",
+"us": {
+"w": "school",
+"art": "a",
+"ph": "skˈul",
+"pl": {
+"sbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "school",
+"art": "a",
+"ph": "skˈuːl",
+"pl": {
+"sbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Convenience store",
+"grp": "pl",
+"us": {
+"w": "shop",
+"art": "a",
+"ph": "ʃˈɑp",
+"pl": {
+"sh": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shop",
+"art": "a",
+"ph": "ʃˈɒp",
+"pl": {
+"sh": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Railway track",
+"grp": "pl",
+"us": {
+"w": "track",
+"art": "a",
+"ph": "tɹˈæk",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "track",
+"art": "a",
+"ph": "tɹˈak",
+"pl": {
+"rbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Houses",
+"grp": "pl",
+"us": {
+"w": "village",
+"art": "a",
+"ph": "vˈɪlɪʤ",
+"pl": {
+"v": [
+"start"
+],
+"j": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "village",
+"art": "a",
+"ph": "vˈɪlɪʤ",
+"pl": {
+"v": [
+"start"
+],
+"j": [
+"end"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Flexed biceps",
+"grp": "bo",
+"us": {
+"w": "arm",
+"art": "a",
+"ph": "ˈɑɹm",
+"pl": {
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "arm",
+"art": "a",
+"ph": "ˈɑːm",
+"pl": {
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Brain",
+"grp": "bo",
+"us": {
+"w": "brain",
+"art": "a",
+"ph": "bɹˈAn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "brain",
+"art": "a",
+"ph": "bɹˈAn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Ear",
+"grp": "bo",
+"us": {
+"w": "ear",
+"art": "a",
+"ph": "ˈɪɹ",
+"pl": {
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ear",
+"art": "a",
+"ph": "ˈɪə",
+"pl": {}
+}
+},
+{
+"pic": "Eye",
+"grp": "bo",
+"us": {
+"w": "eye",
+"art": "a",
+"ph": "ˈI",
+"pl": {}
+},
+"uk": {
+"w": "eye",
+"art": "a",
+"ph": "ˈI",
+"pl": {}
+}
+},
+{
+"pic": "Eyes",
+"grp": "bo",
+"us": {
+"w": "eyes",
+"art": "s",
+"ph": "ˈIz",
+"pl": {
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "eyes",
+"art": "s",
+"ph": "ˈIz",
+"pl": {
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Index pointing up",
+"grp": "bo",
+"us": {
+"w": "finger",
+"art": "a",
+"ph": "fˈɪŋɡəɹ",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "finger",
+"art": "a",
+"ph": "fˈɪŋɡə",
+"pl": {
+"f": [
+"start"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Foot",
+"grp": "bo",
+"us": {
+"w": "foot",
+"art": "a",
+"ph": "fˈʊt",
+"pl": {
+"f": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "foot",
+"art": "a",
+"ph": "fˈʊt",
+"pl": {
+"f": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Raised hand",
+"grp": "bo",
+"us": {
+"w": "hand",
+"art": "a",
+"ph": "hˈænd",
+"pl": {
+"h": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "hand",
+"art": "a",
+"ph": "hˈand",
+"pl": {
+"h": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Leg",
+"grp": "bo",
+"us": {
+"w": "leg",
+"art": "a",
+"ph": "lˈɛɡ",
+"pl": {
+"l": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "leg",
+"art": "a",
+"ph": "lˈɛɡ",
+"pl": {
+"l": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Mouth",
+"grp": "bo",
+"us": {
+"w": "mouth",
+"art": "a",
+"ph": "mˈWθ",
+"pl": {
+"m": [
+"start"
+],
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "mouth",
+"art": "a",
+"ph": "mˈWθ",
+"pl": {
+"m": [
+"start"
+],
+"th": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Nose",
+"grp": "bo",
+"us": {
+"w": "nose",
+"art": "a",
+"ph": "nˈOz",
+"pl": {
+"n": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "nose",
+"art": "a",
+"ph": "nˈQz",
+"pl": {
+"n": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Paw prints",
+"grp": "bo",
+"us": {
+"w": "paws",
+"art": "s",
+"ph": "pˈɔz",
+"pl": {
+"p": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "paws",
+"art": "s",
+"ph": "pˈɔːz",
+"pl": {
+"p": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Grimacing face",
+"grp": "bo",
+"us": {
+"w": "teeth",
+"art": "s",
+"ph": "tˈiθ",
+"pl": {
+"t": [
+"start"
+],
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "teeth",
+"art": "s",
+"ph": "tˈiːθ",
+"pl": {
+"t": [
+"start"
+],
+"th": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Thumbs up",
+"grp": "bo",
+"us": {
+"w": "thumb",
+"art": "a",
+"ph": "θˈʌm",
+"pl": {
+"th": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "thumb",
+"art": "a",
+"ph": "θˈʌm",
+"pl": {
+"th": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Tongue",
+"grp": "bo",
+"us": {
+"w": "tongue",
+"art": "a",
+"ph": "tˈʌŋ",
+"pl": {
+"t": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+},
+"uk": {
+"w": "tongue",
+"art": "a",
+"ph": "tˈʌŋ",
+"pl": {
+"t": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Tooth",
+"grp": "bo",
+"us": {
+"w": "tooth",
+"art": "a",
+"ph": "tˈuθ",
+"pl": {
+"t": [
+"start"
+],
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "tooth",
+"art": "a",
+"ph": "tˈuːθ",
+"pl": {
+"t": [
+"start"
+],
+"th": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wing",
+"grp": "bo",
+"us": {
+"w": "wing",
+"art": "a",
+"ph": "wˈɪŋ",
+"pl": {
+"w": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wing",
+"art": "a",
+"ph": "wˈɪŋ",
+"pl": {
+"w": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Angry face",
+"grp": "fe",
+"us": {
+"w": "angry",
+"art": "0",
+"ph": "ˈæŋɡɹi",
+"pl": {
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "angry",
+"art": "0",
+"ph": "ˈaŋɡɹi",
+"pl": {
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Cold face",
+"grp": "fe",
+"us": {
+"w": "cold",
+"art": "0",
+"ph": "kˈOld",
+"pl": {
+"k": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "cold",
+"art": "0",
+"ph": "kˈQld",
+"pl": {
+"k": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Beaming face with smiling eyes",
+"grp": "fe",
+"us": {
+"w": "happy",
+"art": "0",
+"ph": "hˈæpi",
+"pl": {
+"h": [
+"start"
+],
+"p": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "happy",
+"art": "0",
+"ph": "hˈapi",
+"pl": {
+"h": [
+"start"
+],
+"p": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hot face",
+"grp": "fe",
+"us": {
+"w": "hot",
+"art": "0",
+"ph": "hˈɑt",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "hot",
+"art": "0",
+"ph": "hˈɒt",
+"pl": {
+"h": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Crying face",
+"grp": "fe",
+"us": {
+"w": "sad",
+"art": "0",
+"ph": "sˈæd",
+"pl": {
+"s": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sad",
+"art": "0",
+"ph": "sˈad",
+"pl": {
+"s": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Fearful face",
+"grp": "fe",
+"us": {
+"w": "scared",
+"art": "0",
+"ph": "skˈɛɹd",
+"pl": {
+"sbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "scared",
+"art": "0",
+"ph": "skˈɛːd",
+"pl": {
+"sbl": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Face with thermometer",
+"grp": "fe",
+"us": {
+"w": "sick",
+"art": "0",
+"ph": "sˈɪk",
+"pl": {
+"s": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sick",
+"art": "0",
+"ph": "sˈɪk",
+"pl": {
+"s": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person lifting weights",
+"grp": "fe",
+"us": {
+"w": "strong",
+"art": "0",
+"ph": "stɹˈɔŋ",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+},
+"uk": {
+"w": "strong",
+"art": "0",
+"ph": "stɹˈɒŋ",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"ng": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sleepy face",
+"grp": "fe",
+"us": {
+"w": "tired",
+"art": "0",
+"ph": "tˈIəɹd",
+"pl": {
+"t": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "tired",
+"art": "0",
+"ph": "tˈIəd",
+"pl": {
+"t": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Face savoring food",
+"grp": "fe",
+"us": {
+"w": "yummy",
+"art": "0",
+"ph": "jˈʌmi",
+"pl": {
+"y": [
+"start"
+],
+"m": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "yummy",
+"art": "0",
+"ph": "jˈʌmi",
+"pl": {
+"y": [
+"start"
+],
+"m": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Partying face",
+"grp": "do",
+"us": {
+"w": "birthday",
+"art": "0",
+"ph": "bˈɜɹθdˌA",
+"pl": {
+"b": [
+"start"
+],
+"th": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "birthday",
+"art": "0",
+"ph": "bˈɜːθdA",
+"pl": {
+"b": [
+"start"
+],
+"th": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Clapping hands",
+"grp": "do",
+"us": {
+"w": "clap",
+"art": "0",
+"ph": "klˈæp",
+"pl": {
+"lbl": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "clap",
+"art": "0",
+"ph": "klˈap",
+"pl": {
+"lbl": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person climbing",
+"grp": "do",
+"us": {
+"w": "climb",
+"art": "0",
+"ph": "klˈIm",
+"pl": {
+"lbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "climb",
+"art": "0",
+"ph": "klˈIm",
+"pl": {
+"lbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Collision",
+"grp": "do",
+"us": {
+"w": "crash",
+"art": "0",
+"ph": "kɹˈæʃ",
+"pl": {
+"rbl": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+},
+"uk": {
+"w": "crash",
+"art": "0",
+"ph": "kɹˈaʃ",
+"pl": {
+"rbl": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Loudly crying face",
+"grp": "do",
+"us": {
+"w": "cry",
+"art": "0",
+"ph": "kɹˈI",
+"pl": {
+"rbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "cry",
+"art": "0",
+"ph": "kɹˈI",
+"pl": {
+"rbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Woman dancing",
+"grp": "do",
+"us": {
+"w": "dance",
+"art": "0",
+"ph": "dˈæns",
+"pl": {
+"d": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "dance",
+"art": "0",
+"ph": "dˈɑːns",
+"pl": {
+"d": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Oncoming automobile",
+"grp": "do",
+"us": {
+"w": "drive",
+"art": "0",
+"ph": "dɹˈIv",
+"pl": {
+"rbl": [
+"start"
+],
+"v": [
+"end"
+]
+}
+},
+"uk": {
+"w": "drive",
+"art": "0",
+"ph": "dɹˈIv",
+"pl": {
+"rbl": [
+"start"
+],
+"v": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Fishing pole",
+"grp": "do",
+"us": {
+"w": "fishing",
+"art": "0",
+"ph": "fˈɪʃɪŋ",
+"pl": {
+"f": [
+"start"
+],
+"ng": [
+"end"
+],
+"sh": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "fishing",
+"art": "0",
+"ph": "fˈɪʃɪŋ",
+"pl": {
+"f": [
+"start"
+],
+"ng": [
+"end"
+],
+"sh": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Face with hand over mouth",
+"grp": "do",
+"us": {
+"w": "giggle",
+"art": "0",
+"ph": "ɡˈɪɡᵊl",
+"pl": {
+"g": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "giggle",
+"art": "0",
+"ph": "ɡˈɪɡᵊl",
+"pl": {
+"g": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Palms up together",
+"grp": "do",
+"us": {
+"w": "give",
+"art": "0",
+"ph": "ɡˈɪv",
+"pl": {
+"g": [
+"start"
+],
+"v": [
+"end"
+]
+}
+},
+"uk": {
+"w": "give",
+"art": "0",
+"ph": "ɡˈɪv",
+"pl": {
+"g": [
+"start"
+],
+"v": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person golfing",
+"grp": "do",
+"us": {
+"w": "golf",
+"art": "0",
+"ph": "ɡˈɔlf",
+"pl": {
+"g": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "golf",
+"art": "0",
+"ph": "ɡˈɒlf",
+"pl": {
+"g": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Hatching chick",
+"grp": "do",
+"us": {
+"w": "hatching",
+"art": "0",
+"ph": "hˈæʧɪŋ",
+"pl": {
+"h": [
+"start"
+],
+"ng": [
+"end"
+],
+"ch": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hatching",
+"art": "0",
+"ph": "hˈaʧɪŋ",
+"pl": {
+"h": [
+"start"
+],
+"ng": [
+"end"
+],
+"ch": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Waving hand",
+"grp": "do",
+"us": {
+"w": "hello",
+"art": "0",
+"ph": "həlˈO",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "hello",
+"art": "0",
+"ph": "həlˈQ",
+"pl": {
+"h": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Hugging face",
+"grp": "do",
+"us": {
+"w": "hug",
+"art": "a",
+"ph": "hˈʌɡ",
+"pl": {
+"h": [
+"start"
+],
+"g": [
+"end"
+]
+}
+},
+"uk": {
+"w": "hug",
+"art": "a",
+"ph": "hˈʌɡ",
+"pl": {
+"h": [
+"start"
+],
+"g": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person juggling",
+"grp": "do",
+"us": {
+"w": "juggle",
+"art": "0",
+"ph": "ʤˈʌɡᵊl",
+"pl": {
+"j": [
+"start"
+],
+"l": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "juggle",
+"art": "0",
+"ph": "ʤˈʌɡᵊl",
+"pl": {
+"j": [
+"start"
+],
+"l": [
+"end"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Face blowing a kiss",
+"grp": "do",
+"us": {
+"w": "kiss",
+"art": "a",
+"ph": "kˈɪs",
+"pl": {
+"k": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "kiss",
+"art": "a",
+"ph": "kˈɪs",
+"pl": {
+"k": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Rolling on the floor laughing",
+"grp": "do",
+"us": {
+"w": "laugh",
+"art": "0",
+"ph": "lˈæf",
+"pl": {
+"l": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "laugh",
+"art": "0",
+"ph": "lˈɑːf",
+"pl": {
+"l": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Heart hands",
+"grp": "do",
+"us": {
+"w": "love",
+"art": "0",
+"ph": "lˈʌv",
+"pl": {
+"l": [
+"start"
+],
+"v": [
+"end"
+]
+}
+},
+"uk": {
+"w": "love",
+"art": "0",
+"ph": "lˈʌv",
+"pl": {
+"l": [
+"start"
+],
+"v": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person in bed",
+"grp": "do",
+"us": {
+"w": "nap",
+"art": "a",
+"ph": "nˈæp",
+"pl": {
+"n": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "nap",
+"art": "a",
+"ph": "nˈap",
+"pl": {
+"n": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Cross mark",
+"grp": "do",
+"us": {
+"w": "no",
+"art": "0",
+"ph": "nˈO",
+"pl": {
+"n": [
+"start"
+]
+}
+},
+"uk": {
+"w": "no",
+"art": "0",
+"ph": "nˈQ",
+"pl": {
+"n": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Face with peeking eye",
+"grp": "do",
+"us": {
+"w": "peek",
+"art": "0",
+"ph": "pˈik",
+"pl": {
+"p": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "peek",
+"art": "0",
+"ph": "pˈiːk",
+"pl": {
+"p": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person biking",
+"grp": "do",
+"us": {
+"w": "ride",
+"art": "0",
+"ph": "ɹˈId",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ride",
+"art": "0",
+"ph": "ɹˈId",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person running",
+"grp": "do",
+"us": {
+"w": "run",
+"art": "0",
+"ph": "ɹˈʌn",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "run",
+"art": "0",
+"ph": "ɹˈʌn",
+"pl": {
+"r": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Face screaming in fear",
+"grp": "do",
+"us": {
+"w": "scream",
+"art": "0",
+"ph": "skɹˈim",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "scream",
+"art": "0",
+"ph": "skɹˈiːm",
+"pl": {
+"sbl": [
+"start"
+],
+"rbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Shaking face",
+"grp": "do",
+"us": {
+"w": "shake",
+"art": "0",
+"ph": "ʃˈAk",
+"pl": {
+"sh": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shake",
+"art": "0",
+"ph": "ʃˈAk",
+"pl": {
+"sh": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Speaking head",
+"grp": "do",
+"us": {
+"w": "shout",
+"art": "0",
+"ph": "ʃˈWt",
+"pl": {
+"sh": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "shout",
+"art": "0",
+"ph": "ʃˈWt",
+"pl": {
+"sh": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Skier",
+"grp": "do",
+"us": {
+"w": "ski",
+"art": "0",
+"ph": "skˈi",
+"pl": {
+"sbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "ski",
+"art": "0",
+"ph": "skˈiː",
+"pl": {
+"sbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Sleeping face",
+"grp": "do",
+"us": {
+"w": "sleep",
+"art": "0",
+"ph": "slˈip",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sleep",
+"art": "0",
+"ph": "slˈiːp",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Smiling face with smiling eyes",
+"grp": "do",
+"us": {
+"w": "smile",
+"art": "0",
+"ph": "smˈIl",
+"pl": {
+"sbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "smile",
+"art": "0",
+"ph": "smˈIl",
+"pl": {
+"sbl": [
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sneezing face",
+"grp": "do",
+"us": {
+"w": "sneeze",
+"art": "0",
+"ph": "snˈiz",
+"pl": {
+"sbl": [
+"start"
+],
+"z": [
+"end"
+]
+}
+},
+"uk": {
+"w": "sneeze",
+"art": "0",
+"ph": "snˈiːz",
+"pl": {
+"sbl": [
+"start"
+],
+"z": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Sweat droplets",
+"grp": "do",
+"us": {
+"w": "splash",
+"art": "0",
+"ph": "splˈæʃ",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+},
+"uk": {
+"w": "splash",
+"art": "0",
+"ph": "splˈaʃ",
+"pl": {
+"sbl": [
+"start"
+],
+"lbl": [
+"start"
+],
+"sh": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Stop sign",
+"grp": "do",
+"us": {
+"w": "stop",
+"art": "0",
+"ph": "stˈɑp",
+"pl": {
+"sbl": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "stop",
+"art": "0",
+"ph": "stˈɒp",
+"pl": {
+"sbl": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person surfing",
+"grp": "do",
+"us": {
+"w": "surf",
+"art": "0",
+"ph": "sˈɜɹf",
+"pl": {
+"s": [
+"start"
+],
+"f": [
+"end"
+]
+}
+},
+"uk": {
+"w": "surf",
+"art": "0",
+"ph": "sˈɜːf",
+"pl": {
+"s": [
+"start"
+],
+"f": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person swimming",
+"grp": "do",
+"us": {
+"w": "swim",
+"art": "0",
+"ph": "swˈɪm",
+"pl": {
+"sbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+},
+"uk": {
+"w": "swim",
+"art": "0",
+"ph": "swˈɪm",
+"pl": {
+"sbl": [
+"start"
+],
+"m": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Thinking face",
+"grp": "do",
+"us": {
+"w": "think",
+"art": "0",
+"ph": "θˈɪŋk",
+"pl": {
+"th": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "think",
+"art": "0",
+"ph": "θˈɪŋk",
+"pl": {
+"th": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Thought balloon",
+"grp": "do",
+"us": {
+"w": "thought",
+"art": "a",
+"ph": "θˈɔt",
+"pl": {
+"th": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "thought",
+"art": "a",
+"ph": "θˈɔːt",
+"pl": {
+"th": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person playing handball",
+"grp": "do",
+"us": {
+"w": "throw",
+"art": "0",
+"ph": "θɹˈO",
+"pl": {
+"rbl": [
+"start"
+],
+"th": [
+"start"
+]
+}
+},
+"uk": {
+"w": "throw",
+"art": "0",
+"ph": "θɹˈQ",
+"pl": {
+"rbl": [
+"start"
+],
+"th": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Backhand index pointing up",
+"grp": "do",
+"us": {
+"w": "up",
+"art": "0",
+"ph": "ˌʌp",
+"pl": {
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "up",
+"art": "0",
+"ph": "ˌʌp",
+"pl": {
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person walking",
+"grp": "do",
+"us": {
+"w": "walk",
+"art": "0",
+"ph": "wˈɔk",
+"pl": {
+"w": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "walk",
+"art": "0",
+"ph": "wˈɔːk",
+"pl": {
+"w": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Wedding",
+"grp": "do",
+"us": {
+"w": "wedding",
+"art": "a",
+"ph": "wˈɛdɪŋ",
+"pl": {
+"w": [
+"start"
+],
+"ng": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "wedding",
+"art": "a",
+"ph": "wˈɛdɪŋ",
+"pl": {
+"w": [
+"start"
+],
+"ng": [
+"end"
+],
+"d": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Winking face",
+"grp": "do",
+"us": {
+"w": "wink",
+"art": "0",
+"ph": "wˈɪŋk",
+"pl": {
+"w": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "wink",
+"art": "0",
+"ph": "wˈɪŋk",
+"pl": {
+"w": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Astonished face",
+"grp": "do",
+"us": {
+"w": "wow",
+"art": "0",
+"ph": "wˈW",
+"pl": {
+"w": [
+"start"
+]
+}
+},
+"uk": {
+"w": "wow",
+"art": "0",
+"ph": "wˈW",
+"pl": {
+"w": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Writing hand",
+"grp": "do",
+"us": {
+"w": "write",
+"art": "0",
+"ph": "ɹˈIt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "write",
+"art": "0",
+"ph": "ɹˈIt",
+"pl": {
+"r": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Yawning face",
+"grp": "do",
+"us": {
+"w": "yawn",
+"art": "0",
+"ph": "jˈɔn",
+"pl": {
+"y": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "yawn",
+"art": "0",
+"ph": "jˈɔːn",
+"pl": {
+"y": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Check mark",
+"grp": "do",
+"us": {
+"w": "yes",
+"art": "0",
+"ph": "jˈɛs",
+"pl": {
+"y": [
+"start"
+],
+"s": [
+"end"
+]
+}
+},
+"uk": {
+"w": "yes",
+"art": "0",
+"ph": "jˈɛs",
+"pl": {
+"y": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Person in lotus position",
+"grp": "do",
+"us": {
+"w": "yoga",
+"art": "0",
+"ph": "jˈOɡə",
+"pl": {
+"y": [
+"start"
+],
+"g": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "yoga",
+"art": "0",
+"ph": "jˈQɡə",
+"pl": {
+"y": [
+"start"
+],
+"g": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Index pointing at the viewer",
+"grp": "do",
+"us": {
+"w": "you",
+"art": "0",
+"ph": "ju",
+"pl": {
+"y": [
+"start"
+]
+}
+},
+"uk": {
+"w": "you",
+"art": "0",
+"ph": "juː",
+"pl": {
+"y": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Zipper-mouth face",
+"grp": "do",
+"us": {
+"w": "zip",
+"art": "0",
+"ph": "zˈɪp",
+"pl": {
+"z": [
+"start"
+],
+"p": [
+"end"
+]
+}
+},
+"uk": {
+"w": "zip",
+"art": "0",
+"ph": "zˈɪp",
+"pl": {
+"z": [
+"start"
+],
+"p": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Keycap 0",
+"grp": "nu",
+"us": {
+"w": "zero",
+"art": "0",
+"ph": "zˈɪɹO",
+"pl": {
+"z": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "zero",
+"art": "0",
+"ph": "zˈɪəɹQ",
+"pl": {
+"z": [
+"start"
+],
+"r": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Keycap 1",
+"grp": "nu",
+"us": {
+"w": "one",
+"art": "0",
+"ph": "wˈʌn",
+"pl": {
+"w": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "one",
+"art": "0",
+"ph": "wˈʌn",
+"pl": {
+"w": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Keycap 2",
+"grp": "nu",
+"us": {
+"w": "two",
+"art": "0",
+"ph": "tˈu",
+"pl": {
+"t": [
+"start"
+]
+}
+},
+"uk": {
+"w": "two",
+"art": "0",
+"ph": "tˈuː",
+"pl": {
+"t": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Keycap 3",
+"grp": "nu",
+"us": {
+"w": "three",
+"art": "0",
+"ph": "θɹˈi",
+"pl": {
+"rbl": [
+"start"
+],
+"th": [
+"start"
+]
+}
+},
+"uk": {
+"w": "three",
+"art": "0",
+"ph": "θɹˈiː",
+"pl": {
+"rbl": [
+"start"
+],
+"th": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Keycap 4",
+"grp": "nu",
+"us": {
+"w": "four",
+"art": "0",
+"ph": "fˈɔɹ",
+"pl": {
+"f": [
+"start"
+],
+"r": [
+"end"
+]
+}
+},
+"uk": {
+"w": "four",
+"art": "0",
+"ph": "fˈɔː",
+"pl": {
+"f": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Keycap 5",
+"grp": "nu",
+"us": {
+"w": "five",
+"art": "0",
+"ph": "fˈIv",
+"pl": {
+"f": [
+"start"
+],
+"v": [
+"end"
+]
+}
+},
+"uk": {
+"w": "five",
+"art": "0",
+"ph": "fˈIv",
+"pl": {
+"f": [
+"start"
+],
+"v": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Keycap 6",
+"grp": "nu",
+"us": {
+"w": "six",
+"art": "0",
+"ph": "sˈɪks",
+"pl": {
+"s": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "six",
+"art": "0",
+"ph": "sˈɪks",
+"pl": {
+"s": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Keycap 7",
+"grp": "nu",
+"us": {
+"w": "seven",
+"art": "0",
+"ph": "sˈɛvən",
+"pl": {
+"s": [
+"start"
+],
+"n": [
+"end"
+],
+"v": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "seven",
+"art": "0",
+"ph": "sˈɛvᵊn",
+"pl": {
+"s": [
+"start"
+],
+"n": [
+"end"
+],
+"v": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Keycap 8",
+"grp": "nu",
+"us": {
+"w": "eight",
+"art": "0",
+"ph": "ˈAt",
+"pl": {
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "eight",
+"art": "0",
+"ph": "ˈAt",
+"pl": {
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Keycap 9",
+"grp": "nu",
+"us": {
+"w": "nine",
+"art": "0",
+"ph": "nˈIn",
+"pl": {
+"n": [
+"end",
+"start"
+]
+}
+},
+"uk": {
+"w": "nine",
+"art": "0",
+"ph": "nˈIn",
+"pl": {
+"n": [
+"end",
+"start"
+]
+}
+}
+},
+{
+"pic": "Keycap 10",
+"grp": "nu",
+"us": {
+"w": "ten",
+"art": "0",
+"ph": "tˈɛn",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "ten",
+"art": "0",
+"ph": "tˈɛn",
+"pl": {
+"t": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Black circle",
+"grp": "co",
+"us": {
+"w": "black",
+"art": "0",
+"ph": "blˈæk",
+"pl": {
+"lbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+},
+"uk": {
+"w": "black",
+"art": "0",
+"ph": "blˈak",
+"pl": {
+"lbl": [
+"start"
+],
+"k": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Blue circle",
+"grp": "co",
+"us": {
+"w": "blue",
+"art": "0",
+"ph": "blˈu",
+"pl": {
+"lbl": [
+"start"
+]
+}
+},
+"uk": {
+"w": "blue",
+"art": "0",
+"ph": "blˈuː",
+"pl": {
+"lbl": [
+"start"
+]
+}
+}
+},
+{
+"pic": "Brown circle",
+"grp": "co",
+"us": {
+"w": "brown",
+"art": "0",
+"ph": "bɹˈWn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "brown",
+"art": "0",
+"ph": "bɹˈWn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Green circle",
+"grp": "co",
+"us": {
+"w": "green",
+"art": "0",
+"ph": "ɡɹˈin",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+},
+"uk": {
+"w": "green",
+"art": "0",
+"ph": "ɡɹˈiːn",
+"pl": {
+"rbl": [
+"start"
+],
+"n": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Purple circle",
+"grp": "co",
+"us": {
+"w": "purple",
+"art": "0",
+"ph": "pˈɜɹpᵊl",
+"pl": {
+"p": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+},
+"uk": {
+"w": "purple",
+"art": "0",
+"ph": "pˈɜːpᵊl",
+"pl": {
+"p": [
+"mid",
+"start"
+],
+"l": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Red circle",
+"grp": "co",
+"us": {
+"w": "red",
+"art": "0",
+"ph": "ɹˈɛd",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"end"
+]
+}
+},
+"uk": {
+"w": "red",
+"art": "0",
+"ph": "ɹˈɛd",
+"pl": {
+"r": [
+"start"
+],
+"d": [
+"end"
+]
+}
+}
+},
+{
+"pic": "White circle",
+"grp": "co",
+"us": {
+"w": "white",
+"art": "0",
+"ph": "wˈIt",
+"pl": {
+"w": [
+"start"
+],
+"t": [
+"end"
+]
+}
+},
+"uk": {
+"w": "white",
+"art": "0",
+"ph": "wˈIt",
+"pl": {
+"w": [
+"start"
+],
+"t": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Yellow circle",
+"grp": "co",
+"us": {
+"w": "yellow",
+"art": "0",
+"ph": "jˈɛlO",
+"pl": {
+"y": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "yellow",
+"art": "0",
+"ph": "jˈɛlQ",
+"pl": {
+"y": [
+"start"
+],
+"l": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Folded hands",
+"grp": "do",
+"us": {
+"w": "thank you",
+"art": "0",
+"ph": "θˈæŋk ju",
+"pl": {
+"th": [
+"start"
+],
+"y": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "thank you",
+"art": "0",
+"ph": "θˈaŋk juː",
+"pl": {
+"th": [
+"start"
+],
+"y": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Black cat",
+"grp": "an",
+"us": {
+"w": "panther",
+"art": "a",
+"ph": "pˈænθəɹ",
+"pl": {
+"p": [
+"start"
+],
+"r": [
+"end"
+],
+"th": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "panther",
+"art": "a",
+"ph": "pˈanθə",
+"pl": {
+"p": [
+"start"
+],
+"th": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "Abacus",
+"grp": "do",
+"us": {
+"w": "math",
+"art": "0",
+"ph": "mˈæθ",
+"pl": {
+"m": [
+"start"
+],
+"th": [
+"end"
+]
+}
+},
+"uk": {
+"w": "maths",
+"art": "0",
+"ph": "mˈaθs",
+"pl": {
+"m": [
+"start"
+],
+"s": [
+"end"
+]
+}
+}
+},
+{
+"pic": "Heart with ribbon",
+"grp": "th",
+"us": {
+"w": "valentine",
+"art": "a",
+"ph": "vˈæləntˌIn",
+"pl": {
+"v": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "valentine",
+"art": "a",
+"ph": "vˈaləntIn",
+"pl": {
+"v": [
+"start"
+],
+"n": [
+"end"
+],
+"l": [
+"mid"
+],
+"t": [
+"mid"
+]
+}
+}
+},
+{
+"pic": "+zoo",
+"grp": "pl",
+"us": {
+"w": "zoo",
+"art": "a",
+"ph": "zˈu",
+"pl": {
+"z": [
+"start"
+]
+}
+},
+"uk": {
+"w": "zoo",
+"art": "a",
+"ph": "zˈuː",
+"pl": {
+"z": [
+"start"
+]
+}
+}
+},
+{
+"pic": "+vegetables",
+"grp": "fo",
+"us": {
+"w": "vegetables",
+"art": "s",
+"ph": "vˈɛʤtəbəlz",
+"pl": {
+"v": [
+"start"
+],
+"z": [
+"end"
+],
+"j": [
+"mid"
+],
+"b": [
+"mid"
+]
+}
+},
+"uk": {
+"w": "vegetables",
+"art": "s",
+"ph": "vˈɛʤɪtəbᵊlz",
+"pl": {
+"v": [
+"start"
+],
+"z": [
+"end"
+],
+"j": [
+"mid"
+],
+"t": [
+"mid"
+],
+"b": [
+"mid"
+]
+}
+}
+}
+]

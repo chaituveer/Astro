@@ -1,0 +1,213 @@
+# p | Panda's Puzzle Piece | say:p | puzzle
+~ room: panda@36*1.3 puzzle-piece@62*1.2 puzzle-piece@74,12*.9 party-popper@88
+Panda loved puzzles. She had a brand new puzzle, with one hundred pieces. She put the pieces in piles. Purple pieces. Pink pieces. Pieces with a bit of pizza on.
+> Pick a puzzle piece!
+~ room: panda@30*1.3 framed-picture@66*1.7 puzzle-piece@88*.8 red-question-mark@66,60*.7
+By supper time, the puzzle was almost complete. It was a picture of a party. But right in the middle, there was a gap. One piece was missing! [w:"Oh, pickles,"] said Panda.
+> Please, please, where is my puzzle piece?
+~ garden: panda@26*1.2 pig@66*1.4 paintbrush@84*.9
+Panda put on her slippers, and she popped next door. Pig was painting a post. [w:"Pig, have you seen my puzzle piece?"] [b:"No, no!"] said Pig, and he hid something pink behind his back. [b:"I am just painting. A plain old post."]
+> Please, please, where is my puzzle piece?
+~ kitchen: panda@24*1.2 penguin@54*1.3 cooking@78*1.1 popcorn@90*.8
+Penguin was in the kitchen. Pop! Pop! Pop! went a pan. [w:"Penguin, have you seen my puzzle piece?"] Penguin jumped in front of the pan. [s:"No peeping!"] she squeaked. [s:"I mean, no puzzle. Poor you. Bye!"]
+~ garden: panda@26*1.2 parrot@66*1.2 balloon@80,30*.9 balloon@88,20*.9
+Parrot was puffing and puffing. His cheeks were purple. [w:"Parrot, have you seen my puzzle piece?"] Parrot had something pink and round behind him. [k:"Party!"] he said. [k:"I mean... parsnip. Nice weather. Pip pip!"]
+> Please, please, where is my puzzle piece?
+~ road +night: panda@44*1.3 thought-balloon@64,50*1.1 puzzle-piece@64,58*.6
+Panda plodded home in the dark. [w:"How peculiar,"] she puffed. [w:"Pig, Penguin and Parrot are all up to something. Perhaps they do not want to play with me."] And her bottom lip began to tremble.
+~ room +dark: panda@50*1.3 door@80*1.7 footprints@30
+She opened her front door. The room was pitch black. Pad, pad, pad. Something was creeping up behind the piano. Something went, pssst! Panda stopped. Her heart went, pit-a-pat, pit-a-pat.
+~ room: panda@50*1.3 pig@20*1.2 penguin@34*1 parrot@70*1 party-popper@84 balloon@12,40 balloon@90,44 birthday-cake@62*.8
+Pop! On went the lamps. [b:"Surprise!"] yelled Pig, Penguin and Parrot. There was popcorn. There were pancakes. There were pink paper chains up on every post. [k:"Happy birthday, Panda!"]
+> Pop! Pop! It is a party!
+~ room: framed-picture@50*2 panda@20*1.2 pig@80*1.2
+Panda looked at the party. She looked at her puzzle. It was the same party! Pig, Penguin and Parrot had painted the picture and chopped it up. There was just one piece missing. The piece with Panda on it.
+~ room: panda@50*1.5 puzzle-piece@50,-2*.7 sparkles@70,40 penguin@26*1 parrot@76*1
+[s:"But where is it?"] said Penguin. Everyone began to peep under the plates. Then Parrot pointed at Panda's slipper. There it was, stuck to the bottom. She had been plodding on it all day long!
+> Here it is! My puzzle piece!
+? What was the picture on the puzzle? | party-popper | rocket | passenger-ship
+? What was Penguin making? | popcorn | soup=pot-of-food | bread
+? Where was the puzzle piece? | running-shoe | hat=top-hat | bed
+
+# b | Baby Bear's Big Bubble | say:b | bubbles
+~ garden: bear@36*1 bucket@58*.9 bubbles@74,36*1
+Baby Bear had a bucket of bubbles. He blew a baby bubble. Pop! He blew a better bubble. Pop! [k:"I want to blow a big one,"] said Baby Bear. [k:"The biggest bubble in the whole world."]
+> Big, big, big bubble!
+~ garden: bear@28*1 big-bubble@62,14*2
+He took a big, big breath. He blew, and he blew. The bubble got as big as a ball. It got as big as a bed. It got as big as a bus! And it did not burst.
+> Big, big, big bubble!
+~ garden: big-bubble@60,20*2.2 beetle@58,42*.8 honeybee@72,60*.7 bear@22*1
+Along came a bug. [s:"What a beautiful bubble!"] said Bug. He bent down to look at it. Bloop! Now Bug was in the bubble. [s:"Oh, bother,"] said Bug.
+~ garden: big-bubble@60,22*2.3 beetle@52,44*.7 honeybee@66,46*.7 rabbit@62,24*.8 bear@20*1
+A bee came to help Bug. Bloop! Now Bee was in the bubble. A bunny bumped into it. Bloop! Now Bunny was in the bubble. Bug, Bee and Bunny bobbed about inside.
+~ sky: big-bubble@50,26*2.4 beetle@42,48*.6 honeybee@58,54*.6 rabbit@50,30*.7 bus@50,60*.7 cloud@14,40 cloud@88,56
+Then a breeze began to blow. Up went the bubble! It bounced on the back of a bus. Bloop! Now a bus was in the bubble, too. [k:"Come back!"] yelled Baby Bear. [k:"Big Bubble, come back!"]
+> Come back, big bubble!
+~ beach: big-bubble@66,34*2.4 bus@66,46*.8 rabbit@58,40*.6 honeybee@76,66*.5 bear@20*1 person-running@6*1
+Baby Bear ran by the bank. He ran by the bakery. He ran all the way to the beach. The bubble was out above the big blue bay. Below it was a very bumpy sea.
+~ beach: bear@30*1.1 dove@54,46*.9 thought-balloon@44,48*.8
+[k:"If it bursts, they will all fall in!"] said Baby Bear. He bit his lip. Then he saw a bird. The bird had a very sharp beak. [k:"No, no, no! Bird, back up! Do not touch the bubble!"]
+> Back, back, back, bird!
+~ beach: bed@66*2 bear@24*1.1 big-bubble@66,60*1.4
+What is big, and bouncy, and good to land on? A bed! Baby Bear got {Mum|Mom}, and Dad, and both his brothers. They brought the big bed down to the beach. They put it right below the bubble. [k:"Ready, Bird?"] said Baby Bear. [k:"Now!"]
+~ beach: bed@60*2 rabbit@46,34*.8 beetle@60,48*.6 honeybee@72,56*.6 bus@84,40*.9 dashing-away@60,30 bear@14*1.1
+Bang! The big bubble burst. Down came Bug. Boing! Down came Bee and Bunny. Boing, boing! And down came the bus. That was the end of the bed.
+> Boing, boing, bounce on the bed!
+~ beach: bear@40*1.1 rabbit@60*.9 beetle@72*.7 honeybee@80,30*.7 bubbles@24,44
+[s:"That was brilliant!"] said Bunny. [s:"Can we do it again?"] Baby Bear looked at his bucket. There was one little blob left at the bottom. [k:"Maybe,"] he said, [k:"just a baby one."]
+? Who was the first to go in the bubble? | beetle | bus | rabbit
+? What burst the bubble? | dove | pin=pushpin | honeybee
+? What did they all land on? | bed | bucket | boat=sailboat
+
+# m | Monkey's Magic Mix | say:m | monkey
+~ kitchen: monkey@36*1.3 pot-of-food@64*1.3 milk=glass-of-milk@82*.8
+One Monday morning, Monkey found her {mum|mom}'s magic pot. {Mum|Mom} had gone to the market. On the pot, it said, magic! Do not meddle! [k:"Mmm,"] said Monkey. [k:"I might make a small mix."]
+> Mix, mix, mix! Mmm!
+~ kitchen: monkey@30*1.3 pot-of-food@60*1.3 glass-of-milk@44,40*.7 mango@76,40*.7 mushroom@88*.8
+In went some milk. In went a mango. In went ten mushrooms, and a mug of mud. It went, bloop, bloop, mmm. [k:"More,"] said Monkey. [k:"It needs more!"]
+> Mix, mix, mix! More, more, more!
+~ kitchen: monkey@34*1.3 pot-of-food@66*1.3 sparkles@66,46 dashing-away@80,40
+She put in a marble, a mitten, and some old macaroni. The mix turned from mint green to muddy brown. A mist came up. It smelled like a million melons. Monkey dipped in her thumb. [k:"Mmm! Yummy!"]
+~ kitchen: mouse@36*.9 pot-of-food@66*1.6 red-exclamation-mark@36,30*.6
+Boom! Monkey was not a monkey any more. She was a mouse. A very small mouse, with a monkey's tail. [s:"Oh my,"] she said, and her voice was so small. [s:"I must make a mix to make me me."]
+> Mix, mix, mix! Make me me!
+~ kitchen: moose@50*2 pot-of-food@84*1 red-exclamation-mark@20,50*.7
+She put in more milk, and she had a sip. Boom! Now she was a moose. Her antlers smashed the lamp. [b:"This is much, much worse,"] said Monkey the Moose. [b:"I can't fit in my room!"]
+> Mix, mix, mix! Make me me!
+~ kitchen: woman-merpeople@50*1.6 pot-of-food@84*1 droplet@24,40 droplet@74,46
+She put in some marshmallows, and she had a sip. Boom! Now she was a mermaid. She flapped about on the kitchen mat. [k:"Help me! I am much too wet, and there is no more milk!"]
+~ kitchen: monster=alien-monster@44*1.5 pot-of-food@78*1.2 footprints@16
+{Mum|Mom} would be home at any moment! Monkey put in the mop. She put in a magazine. She put in the last mushroom. Boom! Now she was a massive, muddy, mumbling monster. And just at that moment, the door opened.
+~ kitchen: monkey@22*1.6 alien-monster@62*1.4 pot-of-food@86*1 basket@36*.8
+{Mum|Mom} looked at the mess. She looked at the monster. The monster began to moan. [b:"{Mum|Mom}, it's me!"] A big tear ran down its muzzle. {Mum|Mom} put down her shopping, and she smiled. [w:"I know it is, my little monkey. I would know you in a million monsters."]
+> {Mum|Mom}, {Mum|Mom}, it is me!
+~ kitchen: monkey@24*1.6 alien-monster@60*1.4 red-heart@44,46*.9
+[w:"There is one thing missing from your mix,"] said {Mum|Mom}. It was not milk, and it was not mushrooms. She climbed up, and she gave that muddy monster a kiss, right in the middle of its mucky face. Mwah!
+~ kitchen: monkey@30*1.6 monkey@58*1.1 sponge@74*.7 broom@86*1.1
+Boom! There was Monkey. All monkey, from her mouth to her tail. [k:"{Mum|Mom}, I am so sorry,"] said Monkey. [w:"Mmm,"] said {Mum|Mom}. She gave her a mop. [w:"Now, let me show you some magic. It is called, making this mess vanish."]
+> No more mess! No more magic!
+? What did Monkey turn into first? | mouse | moose | mermaid=woman-merpeople
+? What did it say on the pot? | stop-sign | thumbs-up | musical-note
+? What made her a monkey again? | face-blowing-a-kiss | glass-of-milk | mushroom
+
+# t | Tilly's Tall, Tall Tower | say:t | turtle
+~ field +night: turtle@40*1.2 star@66,62*.8 star@82,54*.6 star@20,64*.6
+Tilly was a tiny turtle. Every night, she looked up at one tiny star. [k:"I want to touch it,"] said Tilly. [k:"Just one time. But I am too tiny."] So Tilly made up her mind to make a tower.
+> Tip, tap, to the top!
+~ field: turtle@24*1.2 bed=couch-and-lamp@54*1.3 television@54,34*.9 teapot@54,54*.7
+She started with a table. On top of the table, she put a TV. On top of the TV, she put ten tins of tomatoes. On top of the tins, she put a teapot. [k:"To the top!"] said Tilly.
+> Tip, tap, to the top!
+~ field: tent@54*1.4 bathtub@54,32*.9 toilet@54,54*.7 turtle@24*1.2 tiger@84*1.3
+Tiger came to see. [b:"It is a bit short,"] said Tiger. He put on a tent, and a bathtub, and a toilet. [b:"Now it is taller. Try it, Tilly!"] Tilly went up. She stretched and she stretched. The star was still too far.
+~ field: tent@54*1.2 bathtub@54,26*.8 tractor@54,44*.8 minibus=taxi@54,64*.7 turkey@22*1.2 tiger@84*1.3
+Turkey came by. [m:"Let me take a turn!"] He got his tractor, and a taxi, and two {tonnes|tons} of toys. The tower tipped to the left. The tower tilted to the right. [m:"It is totally safe,"] said Turkey. It was not totally safe.
+> Tip, tap, to the top!
+~ sky +night: turtle@50,30*1 crescent-moon@82,56 star@26,60*.8 cloud@30,20*1.2 cloud@74,14*1.2
+Tilly went up and up and up. She went up past the treetops. She went up past an astonished bat. It took her until ten past ten. She put out one tiny foot. The star was so close!
+~ sky +night: turtle@46,34*1 star@62,56*.9 feather@74,40*.6 red-exclamation-mark@40,64*.6
+And then something tickled her nose. It was a feather. It was a tiny, tickly feather from Turkey's tail. [k:"Ah... ah..."] said Tilly. [b:"Do not sneeze!"] shouted Tiger. [k:"Ah-tishoo!"]
+> Hold on tight, Tilly!
+~ field +night: bathtub@20,30*.9 toilet@36,50*.8 television@52,34*.8 taxi@70,54*.8 tractor@86,30*.8 turtle@52,64*.8
+Tip went the tower. Down came the toys, the taxi, and the tractor. Down came the toilet, the tent, and the ten tins of tomatoes. And down, down, down came Tilly.
+~ field +night: tent@50*1.6 turtle@50,26*1 tiger@80*1.3 turkey@20*1.2
+Twang! She landed on the top of the tent, and it bounced her back up. Twang! Twang! [k:"I am all right!"] called Tilly. But two tears trickled down her cheeks. [k:"I almost touched it."]
+~ field +night: turtle@40*1.2 star@58,12*.6 star@72,20*.6 star@84,8*.6 star@26,18*.6 sparkles@60,30
+Then a tiny light twinkled in the grass. Then two. Then twenty-two. They were not up in the sky at all. It was a team of little lightning bugs! One of them sat on the tip of Tilly's foot. [s:"Hi,"] it said. [s:"What a terrific tower."]
+> Twinkle, twinkle, tiny light!
+~ field +night: turtle@50*1.4 star@50,34*.7 tiger@80*1.2 turkey@20*1.1
+Tilly did not even have to stretch. She touched the tiny light, and it tickled. [k:"I did it,"] she whispered. [k:"I touched a star."] And nobody told her it was a bug. Not even the bug.
+? What did Tilly want to touch? | star | full-moon | cloud
+? What made Tilly sneeze? | feather | flower=tulip | dust=dashing-away
+? What did Tilly land on? | tent | bed | haystack=sheaf-of-rice
+
+# d | The Dragon in the Dark | say:d | dragon
+~ cave +dark: dragon@50*1.7 candle@84*.8
+Deep down in a den lived a big red dragon called Duncan. Duncan had huge teeth. He had deadly claws. And he had a dreadful secret. Duncan did not like the dark.
+> Dear, dear! It is dark!
+~ cave +dark: dragon@44*1.5 candle@74*1 candle@84*.8 candle@92*.6
+By day, he was daring. He did dives. He did dances. But when the day was done, he hid in his bed with a hundred candles. [m:"I am not scared,"] he told himself. [m:"I just like candles. I like them a lot."]
+~ cave +dark: dragon@50*1.5 red-exclamation-mark@72,54*.7
+One day, the last candle died. Duncan opened the drawer. It was empty. [m:"Oh dear,"] said Duncan. [m:"Oh dear, oh dear, oh dear."] The den was dark. The door was dark. Even the dark was dark.
+> Dear, dear! It is dark!
+~ cave +dark: dog@60*1.2 dragon@26*1.4 door@84*1.6
+Thud! Something was at the door. Duncan dived under the duvet. [m:"Who is it?"] It was only Dog. [k:"Do not be scared,"] said Dog. [k:"I don't mind the dark. In the dark, I use my nose. Sniff! Your dinner is over there. It is noodles."]
+~ cave +dark: duck@62*1 dog@78*1.1 dragon@26*1.4 musical-notes@50,50*.8
+Duck dropped in. [w:"I don't mind the dark,"] said Duck. [w:"In the dark, I use my ears. Listen! Drip, drop, drip. That is just the drain. It is not a monster doing a dance."] Duncan listened. It did sound a bit like a dance.
+> Drip, drop, drip! It is only the drain.
+~ cave +dark: donkey@60*1.4 dragon@26*1.4 duck@80*.9 dog@92*1
+Donkey ducked under the door. [m:"I don't mind the dark,"] said Donkey. [m:"In the dark, I feel with my feet. Bed. Desk. Something wide and hard..."] [m:"That is my tummy,"] said Duncan.
+~ cave +dark: dragon@30*1.4 dog@56*1.1 duck@70*.9 donkey@86*1.3 thought-balloon@36,60*.8
+[m:"But I can't do any of that,"] said Duncan. [m:"My nose is dodgy. My ears are daft. My feet are the size of dustbins."] Everyone sat down in the dark and thought hard. [k:"Duncan,"] said Dog. [k:"You are a dragon."]
+> Do it, Duncan! Do it!
+~ cave: dragon@34*1.6 fire@58,30*1.1 candle@72*1.1 dog@84*1 sparkles@66,54
+[m:"Yes, I am,"] said Duncan. [m:"What difference does that... oh."] He took a deep, deep breath. Whoosh! Out came a dazzling golden flame. All one hundred old candles lit up at the same time. The den was as bright as day!
+> Duncan did it! No more dark!
+~ cave: dragon@34*1.4 dog@56*1 duck@68*.9 donkey@84*1.3 musical-notes@50,60
+They had noodles for dinner by dragon light. They did a disco in the den. They did not stop dancing until dawn. [m:"All day long, I had it inside me,"] said Duncan. [m:"How daft!"]
+~ cave +dark: dragon@50*1.6 zzz@70,54 candle@86*.7
+That night, Duncan lay down in his bed. He left just one candle lit. Then he looked at it for a long time. And do you know what he did? He blew it out. [m:"Good night, dark,"] said Duncan. And the dark did not mind him one bit.
+> Good night, dark!
+? What was Duncan scared of? | night=night-with-stars | dog | spider
+? What does Dog use in the dark? | nose | hand=raised-hand | flashlight
+? How did Duncan light the candles? | fire | sun | flashlight
+
+# n | Nina Hides Nine Nuts | say:n | chestnut
+~ forest: chipmunk@40*1.3 chestnut@62*.7 chestnut@70*.7 chestnut@78*.7 chestnut@66,12*.7 chestnut@74,12*.7 fallen-leaf@20,40
+Nina had nine nuts. They were nice, brown, shiny nuts. [s:"Winter is near,"] said Nina. [s:"No one must know about my nuts. I need to hide them now!"]
+> Nine nice nuts!
+~ forest: chipmunk@36*1.3 chestnut@50,-4*.7 hole@50*.8 nest@80,40*1 running-shoe@66*.9
+She hid one in the ground. She hid one in a nest, and one in an old shoe. She hid one next to a gnome, and one in a tin that said, noodles. [s:"Nobody will ever find them,"] said Nina. And she was right.
+~ snow: chipmunk@50*1.3 snowflake@20,50 snowflake@76,60 red-question-mark@66,44*.8
+Then it was winter. Snow came down in the night. Nina's tummy began to moan. [s:"I need a nut now,"] said Nina. [s:"They are... um. They are in the... oh, no."] She had no idea.
+> Oh no! No nuts now!
+~ snow: chipmunk@36*1.3 hole@58*1 bone@76*.9 dog@90*1.1
+She dug and she dug near a pine tree. She found a bone. [s:"No, no, that is not a nut."] She found a spoon. She found one end of a dog. [m:"Do you mind?"] said the dog. [m:"I need that end."]
+> No, no, not a nut!
+~ snow: chipmunk@30*1.2 deciduous-tree@66*2.4 nest@66,36*.8 owl@66,48*.9
+She ran up to the nest. There was no nut in the nest. There was only an owl, in a night cap. [o:"It is noon,"] said Owl. [o:"I am a night owl. Not now, not a nut, and no, thank you."]
+> No, no, not a nut!
+~ snow: chipmunk@34*1.3 snowman@66*1.6 chestnut@66,34*.4
+Then Nina looked at the new snowman. He had a carrot nose. He had nine buttons in a neat line down his front. Nine brown, shiny, nutty buttons. [s:"Naughty snowman!"] said Nina.
+> One, two, three... nine nuts!
+~ snow: chipmunk@34*1.2 snowman@62*1.6 hedgehog@84*1 crying-face@84,38*.6
+[s:"Mine!"] said Nina, and she snatched one. Then she heard a sniff. It was Hedgehog. [k:"That is Norman,"] he said. [k:"He is my snowman. I found nine buttons in nine funny places. I never knew that they were yours. Now I have no one."]
+~ snow: chipmunk@40*1.2 chestnut@52*.6 snowman@66*1.6 hedgehog@84*1 thought-balloon@36,50*.8
+Nina looked at the nut. It was a nice nut. Then she looked at Hedgehog's nose. It was red and runny. Nina was hungry. But Norman did look nice with nine. [s:"Hmm,"] said Nina. She put the nut back. Then she had a notion.
+~ room: chipmunk@36*1.2 hedgehog@58*1 pot-of-food@78*1.1 bread@92*.7 snowman@14*.8
+[s:"Can you make noodles?"] said Nina. [k:"I can make nothing but noodles!"] said Hedgehog. So in the afternoons, they sat in Nina's nice warm den, and they ate noodles, and they waved at Norman through the window.
+> Nice, nice noodles!
+~ field: chipmunk@20*1.2 hedgehog@36*1 seedling@50 seedling@58 seedling@66 seedling@74 seedling@82 seedling@90 sun@84,62
+When spring came, Norman went. But his nine buttons went down into the ground. And now, in that spot, there are nine new nut trees, in a neat line down the middle. Nobody hid them. And nobody will ever, ever need to find them.
+? How many nuts did Nina have? | keycap-9 | keycap-3 | keycap-5
+? Who had Nina's nuts? | snowman | owl | dog
+? What did Hedgehog make for Nina? | noodles=spaghetti | nut=chestnut | pizza
+
+# k | Where Is the King's Key? | say:k | key
+~ castle: man=person-with-crown@44*1.4 old-key@66,20*1 red-question-mark@80,46*.8
+King Keith was king of a cold, {grey|gray} castle. It had a kitchen, a cook, and a very big clock. One dark morning, the king came back from his walk, and he could not get in. The key was gone!
+> Where can the key be?
+~ castle: person-with-crown@24*1.4 cat@60*1.2 cow@84*1.4
+[m:"I need a clever creature,"] cried the king. [m:"I will give a kiss and a coin to anyone who can find my key."] Along came a cat, a cow, and a kangaroo. [w:"Keep the kiss,"] said the cat. [w:"But we could look."]
+> Where can the key be?
+~ castle: cat@30*1.2 coat@56*1.1 candy@72,20*.6 cookie@72*.7 coin@86*.6
+The cat checked the king's coat. She called out what she could feel. [w:"A comb. A cork. Sixty {pence|cents}. Half a cookie. Something sticky."] [m:"That is not a key,"] said the king. [m:"That is my snack."]
+~ garden: cow@40*1.5 pot-of-food=cup@68 cactus@82
+The cow looked in the king's carrot patch. She looked very, very carefully. Crunch. Crunch. Crunch. [b:"No key here,"] said the cow. [m:"And no carrots,"] said the king.
+> Where can the key be?
+~ castle: kangaroo@50,16*1.4 brick@20 brick@80 dashing-away@50,2
+The kangaroo took a kick at the castle wall. Crack! [k:"Ow,"] said the kangaroo. [k:"I think I broke my ankle."] The castle did not care at all.
+~ castle: person-with-crown@24*1.3 cat@44*1 cow@64*1.3 kangaroo@84*1.3 cloud-with-rain@50,62*1.4
+It got dark, and it got colder. They all huddled up on the king's cloak. [m:"I am a careless king,"] said King Keith. [m:"I lose my comb. I lose my socks. I even lost a camel, once."] The cat licked his cheek. Then she stopped. She licked it again.
+~ castle: cat@34*1.2 person-with-crown@62*1.5 shortcake=birthday-cake@86*.8
+[w:"King,"] said the cat, [w:"your cheek tastes like cake."] The king went pink. [m:"I may have crept in the kitchen this morning. Cook was making a chocolate cake. I may have had a quick lick. And I may have leaned over the bowl."]
+> Look in the cake! Look in the cake!
+~ kitchen: cook@28*1.5 birthday-cake@60*1.4 candle@84*.8
+They all ran to the kitchen window, and they knocked. [w:"Come in, come in!"] called Cook. [w:"I am just cutting the cake for my cousin's..."] Clink! Her knife hit something hard. [w:"Now, who has put a key in my cake?"]
+~ castle: person-with-crown@36*1.4 old-key@56,20*1 cat@72*1.2 confetti-ball@88
+Click, clack, clunk! The castle was open at last. The king skipped in. He gave a coin to the cat, and a coin to the cow, and a big, thick bandage to the kangaroo. And they each had a chunk of cake.
+> The key was in the cake!
+~ castle +night: person-with-crown@50*1.4 cat@74*1.1 old-key@74,-2*.6 crescent-moon@16,62
+From then on, the clever cat kept the key on her collar. The king could never lose it again. [m:"Good night, cat,"] said the king. He took off his crown, and he put it down carefully, somewhere. [m:"Now,"] he said, the next morning. [m:"Has anyone seen my crown?"]
+? What did the king lose? | old-key | crown | cup
+? What did the cow eat? | carrot | bread | corn=ear-of-corn
+? Where was the key? | birthday-cake | coat | clock=timer-clock

@@ -1,0 +1,57 @@
+# short
+Hello.|hello
+My turn.|
+More, please.|
+Big dog.|dog
+Good night.|night
+Thank you.|thank you
+Come in.|door
+All done.|
+Look, a moon.|moon
+I love you.|love
+A warm bed.|bed
+One more hug.|hug
+My yellow hat.|yellow hat
+Wait for me.|
+A little mouse.|mouse
+Up we go.|up
+Soup is hot.|soup
+You and me.|you
+# medium
+I see a yellow moon.|moon
+May I have some milk?|milk
+The lion is asleep.|lion
+We will walk home now.|walk house
+I am looking for my shoe.|shoe
+The whale is waving.|whale wave
+My name is on the door.|door
+Will you read me a story?|book
+I would like a banana.|banana
+The snail is on a leaf.|snail leaf
+Rain is running down the window.|rain window
+The owl is in the old tree.|owl tree
+{Mum|Mom} will be here soon.|love
+I am going to the museum.|museum
+A mouse is in my shoe.|mouse shoe
+I like lying in the sun.|sun
+You can come along with me.|walk
+The honey is in the jar.|honey jar
+# long
+In the morning, I eat my breakfast slowly.|bread
+The little lamb is looking for his mother.|sheep
+We are going to the seaside in a yellow van.|yellow van
+I would like to tell you about my day.|
+When I am older, I will fly to the moon.|moon rocket
+My {favourite|favorite} animal is a woolly mammoth.|mammoth
+The moon is rolling over the sleepy hill.|moon mountain
+May I please have a little more melon?|melon
+All of the lemons are rolling down the road.|lemon road
+I am never in a hurry when I am with my {nan|nana}.|grandma
+Now and then, a whale will sing in the evening.|whale music
+We lay in the long grass and looked at the clouds.|cloud
+A warm wind was blowing over the ocean.|wind wave
+The old woman wore a long yellow raincoat.|coat yellow
+Once upon a time, there was a slow and happy snail.|snail
+I am learning to make noodles with my uncle.|noodles
+The river runs all the way down to the sea.|water wave
+My {mum|mom} and I will wash the van on Monday.|van water

@@ -1,0 +1,591 @@
+# word;picture;article (a=a/an, s=some, t=the, 0=none);group;uk=other word in UK English
+ant;Ant;a;an
+bat;Bat;a;an
+badger;Badger;a;an
+bear;Bear;a;an
+beaver;Beaver;a;an
+bee;Honeybee;a;an
+bird;Bird;a;an
+buffalo;Water buffalo;a;an
+bug;Beetle;a;an
+bunny;Rabbit face;a;an
+butterfly;Butterfly;a;an
+calf;Cow face;a;an
+camel;Camel;a;an
+cat;Cat;a;an
+caterpillar;Bug;a;an
+chick;Front-facing baby chick;a;an
+chicken;Chicken;a;an
+chipmunk;Chipmunk;a;an
+cow;Cow;a;an
+crab;Crab;a;an
+crocodile;Crocodile;a;an
+crow;Blackbird;a;an
+deer;Deer;a;an
+dinosaur;Sauropod;a;an
+dodo;Dodo;a;an
+dog;Dog;a;an
+dolphin;Dolphin;a;an
+donkey;Donkey;a;an
+dove;Dove;a;an
+dragon;Dragon;a;an
+duck;Duck;a;an
+eagle;Eagle;a;an
+elephant;Elephant;a;an
+fish;Fish;a;an
+flamingo;Flamingo;a;an
+fly;Fly;a;an
+fox;Fox;a;an
+frog;Frog;a;an
+giraffe;Giraffe;a;an
+goat;Goat;a;an
+goose;Goose;a;an
+gorilla;Gorilla;a;an
+grasshopper;Cricket;a;an
+hamster;Hamster;a;an
+hedgehog;Hedgehog;a;an
+hippo;Hippopotamus;a;an
+horse;Horse;a;an
+jellyfish;Jellyfish;a;an
+kangaroo;Kangaroo;a;an
+kitten;Cat face;a;an
+koala;Koala;a;an
+ladybug;Lady beetle;a;an;uk=ladybird
+leopard;Leopard;a;an
+lion;Lion;a;an
+lizard;Lizard;a;an
+llama;Llama;a;an
+lobster;Lobster;a;an
+mammoth;Mammoth;a;an
+monkey;Monkey;a;an
+moose;Moose;a;an
+mosquito;Mosquito;a;an
+mouse;Mouse;a;an
+octopus;Octopus;a;an
+otter;Otter;a;an
+owl;Owl;a;an
+panda;Panda;a;an
+parrot;Parrot;a;an
+peacock;Peacock;a;an
+penguin;Penguin;a;an
+pig;Pig;a;an
+polar bear;Polar bear;a;an
+pony;Horse face;a;an
+poodle;Poodle;a;an
+puppy;Dog face;a;an
+rabbit;Rabbit;a;an
+raccoon;Raccoon;a;an
+rat;Rat;a;an
+rhino;Rhinoceros;a;an
+rooster;Rooster;a;an
+scorpion;Scorpion;a;an
+seal;Seal;a;an
+shark;Shark;a;an
+sheep;Ewe;a;an
+shrimp;Shrimp;a;an;uk=prawn
+skunk;Skunk;a;an
+sloth;Sloth;a;an
+snail;Snail;a;an
+snake;Snake;a;an
+spider;Spider;a;an
+squid;Squid;a;an
+swan;Swan;a;an
+tiger;Tiger;a;an
+turkey;Turkey;a;an
+turtle;Turtle;a;an
+unicorn;Unicorn;a;an
+whale;Spouting whale;a;an
+wolf;Wolf;a;an
+worm;Worm;a;an
+zebra;Zebra;a;an
+apple;Red apple;a;fo
+avocado;Avocado;a;fo
+bagel;Bagel;a;fo
+banana;Banana;a;fo
+beans;Beans;s;fo
+blueberries;Blueberries;s;fo
+bottle;Baby bottle;a;th
+bread;Bread;s;fo
+broccoli;Broccoli;s;fo
+burger;Hamburger;a;fo
+butter;Butter;s;fo
+cake;Birthday cake;a;fo
+candy;Candy;s;fo;uk=sweet:a
+carrot;Carrot;a;fo
+cheese;Cheese wedge;s;fo
+cherries;Cherries;s;fo
+chilli;Hot pepper;a;fo
+chocolate;Chocolate bar;s;fo
+coconut;Coconut;a;fo
+coffee;Hot beverage;s;fo
+cone;Soft ice cream;a;fo
+cookie;Cookie;a;fo
+corn;Ear of corn;s;fo
+cucumber;Cucumber;a;fo
+cup;Cup with straw;a;th
+cupcake;Cupcake;a;fo
+dessert;Shortcake;s;fo
+dish;Shallow pan of food;a;fo
+donut;Doughnut;a;fo
+dumpling;Dumpling;a;fo
+egg;Egg;a;fo
+fries;French fries;s;fo;uk=chips
+garlic;Garlic;s;fo
+ginger;Ginger root;s;fo
+grapes;Grapes;s;fo
+honey;Honey pot;s;fo
+ice cream;Ice cream;a;fo
+juice;Beverage box;s;fo
+kiwi;Kiwi fruit;a;fo
+lemon;Lemon;a;fo
+lettuce;Leafy green;s;fo
+lime;Lime;a;fo
+lollipop;Lollipop;a;fo
+lunch;Bento box;s;fo
+mango;Mango;a;fo
+melon;Melon;a;fo
+milk;Glass of milk;s;fo
+mushroom;Mushroom;a;fo
+noodles;Steaming bowl;s;fo
+nut;Chestnut;a;fo
+olive;Olive;a;fo
+onion;Onion;a;fo
+orange;Tangerine;a;fo
+pan;Cooking;a;th
+pancakes;Pancakes;s;fo
+peach;Peach;a;fo
+peanuts;Peanuts;s;fo
+pear;Pear;a;fo
+peas;Pea pod;s;fo
+pepper;Bell pepper;a;fo
+pie;Pie;a;fo
+pineapple;Pineapple;a;fo
+pizza;Pizza;s;fo
+popcorn;Popcorn;s;fo
+pot;Pot of food;a;th
+potato;Potato;a;fo
+pretzel;Pretzel;a;fo
+pudding;Custard;s;fo
+pumpkin;Jack-o-lantern;a;fo
+rice;Cooked rice;s;fo
+salad;Green salad;s;fo
+salt;Salt;s;fo
+sandwich;Sandwich;a;fo
+soup;Bowl with spoon;s;fo
+spaghetti;Spaghetti;s;fo
+strawberry;Strawberry;a;fo
+sushi;Sushi;s;fo
+taco;Taco;a;fo
+tea;Teacup without handle;s;fo
+tomato;Tomato;a;fo
+waffle;Waffle;a;fo
+watermelon;Watermelon;a;fo
+wrap;Burrito;a;fo
+beach;Beach with umbrella;t;pl
+bone;Bone;a;th
+bubbles;Bubbles;s;na
+cactus;Cactus;a;na
+cloud;Cloud;a;na
+clover;Four leaf clover;a;na
+comet;Comet;a;na
+desert;Desert;t;pl
+Earth;Globe showing asia-australia;t;na
+feather;Feather;a;na
+fire;Fire;a;na
+flower;Hibiscus;a;na
+fog;Fog;t;na
+globe;Globe showing europe-africa;a;th
+hole;Hole;a;na
+ice;Ice;s;na
+island;Desert island;a;pl
+leaf;Leaf fluttering in wind;a;na
+leaves;Fallen leaf;s;na
+log;Wood;a;na
+lotus;Lotus;a;na
+moon;Crescent moon;t;na
+mountain;Mountain;a;na
+nest;Nest with eggs;a;na
+night;Night with stars;t;na
+palm tree;Palm tree;a;na
+planet;Ringed planet;a;na
+plant;Potted plant;a;na
+rain;Cloud with rain;t;na
+rainbow;Rainbow;a;na
+rock;Rock;a;na
+rose;Rose;a;na
+shell;Spiral shell;a;na
+snow;Cloud with snow;t;na
+snowflake;Snowflake;a;na
+snowman;Snowman;a;na
+star;Star;a;na
+storm;Cloud with lightning and rain;a;na
+sun;Sun;t;na
+sunflower;Sunflower;a;na
+sunset;Sunset;a;na
+thunder;Cloud with lightning;s;na
+tornado;Tornado;a;na
+tree;Deciduous tree;a;na
+tulip;Tulip;a;na
+volcano;Volcano;a;na
+water;Droplet;s;na
+wave;Water wave;a;na
+web;Spider web;a;na
+wind;Wind face;t;na
+ambulance;Ambulance;a;ve
+bike;Bicycle;a;ve
+boat;Sailboat;a;ve
+bus;Bus;a;ve
+canoe;Canoe;a;ve
+car;Automobile;a;ve
+ferry;Ferry;a;ve
+fire engine;Fire engine;a;ve
+helicopter;Helicopter;a;ve
+jeep;Sport utility vehicle;a;ve
+jet;Small airplane;a;ve
+motorbike;Motorcycle;a;ve
+parachute;Parachute;a;ve
+plane;Airplane;a;ve
+police car;Police car;a;ve
+race car;Racing car;a;ve
+rickshaw;Auto rickshaw;a;ve
+rocket;Rocket;a;ve
+scooter;Kick scooter;a;ve
+ship;Passenger ship;a;ve
+skateboard;Skateboard;a;ve
+sled;Sled;a;ve;uk=sledge
+spaceship;Flying saucer;a;ve
+speedboat;Speedboat;a;ve
+taxi;Taxi;a;ve
+tractor;Tractor;a;ve
+train;Locomotive;a;ve
+tram;Tram;a;ve
+truck;Delivery truck;a;ve
+van;Minibus;a;ve
+wheel;Wheel;a;th
+anchor;Anchor;a;th
+backpack;Backpack;a;th
+badge;Name badge;a;th
+bag;Handbag;a;th
+ball;Soccer ball;a;th
+balloon;Balloon;a;th
+bandage;Adhesive bandage;a;th;uk=plaster
+banjo;Banjo;a;th
+barrel;Oil drum;a;th
+baseball;Baseball;a;th
+basket;Basket;a;th
+bath;Bathtub;a;th
+battery;Battery;a;th
+bed;Bed;a;th
+bell;Bell;a;th
+bin;Wastebasket;a;th
+book;Open book;a;th
+boomerang;Boomerang;a;th
+boot;Hiking boot;a;cl
+bowling;Bowling;0;do
+box;Package;a;th
+brick;Brick;a;th
+bridge;Bridge at night;a;pl
+broom;Broom;a;th
+bucket;Bucket;a;th
+camera;Camera;a;th
+candle;Candle;a;th
+cap;Billed cap;a;cl
+castle;Castle;a;pl
+chain;Chains;a;th
+chair;Chair;a;th
+chess;Chess pawn;0;do
+chopsticks;Chopsticks;s;th
+clock;Alarm clock;a;th
+coat;Coat;a;cl
+coin;Coin;a;th
+comb;Hair pick;a;th
+compass;Compass;a;th
+couch;Couch and lamp;a;th
+crayon;Crayon;a;th
+cricket;Cricket game;0;do
+crown;Crown;a;cl
+dice;Game die;a;th
+door;Door;a;th
+dress;Dress;a;cl
+drum;Drum;a;th
+envelope;Incoming envelope;a;th
+fan;Folding hand fan;a;th
+fireworks;Fireworks;s;th
+flag;Triangular flag;a;th
+flashlight;Flashlight;a;th;uk=torch
+flip-flop;Thong sandal;a;cl
+flute;Flute;a;th
+fountain;Fountain;a;pl
+game;Video game;a;th
+gear;Gear;a;th
+gem;Gem stone;a;th
+gift;Wrapped gift;a;th
+glasses;Glasses;s;cl
+glove;Boxing glove;a;cl
+gloves;Gloves;s;cl
+goggles;Goggles;s;cl
+guitar;Guitar;a;th
+hammer;Hammer;a;th
+hat;Top hat;a;cl
+headphones;Headphone;s;th
+heart;Red heart;a;bo
+hockey;Field hockey;0;do
+hook;Hook;a;th
+house;House;a;pl
+hut;Hut;a;pl
+jar;Jar;a;th
+jeans;Jeans;s;cl
+karate;Martial arts uniform;0;do
+key;Key;a;th
+keyboard;Keyboard;a;th
+kite;Kite;a;th
+knot;Knot;a;th
+ladder;Ladder;a;th
+lamp;Diya lamp;a;th
+laptop;Laptop;a;th
+letter;Envelope;a;th
+light;Light bulb;a;th
+lipstick;Lipstick;a;th
+lock;Locked;a;th
+lotion;Lotion bottle;s;th
+magnet;Magnet;a;th
+map;World map;a;th
+mask;Diving mask;a;cl
+medal;Sports medal;a;th
+megaphone;Megaphone;a;th
+microphone;Microphone;a;th
+microscope;Microscope;a;th
+mirror;Mirror;a;th
+money;Money bag;s;th
+movie;Clapper board;a;th;uk=film
+music;Musical notes;s;th
+needle;Sewing needle;a;th
+net;Goal net;a;th
+newspaper;Newspaper;a;th
+notebook;Notebook;a;th
+page;Page facing up;a;th
+paint;Artist palette;s;th
+paintbrush;Paintbrush;a;th
+paperclip;Paperclip;a;th
+party;Party popper;a;do
+pen;Pen;a;th
+pencil;Pencil;a;th
+phone;Mobile phone;a;th
+piano;Musical keyboard;a;th
+picture;Framed picture;a;th
+pin;Pushpin;a;th
+plate;Fork and knife with plate;a;th
+postbox;Postbox;a;th;us=mailbox
+printer;Printer;a;th
+purse;Purse;a;th
+puzzle;Puzzle piece;a;th
+radio;Radio;a;th
+ribbon;Ribbon;a;th
+ring;Ring;a;th
+robot;Robot;a;th
+roller coaster;Roller coaster;a;pl
+roller skate;Roller skate;a;th
+ruler;Straight ruler;a;th
+sari;Sari;a;cl
+saw;Carpentry saw;a;th
+saxophone;Saxophone;a;th
+scarf;Scarf;a;cl
+scissors;Scissors;s;th
+screwdriver;Screwdriver;a;th
+shield;Shield;a;th
+shirt;T-shirt;a;cl
+shoe;Running shoe;a;cl
+shopping cart;Shopping cart;a;th;uk=trolley
+shorts;Shorts;s;cl
+shower;Shower;a;th
+skate;Ice skate;a;th
+slide;Playground slide;a;pl
+soap;Soap;s;th
+socks;Socks;s;cl
+sponge;Sponge;a;th
+spoon;Spoon;a;th
+statue;Statue of liberty;a;pl
+stethoscope;Stethoscope;a;th
+suitcase;Luggage;a;th
+sunglasses;Sunglasses;s;cl
+swimsuit;One-piece swimsuit;a;cl
+teapot;Teapot;a;th
+teddy;Teddy bear;a;th
+telephone;Telephone;a;th
+telescope;Telescope;a;th
+television;Television;a;th
+tennis;Tennis;0;do
+tent;Tent;a;pl
+thermometer;Thermometer;a;th
+thread;Thread;s;th
+ticket;Ticket;a;th
+tie;Necktie;a;cl
+timer;Timer clock;a;th
+tissue;Roll of paper;a;th
+toilet;Toilet;a;th
+toolbox;Toolbox;a;th
+toothbrush;Toothbrush;a;th
+traffic light;Vertical traffic light;a;th
+trophy;Trophy;a;th
+trumpet;Trumpet;a;th
+tube;Test tube;a;th
+umbrella;Umbrella;a;th
+vase;Amphora;a;th
+vest;Safety vest;a;cl
+video;Movie camera;a;th
+violin;Violin;a;th
+volleyball;Volleyball;a;th
+wand;Magic wand;a;th
+watch;Watch;a;cl
+window;Window;a;th
+yarn;Yarn;s;th;uk=wool
+yo-yo;Yo-yo;a;th
+alien;Alien;a;pe
+astronaut;Astronaut;a;pe
+baby;Baby;a;pe
+boy;Boy;a;pe
+builder;Construction worker;a;pe
+chef;Cook;a;pe
+child;Child;a;pe
+clown;Clown face;a;pe
+cowboy;Cowboy hat face;a;pe
+doctor;Woman health worker;a;pe
+elf;Person elf;a;pe
+fairy;Person fairy;a;pe
+farmer;Farmer;a;pe
+firefighter;Firefighter;a;pe
+genie;Person genie;a;pe
+ghost;Ghost;a;pe
+girl;Girl;a;pe
+grandma;Old woman;0;pe
+grandpa;Old man;0;pe
+hero;Person superhero;a;pe
+judge;Judge;a;pe
+king;Person with crown;a;pe
+man;Man;a;pe
+mermaid;Woman merpeople;a;pe
+monster;Alien monster;a;pe
+ninja;Ninja;a;pe
+pilot;Pilot;a;pe
+prince;Prince;a;pe
+princess;Princess;a;pe
+singer;Singer;a;pe
+spy;Detective;a;pe
+teacher;Teacher;a;pe
+vampire;Person vampire;a;pe
+witch;Woman mage;a;pe
+wizard;Man mage;a;pe
+woman;Woman;a;pe
+bank;Bank;a;pl
+circus;Circus tent;a;pl
+city;Cityscape;a;pl
+factory;Factory;a;pl
+garden;House with garden;a;pl
+hospital;Hospital;a;pl
+hotel;Hotel;a;pl
+museum;Classical building;a;pl
+road;Motorway;a;pl
+school;School;a;pl
+shop;Convenience store;a;pl
+track;Railway track;a;pl
+village;Houses;a;pl
+arm;Flexed biceps;a;bo
+brain;Brain;a;bo
+ear;Ear;a;bo
+eye;Eye;a;bo
+eyes;Eyes;s;bo
+finger;Index pointing up;a;bo
+foot;Foot;a;bo
+hand;Raised hand;a;bo
+leg;Leg;a;bo
+mouth;Mouth;a;bo
+nose;Nose;a;bo
+paws;Paw prints;s;bo
+teeth;Grimacing face;s;bo
+thumb;Thumbs up;a;bo
+tongue;Tongue;a;bo
+tooth;Tooth;a;bo
+wing;Wing;a;bo
+angry;Angry face;0;fe
+cold;Cold face;0;fe
+happy;Beaming face with smiling eyes;0;fe
+hot;Hot face;0;fe
+sad;Crying face;0;fe
+scared;Fearful face;0;fe
+sick;Face with thermometer;0;fe
+strong;Person lifting weights;0;fe
+tired;Sleepy face;0;fe
+yummy;Face savoring food;0;fe
+birthday;Partying face;0;do
+clap;Clapping hands;0;do
+climb;Person climbing;0;do
+crash;Collision;0;do
+cry;Loudly crying face;0;do
+dance;Woman dancing;0;do
+drive;Oncoming automobile;0;do
+fishing;Fishing pole;0;do
+giggle;Face with hand over mouth;0;do
+give;Palms up together;0;do
+golf;Person golfing;0;do
+hatching;Hatching chick;0;do
+hello;Waving hand;0;do
+hug;Hugging face;a;do
+juggle;Person juggling;0;do
+kiss;Face blowing a kiss;a;do
+laugh;Rolling on the floor laughing;0;do
+love;Heart hands;0;do
+nap;Person in bed;a;do
+no;Cross mark;0;do
+peek;Face with peeking eye;0;do
+ride;Person biking;0;do
+run;Person running;0;do
+scream;Face screaming in fear;0;do
+shake;Shaking face;0;do
+shout;Speaking head;0;do
+ski;Skier;0;do
+sleep;Sleeping face;0;do
+smile;Smiling face with smiling eyes;0;do
+sneeze;Sneezing face;0;do
+splash;Sweat droplets;0;do
+stop;Stop sign;0;do
+surf;Person surfing;0;do
+swim;Person swimming;0;do
+think;Thinking face;0;do
+thought;Thought balloon;a;do
+throw;Person playing handball;0;do
+up;Backhand index pointing up;0;do
+walk;Person walking;0;do
+wedding;Wedding;a;do
+wink;Winking face;0;do
+wow;Astonished face;0;do
+write;Writing hand;0;do
+yawn;Yawning face;0;do
+yes;Check mark;0;do
+yoga;Person in lotus position;0;do
+you;Index pointing at the viewer;0;do
+zip;Zipper-mouth face;0;do
+zero;Keycap 0;0;nu
+one;Keycap 1;0;nu
+two;Keycap 2;0;nu
+three;Keycap 3;0;nu
+four;Keycap 4;0;nu
+five;Keycap 5;0;nu
+six;Keycap 6;0;nu
+seven;Keycap 7;0;nu
+eight;Keycap 8;0;nu
+nine;Keycap 9;0;nu
+ten;Keycap 10;0;nu
+black;Black circle;0;co
+blue;Blue circle;0;co
+brown;Brown circle;0;co
+green;Green circle;0;co
+purple;Purple circle;0;co
+red;Red circle;0;co
+white;White circle;0;co
+yellow;Yellow circle;0;co
+thank you;Folded hands;0;do
+panther;Black cat;a;an
+math;Abacus;0;do;uk=maths
+valentine;Heart with ribbon;a;th
+zoo;+zoo;a;pl
+vegetables;+vegetables;s;fo

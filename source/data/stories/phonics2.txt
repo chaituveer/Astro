@@ -1,0 +1,220 @@
+# ip | Captain Pip | phon:ip | ship
+~ ocean: passenger-ship@54*2.4 penguin@50,40*.8 sun@16,64
+Pip was a very small penguin on a very big ship. He was not the captain. He was not the cook. Pip had to sweep up the chips. [k:"One day,"] said Pip, [k:"I will be Captain Pip."]
+~ ship: penguin@40*1.2 hole@72,30*.6 droplet@72,18*.7 broom@24*1.2
+One day, down in the bottom of the ship, Pip heard a drip. Drip, drip, drip! There was a hole in the ship. It was only as big as a pip.
+> Drip, drip, drip!
+~ ship: penguin@44*1.2 hole@72,30*.7 french-fries@24 sweat-droplets@72,18*.7
+[k:"I must stop that drip!"] said Pip. He put a chip in the hole. It was a good, fat chip. But the chip got wet, and the chip got soft. Then a fish bit it. Nip!
+> Drip, drip, drip!
+~ ship: penguin@44*1.2 hole@72,30*.8 socks@22 sweat-droplets@72,14*.9
+Pip put a sock in the hole. The sock began to slip. Rip! Now the hole was as big as a fist. Drip, drip, drip went splash, splash, splash!
+~ ship +wave: penguin@66,8*1.2 hole@78,30*.8 lip=face-with-peeking-eye@24,40*.8
+There was just one thing left to do. Pip stuck his own flipper in the hole. It was a perfect fit. The drip stopped! But now Pip was stuck. He could not wave. He could not even flip a pancake.
+> The drip has stopped!
+~ ship: penguin@66*1.2 hole@78,30*.8 man@28*1.4 ship-wheel=wheel@12*.9
+The captain ran down the steps. [m:"Pip! If you take out your flipper, this ship will sink! Can you hold on until we get to land?"] Pip bit his lip. It was a long, long trip. [k:"I can do it,"] said Pip.
+~ ship: penguin@66*1.2 hole@78,30*.8 pizza@22 chef=cook@36*1.3 popcorn@50*.8
+So Pip held on. The cook fed him chips and dip. The whole crew came to sing him songs. All night, the wind whipped and the ship tipped. Pip's flipper was stiff, and it was cold. But he did not let it slip.
+> Hold on, Pip! Do not slip!
+~ beach: passenger-ship@74,10*2 penguin@30*1.2 desert-island=palm-tree@12*1.6 confetti-ball@46,34
+In the morning, there was a bump. Land! They fixed the hole with a strip of tin. Pop! Out came the flipper. It had a small fish on the tip. [k:"Hello,"] said Pip. [k:"You owe me a chip."]
+~ ocean: passenger-ship@54*2.4 penguin@50,42*.9 top-hat@50,62*.5 sparkles@28,56
+The captain took off his own hat, and he put it on Pip. It slipped right down to the tip of his beak. [m:"This ship has a new captain,"] he said. [m:"Three cheers for Captain Pip!"]
+> Hip hip hooray for Captain Pip!
+? What did Pip put in the hole first? | french-fries | socks | flipper=penguin
+? What stopped the drip? | penguin | soap | sponge
+? What did the captain give to Pip? | top-hat | trophy | fish
+
+# op | Stop, Boots, Stop! | phon:op | rabbit
+~ town: rabbit@40*1.2 womans-boot@66*1 convenience-store@84*2
+Rabbit went to the shop for a mop. But on the top shelf, she saw a pair of boots. They were red. They were shiny. They had a tag that said, do not hop. [k:"What a silly tag,"] said Rabbit.
+~ road: rabbit@44,14*1.2 womans-boot@40*.8 womans-boot@50*.8
+Rabbit put on the boots, and she did one little hop. The boots did one little hop. Then the boots did a bigger hop. Then the boots did not stop!
+> Stop, boots, stop!
+~ road: rabbit@50,40*1.2 traffic=vertical-traffic-light@18*1.4 police-car@80*1.4
+Hop, hop, hop! She hopped past the bus stop. She hopped past the clock. She hopped on the top of a police car. [m:"Stop!"] said the cop. [k:"I can't!"] said Rabbit.
+> Stop, boots, stop!
+~ farm: rabbit@50,46*1.1 ear-of-corn@14 ear-of-corn@22 ear-of-corn@30 cow@78*1.3
+Hop, hop, hop! She hopped over the crops. She hopped over the cow. The cow was so shocked that she dropped her lunch. [b:"I was going to eat that,"] said the cow. [b:"Again."]
+~ river: rabbit@50,40*1.1 frog@24*1.2 frog@76*1.1 lotus@40*.7
+Hop, hop, hop! She hopped across the pond. All the frogs came out to look. [m:"Ten out of ten for that hop!"] they said. [k:"I do not want ten!"] yelled Rabbit. [k:"I want to stop!"]
+> Stop, boots, stop!
+~ kitchen: rabbit@44,36*1.1 cooking@70*1.2 popcorn@86*1.1 popcorn@24,50*.6 popcorn@60,60*.6
+Hop, hop, hop! She hopped in at Fox's window and landed on top of a hot pot. Pop! Pop! Pop! It was full of popcorn. [m:"Please do not hop in my popcorn,"] said Fox.
+~ hill: rabbit@50,44*1.1 snail@74 sun@18,60
+Hop, hop, hop, right up to the top of the hill. And there sat a very small snail. [o:"Good morning,"] said the snail. [o:"Is there a problem?"] [k:"I... can... not... stop!"] said Rabbit.
+~ hill: rabbit@44,20*1.1 snail@72*1.2 red-question-mark@56,56*.8
+The snail had a think. Snails are very good at that. [o:"Why,"] he said, [o:"do you not just take them off?"] Rabbit stopped yelling. [k:"Oh,"] she said.
+> Take them off! Off, off, off!
+~ hill: rabbit@30*1.2 womans-boot@60,30*.8 womans-boot@72,46*.8 snail@44*.9 dashing-away@52,36*.7
+Plop, plop! Off came the boots. The boots hopped away on their own, over the hill and out of sight. If you ever hear a hop, hop, hop at night, shut the window. And if you see a tag that says, do not hop, well... do not hop!
+? What did the tag on the boots say? | stop-sign | thumbs-up | musical-note
+? What was in Fox's hot pot? | popcorn | fish | carrot
+? Who told Rabbit what to do? | snail | frog | cow
+
+# ot | Not a Dot! | phon:ot | leopard
+~ jungle: leopard@50*1.7 sparkles@72,46
+Leopard had a lot of spots. He had spots on his back, and spots on his legs, and one very special dot on the end of his nose. He was proud of the lot.
+~ jungle: bathtub@50*1.7 bubbles@30,44 bubbles@70,48 leopard@50,22*1.1
+One hot day, Leopard had a bath. He got in the tub with a lot of soap. Scrub, scrub, scrub! Then he looked in the mirror. [m:"Oh no! My spots! I have not got one spot!"]
+> Not a dot! Not a spot!
+~ jungle: tiger-face@50*1.5 monkey@80*1.2 red-exclamation-mark@30,46*.7
+He ran to see Monkey. [k:"You are not Leopard,"] said Monkey. [k:"Leopard has dots. You are just a big yellow cat."] Leopard was so upset. [m:"I am too! I just forgot my spots!"]
+~ jungle: monkey@24*1.2 pea-pod@44 green-circle@60,40*.4 green-circle@70,30*.4 tiger-face@74*1.4
+[k:"I have got a plan,"] said Monkey. She stuck peas on him with jam. Pop, pop, pop! A lot of green dots! But the peas were hot, and it was not long before they began to drop.
+> Not a dot! Not a spot!
+~ jungle: tiger-face@50*1.4 pig@18*1.1 brown-circle@36,40*.4 brown-circle@62,46*.4 brown-circle@56,30*.4
+Pig came along with a pot of mud. [b:"Spots? I have got lots!"] Plop, plop, plop! Big brown blobs! Leopard looked in the mirror. [m:"I do not look like a leopard. I look like a pig!"] [b:"Thank you,"] said Pig.
+~ jungle +rain: tiger-face@50*1.4 cloud-with-rain@50,60*1.5
+Then it rained. It rained a lot. Off came the mud, and off came the jam. Leopard sat on a rock and he sobbed. [m:"I will never be spotty again."]
+> Not a dot! Not a spot!
+~ jungle: tiger-face@50*1.4 lady-beetle@30*.7 lady-beetle@38,36*.6 lady-beetle@70,40*.6 lady-beetle@62,54*.6
+[s:"We have got spots,"] said a tiny voice. It was a {ladybird|ladybug}, and she had a lot of friends. One hundred of them sat on Leopard, in neat rows. Now he had a lot of dots, and all of the dots had dots!
+~ jungle: leopard@50*1.6 soap=lotion-bottle@80 lady-beetle@24,50*.5 lady-beetle@74,60*.5 dashing-away@34,46
+But {ladybirds|ladybugs} tickle. [m:"Ah... ah... ah-choo!"] They all shot off like rockets. And so did a big cloud of white soap! And under the soap, what do you think they saw?
+~ jungle: leopard@50*1.8 monkey@16*1.1 pig@86*1.1 red-heart@50,64*.6
+Spots! Lots and lots of spots! They were not lost at all. He had just forgot to wash off the soap. [m:"One, two, three, four..."] Leopard counted the lot. And the last dot was right on the end of his nose.
+> I have got a lot of spots!
+? Why did Leopard's spots go away? | soap | rain=cloud-with-rain | sun
+? What did Monkey stick on Leopard? | pea-pod | grapes | flower
+? Who sat on Leopard to make dots? | lady-beetle | bee | spider
+
+# un | Run, Bun, Run! | phon:un | bun
+~ kitchen: bun@50*1.2 cook@20*1.4 kitchen-knife=fork-and-knife@80
+In a hot kitchen, on a big tray, sat a bun. He was round. He was golden. He was still warm from the oven. [s:"Yum,"] said a hungry voice. [s:"It is lunch time!"] [k:"Lunch?"] said the bun. [k:"That is no fun!"]
+~ town: bun@50*1.1 dashing-away@30 cook@14*1.2 convenience-store@86*2
+So the bun jumped up, and out he spun. He rolled off the tray, and across the floor, and out into the sun. The cook ran after him with a spoon.
+> Run, bun, run!
+~ road: bun@66*1 dashing-away@50 dog@30*1.4
+A dog was having fun with a drum. He saw the bun. Rum-pum-pum went his tum. [m:"Hey, bun! Do you want to have fun with me?"] [k:"No thank you!"] said the bun. [k:"I can see your tongue!"]
+> Run, bun, run!
+~ field: bun@70*1 dashing-away@56 pig@34*1.4 dog@16*1.2 cook@4*1.1
+A big pink pig sat in the sun. He saw the bun. He sat up. [b:"I would love some bun!"] And he began to run. The cook ran, the dog ran, and the pig ran.
+> Run, bun, run!
+~ hill: bun@80,20*1 duck@52 pig@38*1.2 dog@22*1.1 cook@6*1.1
+The bun rolled up a hill and down a hill. A duck joined in, and a nun, and a man with a hot dog. [k:"I am just one little bun!"] puffed the bun. [k:"I can't run any more!"]
+~ road: bun@50*1.1 chequered-flag@78*1.4 person-running@24*1.4 red-question-mark@50,40*.7
+Then he saw a big sign. It said, fun run today! There was a line of runners, all jumping up and down. A man stuck a number on his front. It was number one. [m:"On your marks!"] said the man. [m:"Get set! Bang!"]
+> Run, bun, run!
+~ road: bun@72*1.1 person-running@44*1.4 person-running@24*1.3 dashing-away@60
+Now, a bun is a very good thing to be in a fun run. A bun has no legs to get tired. A bun can roll! Down the hill he spun, faster and faster, past everyone.
+~ stage: bun@50,14*1.3 1st-place-medal@66,30 confetti-ball@24 trophy@80
+He won! The bun won the fun run! They gave him a gold medal, and a hundred people yelled his name. The cook puffed up at last. She looked at the bun. She looked at the medal. She put down her spoon.
+> Number one! The bun has won!
+~ kitchen: bun@50,26*1.2 1st-place-medal@50,10*.7 cook@22*1.4 tangerine=red-apple@76 dog@88*1.1
+[w:"No one,"] said the cook, [w:"eats a champion in my kitchen."] So now the bun sits up on a shelf, in the sun, next to his cup. And for lunch? They all have plums.
+? Who ran after the bun first? | cook | dog | pig
+? What did the bun win? | 1st-place-medal | balloon | drum
+? Why is a bun good at a fun run? | round=bun | leg | wing
+
+# sh | The Wishing Fish | phon:sh | fish
+~ ocean: ewe@30,22*1.1 canoe@34*1.8 tropical-fish@68 sparkles@78,20
+Sheep went fishing in a dish. Well, it was a very big dish. Splash! She got a fish. It was a shiny fish, and it could speak. [s:"Put me back,"] said the fish, [s:"and I shall give you a wish."]
+~ ocean: ewe@30,22*1.1 canoe@34*1.8 tropical-fish@66 thought-balloon@54,56*1
+[w:"A wish?"] said Sheep. [w:"I wish I had a ship. This dish is a bit small."]
+> Fish, fish, I have a wish!
+~ ocean: passenger-ship@50*2.6 ewe@44,44*.9 tropical-fish@84
+Shoosh! The dish was a ship. It was a posh ship, with a shop and a slide. Sheep was very happy until lunch time. [w:"Hmm,"] said Sheep. [w:"My feet are cold on this shiny ship."]
+~ ocean: passenger-ship@50*2.6 ewe@44,44*.9 running-shoe@20,50*.8 running-shoe@76,54*.8 womans-sandal=thong-sandal@62,60*.8 tropical-fish@88
+[w:"I wish I had shoes!"] Shoosh! It rained shoes. Red shoes, green shoes, and shoes with fur. Shoes fell on the deck and shoes fell on the shop. One shoe fell on Sheep. Bash!
+> Fish, fish, I have a wish!
+~ ocean: passenger-ship@50*2.6 ewe@44,44*.9 shower@24,50*1 sweat-droplets@60,58 tropical-fish@88
+Now it was hot, with all those shoes. [w:"I wish I had a shower!"] Shoosh! It was not a shower in a bathroom. It was a rain shower, and it was full of shrimps. [w:"This is {rubbish|foolish},"] said Sheep.
+~ ocean: passenger-ship@50*2.6 ewe@34,44*.9 ewe@50,46*.8 ewe@62,44*.9 red-exclamation-mark@80,60*.7
+[w:"I wish I had someone to help me shift all these shoes."] Shoosh! Shoosh! Shoosh! There were three sheep on the ship. Then six sheep. Then sixty! They pushed and they shoved, and they ate all the shortbread.
+> Stop the ship! Too many sheep!
+~ ocean: passenger-ship@46,-6*2.4 ewe@30,34*.8 ewe@44,38*.8 ewe@58,34*.8 tropical-fish@86*1.2
+The ship began to tip. The ship began to sink. All of the sheep began to shout. The shiny fish popped up. [s:"You have just one wish left,"] she said. [s:"Shall I make you a queen? Shall I make you rich?"]
+> Fish, fish, I have a wish!
+~ ocean: ewe@30,22*1.1 canoe@34*1.8 tropical-fish@66 sunset@84,40*1
+Sheep shut her eyes. She thought of her little dish, and the hush, and the splash of the sea. [w:"I wish,"] she said, [w:"that it was this morning."] Shoosh!
+~ ocean: ewe@30,22*1.1 canoe@34*1.8 tropical-fish@62*1.1 red-heart@50,50*.6
+Sheep was back in her dish. There was no ship, and there was not one shoe. The shiny fish swam up beside her. [s:"That was a very good wish,"] said the fish. [s:"What shall we do now?"] [w:"Shh,"] said Sheep. [w:"Let us just fish."]
+> No more wishes, little fish!
+? What did Sheep wish for first? | passenger-ship | running-shoe | crown
+? What fell from the sky? | running-shoe | snowflake | leaf
+? How did Sheep feel at the end? | smiling-face-with-smiling-eyes | crying-face | angry-face
+
+# ch | Too Much Lunch | phon:ch | lunch
+~ forest: chipmunk@50*1.4 chestnut@74 evergreen-tree@14*2.4
+Chip was a chipmunk, and Chip liked lunch. He did not like a bit of lunch. He liked much, much, much too much lunch.
+> Munch, munch, munch!
+~ field: chipmunk@36*1.4 cheese-wedge@60 cherries@72 red-apple@82 basket@90*1.1
+One day, there was a picnic on the beach. Chip packed cheese. He packed cherries. He packed a peach, a bunch of chives, and a chunk of chocolate. But where was his lunch box? He did not have one. [k:"I have cheeks,"] said Chip.
+~ field: chipmunk@40*1.6 cheese-wedge@66 cherries@78*.9
+So he put it all in his cheeks. In went the cheese. In went the cherries. In went the peach. His cheeks got as big as two melons. [k:"Mmmff,"] said Chip. That means, I am ready.
+> Munch, munch! Too much lunch!
+~ forest: evergreen-tree@50*2.8 chipmunk@50,20*1.1 hole@50,16*1
+Chip ran to his front door. It is a hole in a branch. His nose went out. His feet went out... but his cheeks did not. Squelch! Chip was stuck in his own front door!
+~ forest: evergreen-tree@50*2.8 chipmunk@50,20*1.1 chicken@76*1.1 front-facing-baby-chick@88*.8
+Chicken came to fetch him. [w:"Chip! We will miss the picnic! Can you reach my wing?"] She pulled, and the chicks pulled. Pop went a button. But Chip did not budge an inch.
+> Pull, pull! Fetch him out!
+~ forest: evergreen-tree@50*2.8 chipmunk@50,20*1.1 cheese-wedge@30 front-facing-baby-chick@20*.9 front-facing-baby-chick@70*.9 cherries@84*.9
+[s:"What have you got in there?"] said the smallest chick. Chip did not want to say. But then his tummy gave a big, loud, chuckling rumble. So he opened his mouth. Out fell the cheese. Out fell the cherries. Out came the peach, with a great big pop!
+~ field: chipmunk@30*1.3 chicken@50*1.1 front-facing-baby-chick@64*.8 front-facing-baby-chick@74*.8 cheese-wedge@86*.8 cherries@92,8*.7
+His cheeks went flat. Chip popped out of the hole like a cork, and he landed on his chin. [k:"Ouch,"] said Chip. [k:"I have no lunch left in my cheeks. But it is much easier to talk."]
+~ beach: chipmunk@26*1.2 chicken@44*1.1 front-facing-baby-chick@58*.8 basket@72*1.2 beach-with-umbrella@88*1.2
+They took it all to the beach, and Chip gave some to each of them. A chunk for Chicken. A cherry for each chick. And do you know what? There was just enough for everyone.
+> Munch, munch! We share our lunch!
+~ beach: chipmunk@40*1.4 red-heart@58,40*.6 chocolate-bar@66*.8 sunset@84,46*.9
+[k:"Lunch tastes much better when you share it,"] said Chip. He was such a changed chipmunk. Then he checked that no one was watching, and he put just one little chocolate in his cheek. That was for later.
+? Where did Chip put his lunch? | cheeks=chipmunk | basket | box
+? Where did Chip get stuck? | evergreen-tree | chair | chimney=house
+? What did Chip keep for later? | chocolate-bar | cheese-wedge | cherries
+
+# ee | The Bee Who Could Not Sleep | phon:ee | bee
+~ garden +night: honeybee@50*1.3 crescent-moon@18,62 deciduous-tree@84*2.2
+Up in a tree, there was a little bee. It was a quarter to three, and Bee could not sleep. [s:"I have been busy for a week,"] said Bee. [s:"I need to sleep!"]
+> I need to sleep!
+~ garden +night: honeybee@50*1.3 green-heart=leaf-fluttering-in-wind@30*1.2 teacup-without-handle@74
+Bee had a cup of sweet tea. That did not help. Now she needed {a wee|to pee}. She made a neat bed out of green leaves. It was too deep. She tried to sleep on her knees. It was too steep. Eek! Out she fell.
+~ farm +night: honeybee@36*1.1 ewe@66*1.3 owl@14,40*1
+[s:"I will ask Owl,"] said Bee. Owl sees everything. [o:"To get to sleep,"] said Owl, [o:"you must count sheep."] [s:"What is a sheep?"] said Bee. [o:"It is a cloud with feet,"] said Owl.
+> One sheep, two sheep, three sheep!
+~ field +night: honeybee@20,40*1 ewe@44*1.2 ewe@64*1.2 ewe@84*1.2 crescent-moon@50,66
+So Bee went to seek some sheep. She flew over the green field, and there they were. Three sheep! [s:"One sheep, two sheep, three sheep,"] said Bee. But it is very hard to go to sleep after three.
+~ field +night: honeybee@20,44*1 ewe@44*1.2 ewe@64*1.2 ewe@84*1.2 eyes@64,46*.7
+[w:"Excuse me,"] said the first sheep. [w:"Can you keep the noise down, please? We are trying to sleep. We have not been to sleep for a week!"] [s:"You can't sleep?"] said Bee. [s:"Me neither!"]
+> We need to sleep!
+~ field +night: honeybee@20,44*1 ewe@44*1.2 ewe@64*1.2 ewe@84*1.2 thought-balloon@50,60*1
+[s:"Did you count sheep?"] said Bee. The sheep looked at each other. [w:"We are the sheep,"] they said. [w:"It does not work on us. We need to count something else. Something sweet. Something neat."]
+~ field +night: honeybee@20,50*.9 honeybee@34,60*.8 honeybee@50,54*.9 honeybee@66,62*.8 honeybee@80,52*.9 ewe@36*1.1 ewe@56*1.1 ewe@76*1.1
+So Bee flew back to the tree to get her family. Fifteen bees came with her. They flew in a neat line, over the feet of the sleepy sheep. [w:"One bee, two bees, three bees,"] said the sheep.
+> One bee, two bees, three bees!
+~ field +night: ewe@36*1.1 ewe@56*1.1 ewe@76*1.1 zzz@86,44*.8 honeybee@24,50*.9
+The first sheep went, zzz. The next sheep went, zzz. And the last sheep fell asleep on three. Bee looked at the three fat, fluffy, sleeping sheep. They looked very, very comfy.
+~ field +night: ewe@50*1.8 honeybee@50,30*.8 zzz@72,54*.9 crescent-moon@20,64
+She crept into the deep, deep wool, and she shut her eyes. [s:"One sheep,"] said Bee. [s:"Two... sheep..."] And she did not get to three.
+> Shh! The bee is asleep.
+? What time was it? | keycap-3 | sun | keycap-10
+? What did Owl tell Bee to count? | ewe | star | leaf-fluttering-in-wind
+? Where did Bee sleep at last? | ewe | deciduous-tree | cup
+
+# ai | Snail Mail | phon:ai | snail
+~ town: snail@44*1.4 postbox@70*1.3 envelope@56,14*.7
+Snail has a very big job. He brings the mail. He is not fast. But he has never, ever lost a letter. [o:"Slow and steady,"] says Snail. [o:"The mail must not fail!"]
+> Wait for the mail! Here comes Snail!
+~ town: snail@40*1.4 envelope@40,28*.8 birthday-cake@74
+On the first day of May, he got a card with a gold edge. It said, for Mouse. Happy birthday! Do not be late! [o:"May the second,"] said Snail. [o:"That is tomorrow. I must not wait."] So he set out on the trail.
+~ road +rain: snail@44*1.4 umbrella-with-rain-drops@44,26*1.2 cloud-with-rain@76,60*1.4
+It began to rain. Then it began to hail. Snail held a leaf over the mail. The rain ran down his tail, and it filled up his shell like a pail. Did he stop? No, he did not!
+> Rain or hail, here comes Snail!
+~ road: snail@30*1.1 locomotive@66*2 railway-track@66,-6*2
+He came to a railway. [o:"Aha! A train! That will be quick."] So he sat and he waited for the train. He waited all day. When it came, the train went the wrong way. It went all the way to Spain.
+~ beach: snail@50*1.3 sun@80,64 desert-island=palm-tree@16*1.8 envelope@60,18*.6
+[o:"I complain!"] said Snail. No one was there to hear it. So he turned around. He came back from Spain on his own one foot. It took him all of June, and July, and most of the {autumn|fall}.
+> Rain or hail, here comes Snail!
+~ ocean: snail@50,30*1 sailboat@50*1.8 dolphin@82*1.2
+He got a ride on a boat with a white sail. He got chased by a quail. He got stuck to a nail. He got painted by mistake when they did the gate. Now he had a blue tail. But the mail was safe and dry.
+~ snow: snail@50*1.2 snowflake@24,50 snowflake@72,60 envelope@60,16*.6
+In the winter, he had to wait under the snow. He hugged the card, and he had a little sleep. When he woke up, there was a daisy on his nose.
+~ garden: mouse@66*1.2 snail@30*1.3 house-with-garden@86*2
+At last, he came to Mouse's gate. He was so tired and so pale. [o:"Mail!"] said Snail. [o:"I am so sorry. Your card is a whole year late. I have failed."] A tear ran down his face.
+> Wait for the mail! Here comes Snail!
+~ garden: mouse@50*1.2 birthday-cake@70*1.2 balloon@16*1.2 balloon@86*1.2 snail@28*1.1
+Mouse looked at the card. Then she looked at the cake behind her. [s:"But Snail,"] she said, [s:"a whole year late? That means that today is May the second. It is my birthday! You are not late. You are the first one here!"]
+> Hooray! Hooray for the mail!
+? What was Snail carrying? | envelope | red-apple | balloon
+? Where did the train go? | sun | snowflake | moon
+? What did Snail see behind Mouse? | birthday-cake | black-cat | bed

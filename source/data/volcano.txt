@@ -1,0 +1,31 @@
+# size ; place ; what to say ; scene
+soft;in the library;Can I have this book?;room: books@24*1.2 books@40*1.4 girl@66*1.4
+soft;in the baby's room;Night night, baby.;bedroom +night: baby@60 bed@60,-4*1.7 crescent-moon@20,60
+soft;at the cinema;I like this film!;stage +dark: movie-camera@30*1.2 popcorn@66*1.2 boy@50*1.3
+soft;in the doctor's waiting room;Is it my turn yet?;room: doctor@70*1.4 chair@40*1.2 boy@24*1.3
+soft;next to a sleeping cat;What a sweet cat.;room: cat@55*1.4 zzz@72,40*.8 girl@22*1.3
+soft;at bedtime;Good night, {Mum|Mom}.;bedroom +night: bed@60*1.9 woman@28*1.4 crescent-moon@84,60
+soft;watching a deer;Look, a baby deer.;forest: deer@62*1.4 boy@24*1.3
+soft;in the museum;That is a very old bone.;hall: bone@60,10*1.4 sauropod@66*1.7 girl@22*1.3
+talk;at the dinner table;Please pass the water.;kitchen: fork-and-knife-with-plate@50*1.2 man@22*1.4 woman@78*1.4
+talk;in the classroom;I know the answer!;school: teacher@24*1.4 boy@60*1.2 girl@78*1.2
+talk;at the shop;How much is this apple?;shop: red-apple@50 convenience-store@80*1.6 girl@24*1.4
+talk;on the phone with Grandma;Hello, Grandma! It is me!;room: grandma@74*1.4 telephone@50*.9 boy@24*1.4
+talk;on the bus;Is this our stop?;road: bus@55*2.2 girl@18*1.2
+talk;at the zoo;The giraffe is so tall!;zoo: giraffe@64*2.2 boy@24*1.3
+talk;at a party;Can I have some cake, please?;room: birthday-cake@54*1.2 balloon@80,30 balloon@90,20 girl@24*1.4
+talk;at the swimming pool;The water is warm today.;beach: person-swimming@60*1.4 goggles@30
+talk;meeting a new friend;Hello! Do you want to play?;garden: boy@34*1.4 girl@66*1.4 soccer-ball@50*.7
+talk;in the car;Are we nearly there?;road: automobile=oncoming-automobile@56*1.8 man@20*1.2
+big;at the playground;Come and play!;garden: playground-slide@70*1.8 boy@24*1.3
+big;on the football field;Pass me the ball!;field: soccer-ball@50*.9 goal-net@80*1.6 girl@22*1.3
+big;in the park, calling your dog;Come here, Rover!;field: dog@78*1.1 boy@20*1.4
+big;at a birthday party;Happy birthday!;room: birthday-cake@50*1.4 party-popper@22 confetti-ball@80
+big;at the race;Go, go, go!;road: chequered-flag@24*1.4 racing-car@64*1.6
+big;on top of a hill;Can you hear me?;hill: girl@50,10*1.3 snow-capped-mountain@80*1.6
+big;at the train station;Bye bye, Grandpa!;road: locomotive@64*2 girl@18*1.2
+big;by the sea;Look, a whale!;ocean: whale@66*1.6 sailboat@24*1.1
+none;playing hide and seek;;garden: person-running@76*1.1 deciduous-tree@34*2 face-with-peeking-eye@34,30*.8
+none;in a room with a sleeping puppy;;room: dog-face@54*1.4 zzz@72,46*.9
+none;when a story is being read;;school: open-book@56*1.2 teacher@30*1.4
+none;when you watch a bird on its nest;;forest: nest-with-eggs@60,28*1.2 bird@74,40*.9 evergreen-tree@60*2.4

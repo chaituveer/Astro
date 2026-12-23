@@ -1,0 +1,245 @@
+# en | Ten Hens in a Pen | phon:en | egg
+~ farm: chicken@14 chicken@28*.9 chicken@42 chicken@55*.85 man@80*1.3
+Ten hens lived in a pen. Every morning, Ben counted them. [m:"One, two, three, four, five, six, seven, eight, nine, ten!"]
+> Ten hens in a pen!
+~ farm +night +wind: door@60*1.4 wind-face@16,55*1.5 chicken@78 leaves@38,40
+One windy night, whoosh! The gate of the pen blew wide open. [s:"Look at that,"] said one little hen. [s:"Shall we go out?"]
+~ farm: man@30*1.4 red-question-mark@48,45*.7 door@76*1.4
+In the morning, Ben went to the pen. It was empty! [m:"Where are my hens?"]
+> Where are my ten hens?
+~ field: tent@34*2 chicken@58 chicken@72*.85 zzz@66,40*.8
+Ben looked in the tent. Two hens were tucked up in his bed. [s:"Shh! We went to bed very late."]
+~ room: chicken@20 chicken@36*.85 paintbrush@50 red-circle@64,30*1.2 yellow-circle@80,45 chicken@80 bucket@64
+Ben looked in the den. Five hens had found the red paint. [s:"Do you like it, Ben?"] There was red paint on the desk, the bed, and Ben's best vest!
+~ road: tractor@50*2.3 chicken@44,34*.9 chicken@58,36*.8 man@88*1.2 dashing-away@16
+Beep, beep! Three hens went past on the tractor. [s:"We can drive!"] they yelled. [m:"Stop!"] yelled Ben.
+> Stop, hens, stop!
+~ farm: chicken@12 chicken@24*.85 chicken@36 chicken@48*.85 man@72*1.4 hatching-chick@90*.8
+Ben sent them all back to the pen. Then he counted again. [m:"Eight, nine, ten... eleven? I do not have eleven hens!"]
+~ farm: hatching-chick@50*1.6 chicken@24 chicken@76 sparkles@50,55
+Crack! [s:"Peep!"] said number eleven. She was very small, very yellow, and very new.
+> Eleven hens in a pen!
+~ farm: chicken@14 chicken@30 front-facing-baby-chick@44*.8 chicken@58 hammer@74 man@86*1.3
+So Ben got ten nails and a hammer, and he made a bigger pen. This time, he put a lock on the gate. [s:"Never mind,"] said the little hen. [s:"We still have the keys to the tractor."]
+? How many hens did Ben have at the start? | keycap-10 | keycap-3 | keycap-5
+? What opened the gate? | wind-face | fox | key
+? What did three hens drive? | tractor | bus | rocket
+
+# at | That Cat Sat! | phon:at | cat
+~ room: grandpa@28*1.4 black-cat@66*1.3 couch-and-lamp@84*1.6
+Grandpa had a big black cat. The cat was soft, and the cat was sweet. But the cat had one bad habit. He sat on things.
+~ room: top-hat@52*1.1 black-cat@52,16*1.2 grandpa@20*1.4
+Grandpa got out his best hat. The cat sat on the hat. Now it was a flat hat.
+> Cat! Do not sit on that!
+~ kitchen: birthday-cake@56*1.2 black-cat@56,18*1.1 grandma@22*1.4 sweat-droplets@74,30*.8
+Grandma made a cake. It had pink icing and ten candles. The cat looked at the cake. The cat sat on the cake. Splat!
+> Cat! Do not sit on that!
+~ room: laptop@54*1.1 black-cat@54,14*1.2 grandpa@20*1.4
+Grandpa tapped on his laptop. The cat sat on the laptop. Tap, tap, tap went his fat tail. He sent an email to a man in Japan. It said, [s:"Miaow."]
+~ room: grandpa@20*1.4 rug@50*1.4 black-cat@78*1.2
+So Grandpa got the cat a mat. It was a red mat, a soft mat, a mat just for a cat. [o:"Sit on that,"] said Grandpa. The cat looked at the mat. He did not sit on the mat. He sat next to it.
+~ kitchen +night: rat@30 cheese-wedge@46*.9 cooking@80 black-cat@66*1.2
+That night, a rat ran in. It was a bad rat with a big bag. In went the ham. In went the jam. In went Grandpa's last bit of cheese! [s:"Ha, ha!"] said the rat.
+~ kitchen +night: handbag@44*1.2 black-cat@44,20*1.2 rat@18 red-exclamation-mark@22,42*.7
+Did the cat chase the rat? No. Did the cat scratch the rat? No. The cat did what he did best. He sat on the bag. [s:"Hey!"] said the rat. [s:"I can't lift that!"]
+> Cat! Well done! Sit on that!
+~ kitchen: grandpa@24*1.4 black-cat@56*1.2 trophy@78 cheese-wedge@40*.7
+The rat ran off with no ham, no jam, and no cheese. [o:"What a cat!"] said Grandpa. [o:"What can I give you? A new hat? A new mat?"]
+~ room: couch-and-lamp@50*2 grandpa@44,8*1.3 black-cat@56,8*.9 red-heart@68,50*.7
+The cat did not want a hat. The cat did not want a mat. He jumped up, and he sat on Grandpa's lap. Purr! [o:"All right,"] said Grandpa. [o:"You can always sit on that."]
+? What did the cat sit on first? | top-hat | birthday-cake | laptop
+? Who came in the night? | rat | dog | owl
+? How did the cat stop the rat? | handbag | broom | net
+
+# ig | A Very Big Dig | phon:ig | pig
+~ field: pig@50*1.3 world-map@74 sparkles@74,40*.8
+A little pink pig found an old map. In the middle was a big red X. [k:"Treasure!"] said the pig. [k:"I will dig, dig, dig until I am rich!"]
+> Dig, pig, dig!
+~ field: pig@38*1.2 hole@60*1.2 wood@80*.8
+The pig dug a big hole. Up came a twig. [k:"A twig is not treasure,"] said the pig. So he dug a bit more.
+> Dig, pig, dig!
+~ field: hole@50*1.6 pig@30*1.2 boot@74 bone@86*.8
+The hole got bigger. Up came an old boot, and a bone, and a very cross worm. [s:"Do you mind?"] said the worm. [s:"This is my bedroom!"]
+~ field: hole@50*2 worm@74 old-key@84 pig@24*1.2
+[k:"Sorry!"] said the pig. But he did not stop. Up came a big gold key. [k:"A key! There must be a big box down there. A big box full of jewels!"]
+> Dig, pig, dig!
+~ field: hole@50*2.4 cow@14*1.2 goat@84*1.1 duck@70*.8 pig@34*1.1
+Cow came to look. Goat came to look. Duck came to look. [b:"That is a very big hole for a very little pig,"] said Cow. [b:"Where is the treasure?"]
+~ field: hole@50*2.4 pig@50,4*1.1 sweat-droplets@62,30*.7
+The pig dug until the sun went down. But there was no box. There were no jewels. There was just one tired pig in one big hole. A tear ran down his snout.
+~ field +rain: hole@50*2.4 pig@50,4*1.1 cloud-with-rain@24,60*1.4 cloud-with-rain@78,64*1.2
+Then it began to rain. Drip, drip, drop. The rain ran into the hole. The hole filled up with thick, brown, squelchy mud. [k:"Oh no!"] said the pig. He slipped, and... splosh!
+~ field: hole@50*2.6 pig@50,6*1.2 sparkles@30,30 sparkles@70,34
+[k:"Oh!"] said the pig. [k:"Oh my! This is warm. This is soft. This is the best mud in the world!"] He wiggled and he giggled.
+> It is a big mud bath!
+~ field: hole@50*2.6 pig@44,6*1.1 duck@62,8*.8 cow@14*1.2 goat@84*1.1 red-heart@50,56*.6
+In jumped Duck. In jumped Goat. In jumped Cow, and that was a very, very big splash. [b:"The map was right,"] said Cow. [b:"This is treasure!"] And the gold key? The worm uses it to lock his bedroom door.
+? What did the pig find on the ground? | world-map | hat | book
+? Who was cross with the pig? | worm | goat | duck
+? What filled up the big hole? | cloud-with-rain | feather | honey-pot
+
+# og | Fog! | phon:og | fog
+~ field: dog@44*1.3 sun@80,62*1.2 deciduous-tree@16*2
+Dog went for a jog. He jogged past the log. He jogged past the bog. He did not see that the sky was turning {grey|gray}.
+~ field +fog: dog@50*1.3 red-question-mark@66,44*.7
+Down came the fog. It was thick, white fog. Dog could not see the log. Dog could not see the bog. Dog could not even see his own legs! [m:"I am lost,"] said Dog.
+> I am lost in the fog!
+~ field +fog: dog@34*1.2 red-exclamation-mark@50,46*.7
+Then he heard it. Grog. Grog. Grog! [m:"What was that?"] said Dog. His fur stood on end. [m:"It must be a monster. It must be the Great Big Grog!"]
+> Who is there in the fog?
+~ field +fog: dog@30*1.2 frog@66*1.1
+Out of the fog came... a frog! [s:"Sorry,"] said Frog. [s:"I have a frog in my throat. Well, I am a frog. Grog! I am lost too."] So Dog and Frog walked on, paw in hand.
+~ field +fog: dog@28*1.2 frog@46*1 red-exclamation-mark@60,48*.7
+Then they heard it. Snort! Snuffle! Snort! [s:"That is not me,"] said Frog. [m:"And that is not me,"] said Dog. They held on tight to each other.
+> Who is there in the fog?
+~ field +fog: dog@22*1.2 frog@40*1 pig@70*1.3
+Out of the fog came a hog! [b:"I have a cold,"] said Hog. [b:"Snort! And I have lost my hat, and my lunch, and myself."] So Dog, Frog and Hog walked on in a row.
+~ field +fog: dog@20*1 frog@34*.9 pig@50*1.1 flashlight@84,14*1.2
+Then they saw it. One big yellow eye was coming through the fog! It came closer. It came closer still. [m:"It is the Grog!"] yelled Dog. They hid behind a very small log.
+~ field +fog: woman@74*1.4 flashlight@60,16 dog@28*1.1 frog@14*.9
+[w:"There you are, Dog!"] said a kind voice. It was not a monster. It was {Mum|Mom} with a {torch|flashlight}. [w:"Why are you all hiding in our garden?"]
+~ garden: house-with-garden@72*2.2 dog@24*1.1 frog@38*.9 pig@52*1.1 pot-of-food@12*.8 sun@30,66
+Up went the fog. There was the house. There was the gate. They were home all along! So {Mum|Mom} gave them all hot soup. [b:"Look!"] said Hog. [b:"My hat! It was on my head."]
+> We are not lost at all!
+? What made the noise, grog, grog? | frog | monster | dog
+? What was the big yellow eye? | flashlight | moon | tiger
+? Where were they all along? | house-with-garden | moon | beach
+
+# ug | Snug as a Bug | phon:ug | beetle
+~ garden +night: beetle@50*1.1 crescent-moon@80,62 zzz@66,36*.7
+It was a cold, cold night. One tiny bug could not sleep. [s:"Brrr!"] said Bug. [s:"I need a bed. I want to be warm and snug."]
+> I want to be snug!
+~ kitchen +night: cup@50*1.8 beetle@24 hot-beverage@50*1.8
+Bug saw a mug. It was a big blue mug. [s:"That looks snug,"] said Bug. So in he dug. But, glug, glug, glug! The mug was full of tea.
+> This is not snug!
+~ kitchen +night: amphora@52*1.8 beetle@74 sweat-droplets@66,40*.7
+Bug saw a jug. He crawled up the jug, and he slid down the jug. But the jug had no way out. Tug, tug, tug! [s:"Help!"] He had to swing out on the end of a spoon.
+> This is not snug!
+~ room +night: rug@50*1.9 beetle@50,3*.8 footprints@76*1.2
+Bug saw a rug. It was a thick, red rug. He crept under it and shut his eyes. Then, thud, thud, thud! Big feet came by. [s:"Ouch!"] said Bug. He was now a very flat bug.
+~ room +night: slippers=running-shoe@40*1.4 beetle@66 black-cat@86*1.2
+Bug saw an old shoe. It was dark, and it was deep. But, pew! What a pong! [s:"I am not a slug,"] said Bug. [s:"I can't sleep in a stink!"]
+> This is not snug!
+~ room +night: black-cat@50*1.6 beetle@50,34*.7 zzz@74,52*.8
+Bug saw a cat. The cat was very soft and very warm. Bug dug down into the fur. [s:"Yes! Snug at last!"] Then the cat began to scratch. Scritch, scratch, scritch! Bug flew right across the room.
+~ garden +night: beetle@50*1 sweat-droplets@60,28*.6 rose@16 potted-plant@86
+Poor Bug! He sat on a leaf, and he gave a big, sad shrug. [s:"No mug. No jug. No rug. There is no bed in the world for a bug."]
+~ garden +night: beetle@38*1 lady-beetle@60*1.5 red-heart@50,48*.7
+Then he heard a voice. [w:"There you are, my little bug!"] It was {Mum|Mom}. She had come to look for him. She put all six of her legs around him, and she gave him a great, big hug.
+~ garden +night: lady-beetle@50*1.7 beetle@50,8*.7 zzz@72,48*.8 crescent-moon@16,64
+Bug did not need a mug. He did not need a jug, and he did not need a rug. A hug is the best bed for a bug.
+> Now I am snug!
+? What was in the mug? | hot-beverage | glass-of-milk | honey-pot
+? What went thud, thud on the rug? | footprints | ball | hammer
+? Where was Bug snug at last? | lady-beetle | black-cat | running-shoe
+
+# an | Nan and the Tan Van | phon:an | van
+~ town: minibus@56*2 grandma@22*1.4
+Nan had an old tan van. It had a dent in the door and a hole in the mat. But Nan loved that van. [o:"Hop in, Dan!"] said Nan. [o:"We can go to the sea!"]
+~ town: minibus@54*2 boy@20*1.2 beach-with-umbrella@84,40*.9 thought-balloon@84,34*1.6
+In went the sandwiches. In went the fan. In went Dan. Nan sat down and put on her hat. [o:"Off we go!"] But the van did not go. The van went, putt... putt... pfff.
+~ road: minibus@44*2 grandma@80*1.3 boy@92*1
+[o:"Oh, no!"] said Nan. [o:"Never mind, Dan. We can push it!"] So Nan pushed, and Dan pushed.
+> Push that van, as hard as you can!
+~ road: minibus@40*2 grandma@72*1.2 boy@82*1 man@94*1.3
+The van did not move. Along came a man with a pan. [m:"Can I help?"] said the man. So Nan pushed, Dan pushed, and the man with the pan pushed too.
+> Push that van, as hard as you can!
+~ road: minibus@36*2 grandma@64*1.1 boy@73*.9 man@82*1.2 elephant@93*1.6
+The van did not move. Along came an elephant with a big tan bottom. [b:"I can push,"] said the elephant. So Nan pushed, Dan pushed, the man pushed, and the elephant pushed most of all.
+> Push that van, as hard as you can!
+~ hill: minibus@30,8*1.8 dashing-away@52,16 grandma@66*1.1 boy@75*.9 elephant@90*1.5
+And the van ran! It ran past the barn. It ran down the hill. It ran and ran and ran! [k:"Nan!"] yelled Dan. [k:"Nan, there is no one in the van!"]
+~ hill: minibus@16*1.6 grandma@44*1.1 boy@56*.9 man@70*1.2 elephant@88*1.6
+So Nan ran. Dan ran. The man with the pan ran. The elephant ran, and the hill shook. They ran all the way down to the sea.
+> Run after that van!
+~ beach: minibus@60*1.9 grandma@24*1.2 boy@36*1 beach-with-umbrella@86*1.3 seagull=dove@46,60*.8
+The van had stopped by itself, right on the sand. It had a sandwich on its roof and a crab in its hat. [o:"Well,"] said Nan, [o:"it did take us to the sea!"]
+~ beach: grandma@30*1.2 boy@44*1 minibus@74*1.8 old-key@58*.7 elephant@12*1.3
+They swam, and they sat in the sun. At six, Dan got back in the van. He saw something shiny under the seat. [k:"Nan,"] said Dan, [k:"did you forget to turn the key?"] Nan went as red as a jam tart.
+? Where did Nan and Dan want to go? | beach-with-umbrella | zoo | castle
+? Who pushed most of all? | elephant | man | boy
+? What did Nan forget? | old-key | sandwich | hat
+
+# ap | No Nap for Pup | phon:ap | nap
+~ room: dog-face@50*1.4 bed@80*1.8 mantel=timer-clock@20,40
+It was nap time. {Mum|Mom} tucked up the puppy with a soft cap and a warm wrap. [w:"Have a nap, little pup,"] she said. The pup shut his eyes. Then he opened them again. Snap!
+> I can't take a nap!
+~ room: dog-face@46*1.2 droplet@76,40*.8 bucket@76
+Tap, tap, tap! What was that? The tap in the kitchen was dripping. The pup ran to look. He gave the tap a slap, and the tap went slap right back. Splash!
+~ room: dog-face@30*1.2 envelope@60 door@84*1.7
+Flap, flap, flap! What was that? It was the flap on the door. In came a letter. The pup jumped up to snap at it. Rip! Now it was a letter in ten bits.
+> I can't take a nap!
+~ room: dog-face@30*1.2 black-cat@64*1.3 zzz@80,48*.8
+The cat was having a nap on Dad's map. [k:"How do you nap?"] said the pup. [w:"First you stop talking,"] said the cat. [w:"Then you keep on not talking."]
+~ room: dog-face@30*1.2 couch-and-lamp@66*2 grandpa@64,10*1.2 zzz@84,56*.8
+Grandpa was having a nap on the sofa. [k:"Grandpa! Can I nap on your lap?"] He jumped up. He turned round and round and round. He sat down. He got up. [o:"No, you can't!"] said Grandpa.
+> I can't take a nap!
+~ room: dog-face@50*1.2 bookmark=closed-book@24 ball=soccer-ball@74*.8 musical-notes@50,50
+So the pup clapped. He tapped. He did a rap on top of a pan. Clap, tap, rap! Clap, tap, rap! {Mum|Mom} ran in. She did not look happy.
+~ field: dog-face@50*1.2 kite@78,60*1.1 dashing-away@22
+[w:"Out!"] said {Mum|Mom}. So the pup ran a lap of the garden. Then he ran a lap of the park. He jumped over a gap. He chased a kite. He ran lap after lap after lap.
+> Run, pup! Run a lap!
+~ room: woman@26*1.4 zzz@40,56*.8 couch-and-lamp@66*2 black-cat@84
+When the pup got home, it was very quiet. The cat was napping. Grandpa was napping. Even {Mum|Mom} was napping, with one sock in her hand. [k:"Now I am all alone,"] said the pup.
+~ room: couch-and-lamp@50*2.2 woman@44,10*1.2 dog-face@57,9*.8 zzz@74,54*.9 red-heart@30,54*.6
+He crept up onto {Mum|Mom}'s lap. It was a warm lap. It was the best lap. He gave one big yap, and then... he was fast asleep. Shh!
+> At last, the pup takes a nap!
+? What was the cat napping on? | world-map | rug | hat
+? What did the pup rip? | envelope | kite | sock=socks
+? Where did the pup nap at last? | woman | bucket | tent
+
+# et | The Mystery Pet | phon:et | dragon-face
+~ room: doctor@30*1.4 package@66*1.3 red-question-mark@84,40*.8
+Bret was a vet. Every pet in town went to see Bret. One wet Monday, a big box was left on his step. It had a red ribbon and a note. It said, my pet is not well.
+~ room: doctor@24*1.4 package@60*1.6 sweat-droplets@80,30*.8
+Bret put his ear to the box. Something inside went, drip, drip, drip. [m:"This pet is very wet,"] said Bret. [m:"Is it a fish?"]
+> What pet is it? I can't tell yet!
+~ room: doctor@22*1.4 package@60*1.6 dashing-away@84,40*.9 cat@90*.9
+The box shook. It went, ssss! [m:"It hisses,"] said Bret. [m:"I bet it is a snake!"] The cat in the next chair said she had to go. She left in a jet of dust.
+> What pet is it? I can't tell yet!
+~ room +dark: doctor@24*1.4 package@60*1.7 fire@60,40*.6
+The box sneezed. A little puff of smoke came out of the lid. [m:"Snakes do not smoke,"] said Bret. [m:"I do not like this one bit. Get a net!"]
+~ room: package@54*1.4 dragon-face@54,24*1.3 doctor@18*1.4 sparkles@78,50
+Pop! Off came the lid, and up came two big green eyes. It was a baby dragon! Her nose was red, and her wings were wet. [k:"Hic!"] said the dragon. A flame shot out. [k:"Hic! Sorry! Hic!"]
+> It is a dragon with hiccups!
+~ room: doctor@22*1.4 dragon-face@58*1.4 glass-of-milk@78*.8 fire@40,36*.6
+Bret let her drink some milk. Hic! It was hot milk. He let her stand on her head. Hic! That was the end of his best desk. He held her nose. Hic! That was the end of his hat.
+~ room: doctor@24*1.4 dragon-face@62*1.4 ice@80*.8 thought-balloon@36,46*.9
+[m:"Let me think,"] said Bret. [m:"What do you get when a dragon is hot? You get her wet!"] So he let her sit in a tub of ice. She sat. She waited. No hic. Not yet. Not yet...
+> No more hiccups yet!
+~ room: dragon-face@50*1.6 doctor@18*1.4 red-heart@74,50*.7 party-popper@86
+[k:"I am better!"] said the dragon. She gave Bret a big kiss. It was a very wet kiss. [m:"But who do you belong to?"] said Bret. [m:"There is no name on the note."]
+~ room: doctor@28*1.4 dragon-face@62*1.4 pizza@82*.9 steaming-bowl@46*.7
+The dragon went pink. [k:"I sent myself,"] she said. [k:"I do not have a home."] So Bret did what any good vet would do. Now he has a pet, and he never has to pay for heating.
+> Now the vet has a pet!
+? What was in the box? | dragon-face | snake | fish
+? What was wrong with the dragon? | fire | broken=adhesive-bandage | thermometer
+? Who sent the box to the vet? | dragon-face | cat | king=person-with-crown
+
+# in | Twins in a Tin | phon:in | penguin
+~ snow: penguin@34*1.2 penguin@50*1.2 bathtub@76*1.4
+Fin and Lin were twins. They did not have a sled. They did not have skis. But they did have a big tin bath. [k:"We will win the race in this!"] said Fin.
+> We will win in our tin!
+~ snow: polar-bear@24*1.6 sled@40*1.2 penguin@66*1 penguin@76*1 bathtub@90*1.1
+Big Bear had a shiny new sled. He looked at the tin, and he began to grin. [b:"You can't win in that thing! That is for washing your chin!"]
+~ snow: chequered-flag@14*1.3 polar-bear@32*1.4 bathtub@64*1.4 penguin@60,16*.9 penguin@70,16*.9
+Seal held up the flag. [w:"Three, two, one, begin!"] Whoosh! Big Bear shot off down the hill. And the tin? The tin did not move an inch.
+> Come on, tin! We want to win!
+~ snow: bathtub@50*1.5 penguin@45,18*.9 penguin@56,18*.9 fish@80 dashing-away@24
+Lin gave the tin a kick with her thin little shin. Clang! The tin began to slide. It began to slip. It began to spin! [k:"We are in a spin!"] yelled Fin. Round and round they went.
+> Spin, tin, spin!
+~ snow: bathtub@46,26*1.4 penguin@42,42*.8 penguin@52,42*.8 ewe@78*1.1 sparkles@22,50
+They hit a bump. Up went the tin! They flew over a sheep. They flew over a very surprised sheep dog. They landed with a ting, right behind Big Bear. [b:"What?"] said Big Bear.
+~ snow: polar-bear@26*1.5 sled@30 bathtub@66*1.4 penguin@61,16*.8 penguin@72,16*.8
+Big Bear looked back at the twins. That was a big mistake. He did not see the thin pine tree. Bang! His sled stuck in the snow, and Big Bear sat with ice on his chin.
+~ snow: chequered-flag@20*1.3 polar-bear@40*1.5 bathtub@74*1.4 penguin@69,16*.8 penguin@80,16*.8 thinking-face@88,56*.8
+The twins could see the end of the race. They could win! Then Lin looked back at Big Bear. He was cold. He was stuck. [k:"Fin,"] she said, [k:"we can't just leave him."]
+> Get in our tin!
+~ snow: bathtub@50*2 polar-bear@50,22*1.3 penguin@32,14*.9 penguin@68,14*.9 chequered-flag@88*1.3
+It was a very tight fit. Two penguins and one big bear, all in one tin! But a big bear is heavy, and a heavy tin is a very fast tin. Zoom! They shot over the line.
+~ snow: trophy@50*1.2 penguin@34*1.2 penguin@66*1.2 polar-bear@84*1.6 confetti-ball@20,40
+[w:"The winners!"] said Seal. She gave them a big gold cup with a pin for each of them. [b:"You can wash my chin any day,"] said Big Bear, and he gave the twins a grin.
+> We all win in the tin!
+? What did the twins race in? | bathtub | sled | boat=canoe
+? What stopped Big Bear? | evergreen-tree | ewe | hole
+? Who won the race? | penguin | seal | ewe

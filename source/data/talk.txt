@@ -1,0 +1,72 @@
+# The farm
+~ farm: cow@20*1.4 pig@44*1 rooster@62*1 tractor@84*1.7 duck@52,-4*.7
+? Who says moo?|cow|The cow says moo!
+? What does the farmer drive?|tractor|The farmer drives the tractor!
+? Who wakes everyone up?|rooster|The rooster wakes everyone up!
+? Who likes to roll in the mud?|pig|The pig likes to roll in the mud!
+# The bedroom
+~ bedroom +night: bed@66*1.9 teddy-bear@34*.9 cat@18*1 lamp=light-bulb@88,40*.7 crescent-moon@26,62
+? Where do you sleep?|bed|I sleep in the bed!
+? What is shining in the window?|crescent-moon|The moon is shining in the window!
+? Who is soft, and likes a cuddle in bed?|teddy-bear|The teddy likes a cuddle in bed!
+? Who says miaow?|cat|The cat says miaow!
+# The beach
+~ beach: beach-with-umbrella@72*1.7 crab@30*.8 bucket@46*.7 sailboat@20,20*1 sun@86,66
+? Who has big claws?|crab|The crab has big claws!
+? What do you fill up with sand?|bucket|You fill up the bucket with sand!
+? What is sailing on the sea?|sailboat|A boat is sailing on the sea!
+? What makes the sand warm?|sun|The sun makes the sand warm!
+# In the kitchen
+~ kitchen: cook@24*1.5 cooking@50*1 pizza@68*.9 bucket@86*.8 mouse@40,-4*.6
+? Who is making the dinner?|cook|The chef is making the dinner!
+? What can you eat with cheese on top?|pizza|You can eat the pizza!
+? What is hot? Do not touch!|cooking|The pan is hot!
+? Who is hiding on the floor?|mouse|The mouse is hiding on the floor!
+# Out in space
+~ space: rocket@30,24*1.6 alien@72,0*1.1 crescent-moon@80,56*1 ringed-planet@54,56*1 astronaut@14,2*1
+? What flies to the moon?|rocket|The rocket flies to the moon!
+? Who has a space helmet on?|astronaut|The astronaut has a space helmet on!
+? Who has great big eyes?|alien|The alien has great big eyes!
+? What has a ring around it?|ringed-planet|The planet has a ring around it!
+# A rainy day
+~ road +rain: umbrella-with-rain-drops@40,16*1.2 snail@66*.9 frog@84*.9 cloud-with-rain@60,62*1.4 boot=womans-boot@20*.9
+? What keeps you dry?|umbrella-with-rain-drops|The umbrella keeps you dry!
+? Where does the rain come from?|cloud-with-rain|The rain comes from the cloud!
+? What do you wear on your feet in the rain?|womans-boot|You wear boots in the rain!
+? Who is very, very slow?|snail|The snail is very, very slow!
+# At the zoo
+~ zoo: giraffe@24*2 lion@50*.9 elephant@74*1.6 monkey@90*.9
+? Who has a very long neck?|giraffe|The giraffe has a very long neck!
+? Who has a long trunk?|elephant|The elephant has a long trunk!
+? Who can roar?|lion|The lion can roar!
+? Who likes to swing in the trees?|monkey|The monkey likes to swing in the trees!
+# A birthday party
+~ room: birthday-cake@50*1.2 wrapped-gift@24*1 balloon@84,30*1.2 girl@72*1.3 dog@10*.9
+? What has candles on top?|birthday-cake|The cake has candles on top!
+? What will the girl open?|wrapped-gift|The girl will open the gift!
+? What is floating up in the air?|balloon|The balloon is floating in the air!
+? Who wants to eat the cake? He says woof!|dog|The dog wants to eat the cake!
+# Snow day
+~ snow: snowman@50*1.6 sled@22*1.1 penguin@74*1 boy@90*1.2 evergreen-tree@8*2
+? Who has a carrot for a nose?|snowman|The snowman has a carrot for a nose!
+? What can you ride down the hill?|sled|You can ride the sled down the hill!
+? Who is black and white?|penguin|The penguin is black and white!
+? What is tall and green?|evergreen-tree|The tree is tall and green!
+# In the town
+~ town: bus@30*1.7 fire-engine@74*1.7 vertical-traffic-light@52*1.4 dog@92*.9
+? What do people ride to school?|bus|People ride the bus to school!
+? What goes to a fire?|fire-engine|The fire engine goes to a fire!
+? What tells the cars to stop?|vertical-traffic-light|The traffic light tells the cars to stop!
+? Who is going for a walk on the path?|dog|The dog is going for a walk!
+# Under the sea
+~ sea: octopus@24*1.2 shark@68,34*1.5 crab@80*.8 tropical-fish@44,40*.8 spiral-shell@52*.7
+? Who has eight legs?|octopus|The octopus has eight legs!
+? Who has sharp teeth?|shark|The shark has sharp teeth!
+? Who walks sideways?|crab|The crab walks sideways!
+? What can you hold up to your ear?|spiral-shell|You can hold the shell up to your ear!
+# In the garden
+~ garden: sunflower@20*1.3 butterfly@44,40*.8 rabbit@60*1 deciduous-tree@86*2.2 hedgehog@38*.7
+? What grows tall and yellow?|sunflower|The sunflower grows tall and yellow!
+? Who is flying?|butterfly|The butterfly is flying!
+? Who has long ears?|rabbit|The rabbit has long ears!
+? Who has prickles on his back?|hedgehog|The hedgehog has prickles on his back!

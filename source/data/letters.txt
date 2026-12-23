@@ -1,0 +1,51 @@
+# grapheme ; group ; words ; sentences (text|pictures)
+a;letters;apple,ant,cat,bag,hat,map;A fat cat sat on Dad's hat.|cat hat;The ant has a map and an apple.|ant map apple;Can a camel and a panda clap?|camel panda clap
+b;letters;ball,bee,bus,bear,bed,banana;Ben has a big blue ball.|ball;The baby bear rides a bus to bed.|bear bus bed;A bee bumped into a big banana.|bee banana
+c;letters;cat,cup,car,cow,cake,crab;The cat can cut a cake.|cat cake;A cow came to camp in a car.|cow car;Can a crab carry a cup of coffee?|crab cup coffee
+d;letters;dog,duck,drum,door,dinosaur,donkey;Dad and the dog dig a den.|dog;A duck did a dance on the drum.|duck drum;The dinosaur is at the door!|dinosaur door
+e;letters;egg,elephant,bed,ten,nest,elf;Ten red hens sat in a nest.|ten chicken nest;The elephant went to bed at seven.|elephant bed seven;An elf fell on an egg.|elf egg
+f;letters;fish,frog,fox,fan,foot,five;A fat fish has a lot of fun.|fish;The fox fell off a fence.|fox;Five frogs fan my hot foot.|five frog fan foot
+g;letters;goat,grapes,gift,girl,guitar,ghost;A goat got a good gift.|goat gift;The girl gave ten grapes to a gorilla.|girl grapes gorilla;A ghost got my green guitar!|ghost guitar
+h;letters;hat,horse,house,hand,hippo,honey;A happy horse has a hat.|horse hat;Can a hippo hide in his house?|hippo house;Hold the honey in your hand.|honey hand
+i;letters;pig,six,king,milk,ship,fish;The pig did sit in a big ship.|pig ship;Six kids spilt milk on the king.|six milk king;It is a bit of a silly fish.|fish
+j;letters;juice,jeep,jar,jellyfish,jeans,jet;Jack jumps for a jug of juice.|juice;A jolly jeep can jiggle.|jeep;Is that a jellyfish in my jeans?|jellyfish jeans
+k;letters;kite,key,kangaroo,king,koala,kiwi;The king has a kite and a key.|king kite key;A kangaroo kicks a kiwi.|kangaroo kiwi;The koala is kind to the kitten.|koala kitten
+l;letters;lion,leaf,lemon,lamp,leg,lizard;A little lion licks a lemon.|lion lemon;Look at the long green leaf.|leaf;The lizard left his lunch on the lamp.|lizard lunch lamp
+m;letters;moon,monkey,milk,mouse,mango,mushroom;A monkey met a mouse on the moon.|monkey mouse moon;My {mum|mom} made me some milk.|milk;Mix the mango with the mushroom.|mango mushroom
+n;letters;nose,nut,nine,net,nest,noodles;Nan has nine nuts in a net.|nine nut net;No one naps at noon.|nap;Do not put noodles on your nose!|noodles nose
+o;letters;octopus,dog,box,socks,rock,log;A hot dog got on top of a box.|dog box;The octopus hops on a rock.|octopus rock;A frog has got my sock on a log.|frog socks log
+p;letters;pig,pizza,pen,panda,pear,parrot;A pink pig has a pizza party.|pig pizza party;The panda put a pen in a pot.|panda pen pot;Pass the parrot a pear, please.|parrot pear
+qu;letters;princess=queen,squid,question=thought;The queen is quick and quiet.|princess;The squid has a question.|squid thought;Quack! Is that duck quite well?|duck
+r;letters;rabbit,rocket,rainbow,robot,ring,red;A red rabbit ran in the rain.|rabbit rain;The rocket is really fast.|rocket;The robot rubs a ring under the rainbow.|robot ring rainbow
+s;letters;sun,socks,snake,six,sandwich,seal;Six snakes sit in the sun.|six snake sun;Sam sips soup in his socks.|soup socks;The seal sat on my sandwich.|seal sandwich
+t;letters;tiger,tent,ten,taxi,tomato,turtle;A tiger took ten tents.|tiger ten tent;Tom tapped the top of a taxi.|taxi;Tell the turtle it is time for tea.|turtle tea
+u;letters;umbrella,up,sun,bus,duck,cup;The duck is under an umbrella.|duck umbrella;A pup runs up in the sun.|puppy up sun;Mud is fun, but not in my cup!|cup
+v;letters;van,violin,volcano,vest,vase,vegetables;A van has a violin and a vest.|van violin vest;Vera visits a very hot volcano.|volcano;Give me five vegetables in a vase.|five vegetables vase
+w;letters;water,watch,web,worm,window,wolf;We wash with warm water.|water;A worm went for a walk in the wind.|worm walk wind;The wolf will watch us from the window.|wolf window
+x;letters;box,fox,six,taxi,saxophone;A fox is in a box.|fox box;Six foxes fix a taxi.|six fox taxi;Next, Max will mix wax in the box.|box
+y;letters;yo-yo,yellow,yawn,you,yes,yummy;Yes, you can have a yo-yo.|yes yo-yo;I yawn in my yellow bed.|yawn yellow bed;Yummy! Your yogurt is on your chin.|yummy
+z;letters;zebra,zoo,zero,zip,puzzle,wizard;A zebra is at the zoo.|zebra zoo;Zip up and zoom off!|zip;The wizard has zero puzzles.|wizard zero puzzle
+sh;two;ship,shoe,fish,sheep,shell,shop;She has a ship and a shell.|ship shell;The fish is in the shoe shop.|fish shoe shop;I wish that sheep would not push!|sheep
+ch;two;cheese,chicken,chair,chick,peach,lunch;The chick chops cheese on a chair.|chick cheese chair;Chip had a peach for lunch.|peach lunch;Which chicken did you choose?|chicken
+th;two;thumb,three,bath,tooth,moth=butterfly,panther;Three thin moths had a bath.|three butterfly bath;I think my tooth is thick.|tooth;Thank you for the path to the panther.|thank you panther
+wh;two;whale,wheel,white,whisper=giggle;Which whale has a white wheel?|whale wheel white;When can we whisper?|giggle;What is that whizzing noise?|think
+ph;two;phone,elephant,dolphin,trophy,headphones;A dolphin is on the phone.|dolphin phone;The elephant won a trophy.|elephant trophy;Phil has headphones for his photo.|headphones camera
+ng;two;ring,king,wing,strong,singer,wedding;The king can sing a long song.|king music;A ring is on the wing.|ring wing;Bring a strong thing to the wedding.|strong wedding
+ck;two;duck,clock,rock,rocket,truck,brick;A duck has a sock on a rock.|duck socks rock;Jack can kick a black clock.|black clock;Quick, stick the brick on the truck!|brick truck
+ai;teams;rain,snail,train,paint,brain;A snail waits for a train in the rain.|snail train rain;There is paint on the tail of the snail.|paint snail;Wait for the mail by the main gate.|envelope
+ee;teams;bee,tree,sheep,three,sleep,cheese;A bee can see three green trees.|bee three tree;The sheep sleep in the street.|sheep sleep;I need to sneeze, but I feel cheese.|sneeze cheese
+igh;teams;light,night,knight=shield;The light is bright at night.|light night;The knight had a fright in a fight.|shield;I might fly high tonight.|fly
+ie;teams;pie,tie,cries=cry,fries;I tied a tie and I tried the pie.|tie pie;The flies lie on the fries.|fly fries;He cried when the pie tipped on his tie.|cry pie tie
+oa;teams;boat,goat,soap,coat,road;A goat in a coat is on a boat.|goat coat boat;The toad has soap on the road.|frog soap road;Load the boat with a loaf of toast.|boat bread
+oo;teams;moon,spoon,boot,goose,balloon,zoo;A goose on the moon has a spoon.|goose moon spoon;Zoom to the zoo in a balloon!|zoo balloon;Soon the broom will be too cool.|broom
+oo2;teams;book,foot,hook,cookie,wool=yarn;Look at the good cook book.|book chef;He took his foot off the hook.|foot hook;I stood in the wood in my wool hood.|yarn tree
+ou;teams;house,cloud,mouse,mouth,couch;A mouse is out of the house.|mouse house;The loud cloud is round.|cloud;Shout out loud from the couch!|shout couch
+ow;teams;cow,owl,clown,crown,flower,brown;A brown cow is in town now.|brown cow;How did the owl get a crown?|owl crown;Wow! The clown fell down on the flower.|clown flower
+oi;teams;coin,point=finger,noise=megaphone;The boy has a coin in the soil.|boy coin;Point to that noise!|finger;Boil the oil, but do not spoil it.|pan
+aw;teams;yawn,paws,saw,strawberry;I saw a paw on the lawn.|paws;The hawk can draw a straw.|eagle crayon;I yawn at dawn, and I crawl to the strawberry.|yawn strawberry
+ar;teams;car,star,shark,scarf,garden,jar;A shark in a car is far.|shark car;The star is in the dark park.|star;Park the cart in the farm yard.|farmer
+or;teams;corn,horse,storm,shorts,four,fork=spoon;A horse has corn in his shorts.|horse corn shorts;The storm is in the north.|storm;Four more forks fell on the floor.|four
+ur;teams;turtle,purple,burger,purse,surf;A turtle has a purple burger.|turtle purple burger;The nurse can turn and surf.|doctor surf;The purse got burnt on Thursday.|purse fire
+er;teams;tiger,flower,spider,letter,ladder,butter;The tiger has a flower in summer.|tiger flower;Her sister is a better singer.|singer;The spider went up the ladder for butter.|spider ladder butter
+ear;teams;ear,deer,hear=headphones;I hear with my ear.|ear headphones;A deer is near with a beard.|deer;Oh dear, I hear a tear near my ear.|cry ear
+air;teams;chair,fairy,hair=comb,pair=socks;A fairy has fair hair on a chair.|fairy chair;The pair went up the stairs.|socks;Is there a bear with hair in the air?|bear

@@ -1,0 +1,36 @@
+I am yellow. You peel me. Monkeys love me.|banana|lemon|corn
+I have a trunk, but I am not a tree. I am big and {grey|gray}.|elephant|tree|hippo
+I have hands, but I can not clap. I tell you the time.|clock|glove|clown
+I am white and cold. You can make a man out of me.|snow|ice cream|milk
+I say moo, and I give you milk.|cow|goat|duck
+I have eight legs, and I spin a web.|spider|octopus|ant
+I come out at night. I am round, and I shine in the sky.|moon|sun|lamp
+You wear me on your head to keep the sun off.|hat|shoe|glove
+I have wheels, and I take lots of children to school.|bus|train|rocket
+I carry my house on my back, and I am very slow.|snail|horse|rabbit
+I am red, and I say nee-naw. I help to put out fires.|fire engine|tomato|police car
+I hop, I have long ears, and I love carrots.|rabbit|frog|kangaroo
+I keep you dry when it rains.|umbrella|bath|sponge
+You brush me two times a day.|teeth|shoe|door
+I am round, and I have cheese and tomato on me. You cut me into slices.|pizza|ball|cake
+I have a long neck, and I eat leaves from the tops of trees.|giraffe|swan|camel
+I am black and white, and I love bamboo.|panda|zebra|penguin
+I buzz, and I make honey.|bee|fly|bear
+You sleep in me every night.|bed|bath|car
+I open doors, but I am not a hand.|key|bell|window
+I live in the sea. I have a fin, and lots of sharp teeth.|shark|crab|whale
+I am hot. I live inside a mountain. Sometimes I go boom!|volcano|fire|snowman
+I wake everyone up in the morning. Cock-a-doodle-doo!|rooster|owl|clock
+You blow me out on your birthday.|candle|balloon|bubbles
+I have a mane, and I roar. I am the king of the animals.|lion|horse|king
+I have strings, and you play me to make music.|guitar|drum|kite
+I am a bird, but I can not fly. I love the snow.|penguin|owl|duck
+You look in me, and you see your own face.|mirror|window|book
+I fly in the sky, on the end of a string.|kite|plane|bird
+I have a pouch for my baby, and I jump very high.|kangaroo|frog|rabbit
+I go up, up, up to the moon.|rocket|ladder|balloon
+I am full of words and pictures. You can read me.|book|cake|map
+I have two wheels, and you ride me.|bike|bus|boat
+I am small and {grey|gray}. I like cheese, and I am scared of cats.|mouse|elephant|dog
+I am green, I jump, and I say ribbit.|frog|leaf|crocodile
+You wear two of me on your feet, before your shoes.|socks|gloves|hat

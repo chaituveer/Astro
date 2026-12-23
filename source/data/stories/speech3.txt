@@ -1,0 +1,277 @@
+# j | The Jumping Jam | say:j | jar
+~ kitchen: giraffe@30*2 jar=honey-pot@64*1.1 sparkles@64,34
+Jojo the giraffe loved jam. One June morning, a strange jar was on her doorstep. The label said, Genie's Jumping Jam. Just a little! [k:"Just a little what?"] said Jojo. She ate the whole jar.
+> Jump, jump, jumping jam!
+~ kitchen: giraffe@50,24*2 honey-pot@76*.8 dashing-away@50,6
+Jojo's knees began to jiggle. Her neck began to jerk. Then, jing! She jumped! She jumped so high that she jammed her head in the lamp. Jing! Jing! Jing! She could not stop.
+> Jump, jump, jumping jam!
+~ road: giraffe@60,24*2 car=oncoming-automobile@24*1.4 judge@84*1.2 red-exclamation-mark@84,54*.7
+Out of the gate went Jojo. She jumped over a jeep. She jumped over a judge, who was just going for a jog. [m:"Is that legal?"] said the judge. [k:"I don't know!"] yelled Jojo. [k:"It is the jam!"]
+~ jungle: giraffe@30,20*1.8 leopard@66*1.4 honey-pot@50*.8 jellyfish=jam:red-circle@84,2*.6
+Drops of jam flew off her chin. A jaguar licked one. Jing! Off he jumped. A hedgehog licked one. Jing! Off he bounced like a ginger ball. Soon there was a huge gang of jumping animals, jiggling down the road.
+> Jump, jump, jiggle and jump!
+~ road: bridge-at-night@50*2.4 giraffe@30,34*1.4 leopard@50,40*1 hedgehog@66,44*.7 judge@86*1.1
+They came to the bridge. It was a very old bridge. It said, no jumping! [m:"Stop!"] said the judge, who was still jogging behind them. [m:"If you all jump on that bridge at once, it will be in the river in a jiffy!"]
+> Do not jump on the bridge!
+~ road: giraffe@30,24*1.8 genie=person-genie@70*1.5 sparkles@52,56
+[k:"But we can't stop!"] cried Jojo. Then she had a jolt of genius. The jar! She gave it a rub. Poof! Out came a genie in orange pyjamas. [w:"Did you just eat a whole jar?"] said the genie. [w:"Nobody eats a whole jar!"]
+~ road: person-genie@50*1.6 giraffe@20,20*1.6 leopard@80,24*1
+[k:"Please, can you change us back?"] said Jojo, as she went by. [w:"I am on my lunch,"] said the genie. [w:"But I can tell you the magic. To stop the jumping jam, you must do the one thing that a jumper can't do."] And she vanished.
+~ road: giraffe@30,20*1.8 hedgehog@56,20*.8 leopard@74,20*1.1 thinking-face@50,60*.8
+What can't a jumper do? They tried to juggle. That was easy. They tried to sing a jingle. That was easy too. The bridge was getting closer. [k:"I know!"] said Jojo. [k:"You can't jump when you are giving someone a gentle hug!"]
+> Gently, gently, hug, hug, hug!
+~ road: giraffe@44*2 leopard@58*1.3 hedgehog@70*.8 red-heart@52,64*.7
+So Jojo hugged the jaguar. The jaguar hugged the hedgehog, very gently. Everyone joined in, one after another, in one giant, jammy hug. Jiggle... jiggle... jig. It stopped. Nobody was jumping, right at the edge of the bridge.
+~ kitchen: giraffe@36*2 honey-pot@62*.9 judge@82*1.3 bread@72*.6
+Now Jojo has just a little jam, on just a little toast. Just one jump in the morning, to get out of bed. And the judge? He keeps a jar in his jacket. Don't tell anyone, but he jumps home.
+> Just a little jumping jam!
+? What did the label on the jar say? | jump=person-climbing | sleep=sleeping-face | cold=ice
+? Who came out of the jar? | person-genie | giraffe | fairy=person-fairy
+? What stopped the jumping? | hug=hugging-face | song=musical-notes | sleep=bed
+
+# l | The Lion Who Loved Lollipops | say:l | lollipop
+~ jungle: lion@44*1.1 lollipop@66*1 lollipop@76,10*.8 lollipop@86*.9
+Leo was a large lion, with a lovely long mane. Lions like lamb for lunch. But Leo did not. Leo liked lollipops. Lemon ones, lime ones, and little blue ones that made his tongue look silly.
+> Lick, lick, lovely lollipops!
+~ jungle: lion@50*1.1 lollipop@30*.8 lollipop@70*.8 leafy-green@88 cross-mark@88,34*.5
+He had a lollipop for lunch. He had a lollipop in the lake. He had a lollipop in bed. [w:"Leo, my love, please eat a little lettuce,"] said his {mum|mom}. [m:"Later,"] said Leo, and he licked a lollipop.
+> Lick, lick, lovely lollipops!
+~ jungle: lion@50*1.2 leaf-fluttering-in-wind@36,44*.6 fallen-leaf@60,50*.6 maple-leaf@66,30*.6 feather@36,24*.6
+Now, a lion with a lollipop is a very sticky lion. A leaf landed on his mane, and it did not fall off. Then a feather. Then a lost letter, and a lemon, and an old yellow balloon. Leo looked like a lump of litter.
+~ jungle: lion@44*1.2 llama@78*1.4 lady-beetle@36,50*.4 red-question-mark@62,56*.7
+Then a llama leaned on him by accident. [w:"Hello,"] said the llama. [w:"I seem to be stuck to you."] [m:"Lots of things are,"] said Leo. [m:"Let us walk along until you fall off."] But the llama did not fall off.
+> Pull, llama, pull!
+~ jungle: lion@40*1.2 llama@66*1.4 lizard@52,38*.7 lobster@84*.9
+They collected a lizard. They collected a lobster, and I do not know what he was doing in the jungle. They all shuffled along in one long line. [s:"This is a little embarrassing,"] said the lizard.
+~ jungle: lion@50*1.2 mouse=lamb:ewe@78*.8 rolling-on-the-floor-laughing@78,40*.6
+[m:"I shall roar for help,"] said Leo. He opened his mouth. But his teeth were all glued up with lollipop. He went, [m:"Lllll."] It was the least scary roar in the land. A lamb looked up. She laughed until she had to lie down.
+> Lllll! What a silly roar!
+~ jungle: owl@66,30*1.2 deciduous-tree@72*2.4 lion@28*1.2 magnifying-glass=magnifying-glass-tilted-left@52,20*.6
+At last, they called on Doctor Owl. She looked in Leo's mouth. [w:"Oh la la,"] said Owl. [w:"Leo, your poor teeth look like little yellow lumps. You need a long wash, a lot of lettuce, and a little less lollipop."]
+~ river: lion@30*1.2 llama@60*1.4 lizard@76*.8 lobster@88*.8 bubbles@46,40 sparkles@66,58
+So they all lay in the lake, and they lathered. Off came the leaves. Off came the letter. The llama let go with a loud plop. Leo's mane was light and silky again. [m:"Hello, legs,"] said Leo. He had not seen them for a while.
+> Lovely, lovely, clean lion!
+~ jungle: lion@40*1.2 leafy-green@62*.9 red-apple@74*.8 carrot@84*.8 toothbrush@94*.9
+Leo ate a little lettuce. He pulled a long face. He ate a little more. [m:"It is almost all right,"] he said. Then he brushed his teeth. And he let out a real roar, so loud that it blew the lobster all the way to the sea.
+~ jungle: lion@44*1.2 lollipop@64*.9 llama@84*1.3 calendar@16*.8
+Leo still loves lollipops. He has one, every Saturday, after lunch. And the llama? She still leans on him. She is not stuck at all. She just likes it.
+> One lovely little lollipop!
+? What did Leo love to eat? | lollipop | lettuce=leafy-green | lemon
+? Who got stuck to Leo? | llama | elephant | owl
+? What did Doctor Owl tell Leo to eat? | leafy-green | lollipop | birthday-cake
+
+# r | Rosie's Red Rocket Race | say:r | rocket
+~ road: rabbit@34*1.3 rocket@66*1.8 rainbow@50,30*2
+Rosie Rabbit had a red rocket. It was rusty, and it rattled. But Rosie had put it right all by herself. Now it was the day of the great rocket race. Once round the rainbow, and home again!
+> Ready, rocket, roar!
+~ road: rhinoceros@24*1.6 robot@50*1.3 raccoon@72*1 rocket@90*1.2
+Rhino had a round rocket, with racing stripes. Robot had a really quick one, with a robot radio. Raccoon had a {rubbish|garbage} rocket. It was really made of {rubbish|garbage}. [m:"Is that a rocket,"] said Rhino to Rosie, [m:"or a red radish?"] He roared with laughter.
+~ road: rocket@22,30*1.4 rocket@44,40*1.4 rocket@66,34*1.4 rocket@88,10*1.4 dashing-away@44,10 dashing-away@22,4
+[w:"Racers, ready!"] said Rooster. [w:"Three, two, one, roar!"] Rhino's rocket roared. Robot's rocket roared. Raccoon's rocket burped. And Rosie's rocket went, rattle, rattle... and it rolled over.
+> Ready, rocket, roar!
+~ road: rabbit@36*1.3 rocket@66*1.7 carpentry=wrench:hammer@50*.7
+[k:"Right,"] said Rosie. She did not cry. She rolled up her sleeves. She rubbed the rust, she wrapped a red ribbon around the crack, and she whispered to it. [k:"Remember, you are a rocket."] And the red rocket roared!
+> Ready, rocket, roar!
+~ space: rocket@66,30*1.7 rabbit@66,52*.5 cloud-with-rain@22,40*1.4 dashing-away@44,24
+Up through the rain she rushed! She was last, but she was racing. She raced over a river. She raced round a rock. She raced past Raccoon, who had run out of rotten bananas.
+~ sky: rocket@36,30*1.6 robot@70,30*1.2 radio@84,40*.8 rainbow@50,30*2.2
+Robot was right ahead. His radio was wrong. [m:"Turn right. Turn right. Turn right,"] it said. So Robot went round, and round, and round. [m:"I... regret... this... route,"] said Robot. Rosie roared right past.
+> Race, race, round the rainbow!
+~ sky: rainbow@50,20*2.4 rocket@30,24*1.4 rhinoceros@66,40*1.2 red-exclamation-mark@80,60*.7
+Now there was only Rhino. He was already round the rainbow. He looked back to be rude. That was the wrong thing to do. Crunch! His rocket ran right into the red bit. [m:"Rats!"] roared Rhino. He was dripping with rainbow.
+~ sky: rocket@44,30*1.6 rabbit@44,54*.5 thought-balloon@66,56*1 trophy@66,62*.5 rhinoceros@84,20*1
+Rosie could see the red ribbon at the end. She could really win! Then she heard a very small sound for a rhino. [m:"Rosie? I am rather scared of heights."] Rosie's paw was on the lever. She groaned. And she turned her rocket round.
+> Grab the rope, Rhino!
+~ sky: rocket@60,40*1.6 rope=knot@50,34*.7 rhinoceros@32,20*1.3 rabbit@62,62*.5
+[k:"Grab the ribbon!"] said Rosie. Rhino wrapped it round his horn. The little red rocket rattled, and it creaked, and it really, really tried. And it carried a very round rhino all the way back to the ground.
+~ road: rabbit@44*1.4 trophy@60*1 rhinoceros@80*1.6 raccoon@20*1 rosette@30,40*.7
+Raccoon won the race. He was as surprised as anyone. But when Rooster gave out the prizes, Rhino ran up with a big red rosette. On it, he had written, the bravest racer. [m:"It is a really great rocket,"] he said. [m:"And I am the radish."]
+> Hooray for Rosie! Hooray for red!
+? What was wrong with Rosie's rocket at the start? | rusty=hammer | wet=droplet | cold=ice
+? What did Rhino crash into? | rainbow | river=water-wave | rooster
+? Who won the race? | raccoon | rhinoceros | robot
+
+# w | The Whale Who Wanted to Walk | say:w | whale
+~ ocean: whale@50*1.8 person-walking@84,30*.9 thought-balloon@66,56*.9
+Wally was a whale, and he was wonderful at swimming. But when he watched the beach, he saw people walking. They walked to work. They walked with their dogs. [b:"I wish,"] said Wally, [b:"that I could walk."]
+> I want to walk!
+~ ocean: whale@50*1.8 octopus@24*1.1 boot=running-shoe@80,20*.8
+[w:"Why?"] said Octopus. [w:"Walking is awful. I have eight legs, and I never know which one is next."] But Wally was a whale with a wish. So he went to see the wizard, at the end of the world.
+> I want to walk!
+~ cave: wizard=person-mage:man-mage@36*1.5 whale@70,-6*1.6 magic-wand@54,30*.8
+[m:"Walking, for a whale?"] said the wizard. [m:"Well, well, well. I will need a wand, some warm wax, and one week."] He waved his wand. Whoosh! Now Wally had wheels. Four of them. Wobbly ones.
+~ beach: whale@50,8*1.7 wheel@38*.6 wheel@62*.6 dashing-away@20
+Wally went up the beach. Wobble, wobble, whee! [b:"I am walking!"] he said. He was not walking, he was rolling, but it was well worth it. He went past a woman with a watermelon. She watched him go. [w:"That was a whale,"] she said.
+> Wobble, wobble, whee!
+~ town: whale@50,8*1.8 wheel@38*.6 wheel@62*.6 woman-walking@16*1.2 dog@84*1
+He went window shopping. He waited at the crossing. He even waved at the {queue|line} for the bus. It was wonderful! But a whale is wide, and the world is narrow. Wally got wedged between the bank and the waffle shop.
+~ town: whale@50*2 wheel@38*.5 sun-with-face@84,62 sweat-droplets@66,50*.8 waffle@16*.9
+And whales need to be wet. The sun was warm. Wally's skin went dry, and then it went wrinkly. [b:"Water,"] he whispered. [b:"I want some water."] But the water was a long, long way away.
+> Water! Wally wants water!
+~ town: woman@20*1.2 bucket@32*.8 man@70*1.2 bucket@82*.8 girl@50*1.1 droplet@36,40*.7 droplet@66,46*.7
+Then the woman with the watermelon went to work. [w:"Wet that whale!"] she yelled. Everyone wanted to help. They came with watering cans. They came with {washing-up bowls|water pistols}. A small girl wept on him, just to do her bit.
+~ town +rain: whale@50,10*1.8 water-wave@20*1.2 water-wave@50,-4*1.2 water-wave@80*1.2 cloud-with-rain@50,64*1.4
+[m:"It won't work,"] said the wizard, who had walked along behind. [m:"We want more water. We want weather!"] He waved his wand at the sky. The wind whipped. Down it came! Water went whooshing down the street like a river, and Wally went with it.
+> Whoosh! Here comes the water!
+~ ocean: whale@50*1.8 spouting-whale=water-wave@80,10*1 octopus@20*1.1
+Woosh! Splash! He was back in the waves. They were cool, and they were wet, and they went all the way round him. [b:"Oh, wow,"] said Wally. [w:"Well?"] said Octopus. [w:"What was walking like?"]
+~ ocean: whale@40*1.8 girl@80,30*.8 person-walking@92,30*.8 red-heart@60,54*.7
+[b:"Wobbly,"] said Wally. [b:"But I am glad I went."] Now, once a week, the people walk down to the water. They wade in, right up to their waists. They kick, and they wobble, and they swallow a lot. [b:"Look,"] says Wally to Octopus. [b:"They wish that they were whales."]
+> We want to swim with Wally!
+? What did the wizard give to Wally? | wheel | leg | wing
+? Where did Wally get stuck? | town=bank | forest=evergreen-tree | snow=snowman
+? What did Wally need? | water=droplet | waffle | watch
+
+# y | The Yellow Yo-Yo | say:y | yo-yo
+~ garden: unicorn@36*1.4 yo-yo@62*.9 sparkles@62,30
+Yasmin was a young unicorn. For her birthday, she got a yellow yo-yo. [k:"Yes! Yippee!"] said Yasmin. The box said, a yo-yo for life! She did not yet know what that meant.
+> Yes! A yellow yo-yo!
+~ garden: unicorn@36*1.4 yo-yo@64,20*.9 yo-yo@80,50*.8
+Yasmin threw the yo-yo down. It came back up. She threw it down. It came back up. She threw it down. It said, [s:"Yawn. Can't you do anything else?"] And it yanked itself off her hoof, and it ran away!
+> Yo-yo, you come back!
+~ garden: yo-yo@70*.8 dashing-away@56 unicorn@28*1.4 yarn@86*.9
+Up the yard it went. Boing, boing, boing! Its string was yards and yards long, and it got tangled in Granny's yarn. [o:"You young things!"] yelled Granny. [o:"That was going to be a yellow {jumper|sweater}!"]
+~ field: ox=yak:water-buffalo@60*1.7 yo-yo@82*.7 unicorn@20*1.3
+The yo-yo hopped over a yak. The yak was doing yoga. [b:"Yoo-hoo,"] said the yak. [b:"Did you know that your yo-yo is on the loose?"] [k:"Yes!"] yelled Yasmin. [k:"Can you use your horns?"] [b:"Not until I have finished my yoga,"] said the yak.
+> Yo-yo, you come back!
+~ ocean: yacht=sailboat@60*1.9 yo-yo@84,40*.7 unicorn@22,14*1.1
+The yo-yo sailed off on a yacht. Yasmin swam after it. It ate a whole yogurt. It yodelled on top of a mountain. [s:"Yodel-ay-ee-you can't catch me!"] sang the yo-yo.
+~ field +night: unicorn@36*1.3 yawning-face@60,44*.8 crescent-moon@82,62
+By now, Yasmin was yawning. Her hooves hurt, and it was way past her bedtime. [k:"You know what?"] she yelled. [k:"I give up. You are a rude yo-yo. You can stay up here on your own. You are not even that yellow."]
+~ field +night: yo-yo@60*1 red-question-mark@72,40*.6 unicorn@14*1
+And she went home. The yo-yo sat there. It waited for Yasmin to yell. It waited for a year. Well, it was a minute, but it felt like a year. [s:"Yoo-hoo?"] said the yo-yo. No one replied.
+> Yoo-hoo! Are you there?
+~ field +night: yo-yo@50*1 owl@80,30*1 thought-balloon@36,50*.9
+A yo-yo on its own is not a yo-yo. It is just a yo. It can go away, but it has no one to go back to. The yellow yo-yo tried to go up. It could not. It tried to go down. It was already there.
+~ bedroom +night: unicorn@36*1.2 bed@36,-2*1.8 door@80*1.6 yo-yo@66*.8
+Tap, tap. Yasmin opened one eye. There on the mat was something small, and muddy, and not that yellow. [s:"You were right,"] it said. [s:"I yanked, and I yelled. May I come back yet?"] Yasmin looked at it for a long time. She gave a very big yawn.
+> Yes, you can come back!
+~ garden: unicorn@40*1.4 yo-yo@62,16*.9 water-buffalo@84*1.3 yarn@16*.8
+[k:"Yes,"] said Yasmin. [k:"But you are helping Granny with that yarn."] So now they play every day. Down it goes, and it says, [s:"Yippee!"] And every time, every single time, the yellow yo-yo comes back.
+> Yippee! The yo-yo is back!
+? What was Yasmin's present? | yo-yo | balloon | kite
+? What was the yak doing? | yoga=person-in-lotus-position | sleeping=sleeping-face | cooking=cook
+? Why did the yo-yo come back? | lonely=crying-face | hungry=pizza | cold=cold-face
+
+# h | The House on the Hippo | say:h | house
+~ hill: hedgehog@34*1.1 house@60,10*1.6 hammer@44*.7
+Henry was a hedgehog. He had no home, so he had an idea. He hunted for a hill. He found a happy little {grey|gray} one, by a river. He hammered, and he hummed. And by half past four, Henry had a house.
+> Hooray! I have a house!
+~ hill: hedgehog@50,14*1 house@60,10*1.8 hat=top-hat@20*.7
+He hung up his hat. He heated up some honey. [k:"Home at last,"] said Henry. He had just sat down when the whole house went, hup! The honey hit the wall. [k:"How odd,"] said Henry. [k:"It must have been a hiccup."]
+~ river: hippopotamus@50*2.6 house@50,48*1.2 red-exclamation-mark@74,64*.7
+Hup! It happened again. Henry held on to the handle, and he had a look out of the window. The hill had a head. The hill had two hairy ears. Henry's house was on a hippo!
+> Help, help! My house can hop!
+~ river: hippopotamus@50*2.6 house@50,48*1.2 hedgehog@36,50*.7
+[k:"Hello?"] said Henry. [b:"Hello,"] said the hippo. [b:"Is there somebody hammering on my back?"] [k:"That was me,"] said Henry. [k:"I am so sorry. I had hoped that you were a hill."] [b:"I hear that a lot,"] said the hippo. Her name was Hannah.
+~ river: hippopotamus@50,-24*2.6 house@50,26*1.2 hedgehog@38,32*.7 bubbles@80,10
+Hannah was hot. Hippos have a habit, when it is hot. [b:"Hold tight,"] said Hannah. She headed for the river. In went her head. In went her huge behind. And in went half of Henry's house.
+> Help, help! My house is wet!
+~ river: hippopotamus@50*2.6 house@50,48*1.2 hedgehog@34,50*.7 fish@66,56*.6
+There was a herring in Henry's hat. [k:"This is hopeless!"] said Henry. He huffed. [k:"I will have to have a house somewhere else. Somewhere that has no hiccups, and no herrings, and no hippo!"] Hannah hung her head.
+~ hill +night: hippopotamus@36*2 house@76*1.4 hedgehog@62*.9 crescent-moon@16,64
+So Hannah helped him to a real hill. It was hard, and it was high, and it did not hop. Henry had his honey. He had a hush. He could hear himself breathe. [k:"Heaven,"] said Henry. But he had to say it to himself.
+~ hill +night: hedgehog@50*1 house@76*1.4 thought-balloon@36,52*1 hippopotamus@36,58*.5
+He could not sleep. The house was so still. Nobody said hello. Nobody went hup. Then he heard something, far down the hill. It was huge, and it was heavy, and it was coming his way. Hup. Hup. Hup.
+> Who is here? Hello, hello!
+~ hill +night: hippopotamus@34*2.2 hedgehog@64*1 red-heart@52,56*.7
+[b:"Hello, Henry,"] said Hannah. She was out of breath. [b:"I have a hole in my back, where your house was. I hoped it would heal. But it does not hurt on the outside. It hurts in here."] Henry's prickles went all soft. [k:"Hannah,"] he said, [k:"hold still. I will get my hammer."]
+~ river: hippopotamus@50*2.6 house@50,48*1.2 hedgehog@36,50*.7 umbrella@66,56*.7 sun@14,64
+So if you see a house go by in the river, with a hedgehog in a rubber hat, do not call for help. Just wave. He has hooks on his honey, and he has a boat for a bed. And he has the only home in the whole world that hugs him back.
+> Hello, Henry! Hello, Hannah!
+? What was Henry's hill really? | hippopotamus | elephant | rock
+? What was in Henry's hat? | fish | egg | mouse
+? How did Hannah feel without Henry? | crying-face | angry-face | sleeping-face
+
+# sbl | Silky Spins a Star | say:sbl | star
+~ garden +night: silky@50*1.3 spider-web@74,40*1.6 star=glowing-star@20,62*.6
+Silky was a small spider with a special skill. She could spin. She could spin a swing. She could spin a scarf for a snail. She could spin a spare sock. [k:"Sticky and strong,"] said Silky. [k:"That is my style."]
+> Spin, spin, spin a string!
+~ garden +night: shooting-star@30,56*1.1 silky@60*1.1 star=glowing-star@84,64*.5
+One still night, something streaked across the sky. Swoosh! Smack! It hit the swimming pool, and there was a lot of steam. Silky scuttled over to see. It was small. It was spiky. And it was sniffing.
+~ garden +night: glowing-star@50,6*1.2 silky@24*1.1 sweat-droplets@66,36*.6
+[s:"I slipped,"] said the star. [s:"I was sleepy, and I slid right off my spot. Now there is a space in the sky, and I am stuck."] Its sparkle was starting to stop.
+> Do not be sad, small star!
+~ garden +night: snail@24*1 skunk@44*1.1 swan@64*1.2 glowing-star@86*.8 silky@86,34*.8
+Silky called her friends. Snail said, [o:"I could stack stones."] That would take six hundred years. Skunk said, [k:"I could squirt it up!"] Everyone stepped back. Swan said, [w:"I could swoop,"] but the star was too hot to sit on.
+~ hill +night: evergreen-tree@50*3 silky@50,60*.9 glowing-star@80*.8
+[k:"Stand still,"] said Silky. [k:"This is a job for string."] She scrambled up the steepest slope. She scuttled up the tallest spruce. She stood on the very tip, and she stared up at the space in the sky. It was so far. Silky swallowed.
+> Spin, spin, spin a string!
+~ sky +night: silky@50,30*1.1 string=spider-web@50,6*1.2 star=glowing-star@20,60*.5 star=glowing-star@80,56*.5
+She spun a strand, and she let the wind take it. Snap! She spun a stronger strand. Snap! Her spinners were sore. Her legs were stiff. [k:"Stop?"] said Silky. [k:"Spiders don't stop. We start again."] And she spun one more.
+> Start again, Silky! Spin!
+~ space: crescent-moon@70,50*1.6 silky@34,30*1.1 spider-web@52,44*1
+This time, it stuck! It stuck on the sharp end of the moon. Silky climbed. She climbed past sleeping starlings. She climbed until the school was a speck, and the sea was a spoonful. She did not look down. Well, she did once. She did not do it twice.
+~ space: silky@40,30*1.1 glowing-star@56,14*1.1 spider-web@46,50*1.2 skunk@16,-4*.7 swan@86,-4*.7
+At the top, she spun a swing. She sent it down on a strong, silky string. The star scooted on. [k:"Everybody, pull!"] shouted Silky. Snail and Skunk and Swan pulled from the ground. The star swung, and it swayed, and it started to sparkle.
+> Swing, star, swing!
+~ space: glowing-star@50,40*1.6 silky@26,30*1 sparkles@74,56 star=glowing-star@84,30*.5 star=glowing-star@16,60*.5
+Click! It snapped back into its spot. The whole sky seemed to smile. [s:"Thank you, Silky,"] said the star. [s:"I will not slip again. But just in case..."] [k:"Say no more,"] said Silky, and she spun it a small safety strap.
+~ garden +night: silky@40*1.2 snail@60*.9 skunk@74*1 glowing-star@50,60*.9 spider-web@84,40*1.2
+So step outside on a still night, and look for the star with the strongest sparkle. If you squint, you may see a string. And if you stay very still, you may see someone small, swinging on it, just for fun.
+> Good night, star! Good night, Silky!
+? What fell out of the sky? | glowing-star | snowflake | bird
+? What did Silky spin? | string=spider-web | drum | hat=top-hat
+? What did the string stick to? | crescent-moon | sun | cloud
+
+# lbl | Flap, Flo, Flap! | say:lbl | flamingo
+~ river: flamingo@50*1.6 flamingo@22,30*.8 flamingo@34,44*.7 flamingo@72,42*.7
+Flo was a flamingo, and she was clumsy. She flopped. She slipped. She fell flat on her face. All of the flamingos in her class could fly. But when Flo flapped, she just blew over the flowers.
+> Flap, flap, fly, Flo!
+~ field: flamingo@36*1.5 owl=teacher:flamingo@70*1.7 glasses=glasses@70,46*.5 alarm-clock@90*.7
+[w:"Class, please!"] said Miss Plume. She clapped her wings. [w:"Tomorrow, we fly south. We leave at eleven o'clock, on a black cloud. Flo, dear... please {practise|practice}."] Flo gulped. She had until the clock struck eleven.
+~ hill: flamingo@50,30*1.4 cloud@80,56*1.2 dashing-away@30,50 plant=potted-plant@16
+She climbed up the cliff, and she flapped. Flap, flap, flop! She landed in the clover. She slid down a slope, and she flapped. Flap, flap, flop! She landed on a plum pie. [m:"Glad you could drop in,"] said the plum pie's owner.
+> Flap, flap, flop! Try again, Flo!
+~ river: flamingo@34*1.4 sloth@70*1.4 globe=globe-showing-europe-africa@52*.7
+The pie's owner was a sloth. His name was Clive. [m:"Flying is not all about flapping,"] said Clive. [m:"I have watched a lot of birds. I have a lot of time. The good ones flap a little... and then they glide."] [k:"Glide?"] said Flo. [k:"I am too clumsy to glide."]
+~ river: flamingo@40*1.5 balance=ice-skate@64*.8 sloth@80*1.3
+[m:"Stand on one leg,"] said Clive. Flo stood on one leg. [m:"Close your eyes."] Flo closed her eyes. [m:"Are you falling?"] Flo was not. She never fell when she stood on one leg. [m:"That,"] said Clive, [m:"is not clumsy. That is balance."]
+> Glide, glide, slide and glide!
+~ sky: flamingo@30,44*1 flamingo@44,54*1 flamingo@58,48*1 flamingo@72,58*1 cloud@50,24*1.4 alarm-clock@90,10*.8
+Dong! It was eleven o'clock. Miss Plume blew a flute. One by one, the flamingos flapped up to the black cloud. They looked like a pink ribbon in the sky. They did not look back. There was one blank place at the end of the line.
+~ hill +wind: flamingo@36,30*1.5 wind-face@84,50*1.2 leaf-fluttering-in-wind@60,56
+Flo stood on the cliff. The wind blew. Her knees clacked. [k:"Flap a little,"] said Flo. [k:"And then glide."] She stepped off. Flap, flap... and she fell. She fell past the clover. She fell past the plums!
+> Flap, flap, fly, Flo!
+~ sky: flamingo@50,30*1.7 sun-with-face@84,58 cloud@18,30*1.2 sparkles@70,30
+[m:"Glide!"] yelled Clive, very slowly. Flo closed her eyes. She held her wings out flat, as if she were on one leg. And the falling stopped. It was so quiet. She opened one eye. The flowers were far below her. Flo was flying!
+> I can fly! I can glide!
+~ sky: flamingo@20,56*.9 flamingo@34,60*.9 flamingo@48,54*.9 flamingo@66,40*1.3 cloud-with-lightning@84,56*1.3
+She caught up by the black cloud. But the black cloud was not pleased. Clap! It thundered. The others flapped in a flurry, and they flew into each other. [w:"Class! Class!"] cried Miss Plume. [k:"Stop flapping!"] called Flo. [k:"Hold still! Like you are on one leg!"]
+~ sky: flamingo@24,40*1.4 flamingo@42,46*1 flamingo@58,50*1 flamingo@74,54*1 sunset@86,10*1.2 sloth=sloth@12,-4*.7
+One by one, they closed their eyes. One by one, they began to glide. They slid out of the storm, and into the blue. [w:"Flo,"] said Miss Plume, [w:"please fly at the front."] And far, far below, Clive was clapping. He is probably still clapping now.
+> Glide, class, glide!
+? What was Flo bad at to begin with? | flying=wing | singing=musical-notes | sleeping=sleeping-face
+? Who helped Flo to fly? | sloth | owl | frog
+? What did Flo land on? | pie | bed | nest
+
+# rbl | Crab Drives the Train | say:rbl | train
+~ beach: crab@40*1.3 locomotive@68*2 railway-track@66,-6*2
+Craig was a crab, and he had a dream. He dreamed of driving a train. There was just one problem. Trains go forwards. And crabs, as everyone knows, only go sideways.
+> Drive, Crab, drive the train!
+~ town: locomotive@50*2.2 crab@20*1 man@84*1.4 red-exclamation-mark@84,56*.6
+One Friday, the train driver had a dreadful cold. [m:"I can't drive,"] he croaked. [m:"I am going to throw up on the tracks. Is there anybody here who can drive a train?"] There was a crowd. The crowd stared at the ground. Then a small claw went up.
+~ road: locomotive@56*2.2 crab@44,34*.8 dashing-away@24 railway-track@50,-6*2
+Brrrrm! Craig pressed a green button. He pulled a brown lever. Creak, crunch, crank! The train crept out of the station. [k:"I am driving!"] cried Craig. [k:"I am truly driving a train!"]
+> Drive, Crab, drive the train!
+~ road: crab@30*1.2 dragon@56*1.4 frog@72*.9 grandma@88*1.2 princess@16*1.1
+It was a train full of brilliant travellers. There was a grumpy dragon with a trumpet. There were three frogs in frilly dresses, a princess with a broken crown, and a grandma who had brought her own bread.
+~ hill: locomotive@50,14*2.2 crab@38,48*.7 dashing-away@16,20 red-exclamation-mark@72,60*.7
+The train went across the prairie. It went through a green, grassy crop of trees. Then the track went down, and the train went faster. And faster! Craig grabbed the brake. Crack! It broke right off in his claw.
+> Brake, Crab, brake!
+~ road: locomotive@28*2 bridge-at-night@74*2 red-exclamation-mark@60,54*.8
+[k:"Do not be frightened!"] cried Craig. [k:"But, um, please try to grip something!"] In front of them was a bridge. Across the bridge was a crack. It was a great, big, crocodile-sized crack. The three frogs began to cry.
+> Brake, Crab, brake!
+~ road: crab@50*1.5 thinking-face@66,40*.8 railway-track@24*1.4 railway-track@78*1.4
+Craig's brain was racing. Straight on was the broken bridge. But on the right, there was a small, dry track. It went off to the side. Sideways! [k:"Friends,"] said Craig, [k:"there is one trick that a crab can do better than anyone. Everybody, press on the right! Now!"]
+> Press, press, press to the right!
+~ road: locomotive@56,4*2.2 dragon@36*1.2 grandma@22*1.1 frog@10*.8 crab@52,40*.8
+The dragon pressed. The princess pressed. The frogs pressed, and Grandma pressed with her bread. The train groaned. The train creaked. And very slowly, and very strangely, the train tipped its front wheels, and it crept... sideways!
+~ beach: locomotive@60*2.2 crab@46,34*.8 palm-tree@14*2 railway-track@50,-6*2
+Screeeech! It slid round the corner. It brushed past the prickly trees. It trundled across the grass, slower, and slower, and stopped. In front of them was a bright, crisp, brand new beach. Nobody breathed. Then Grandma said, [o:"Well, driver, that was a treat."]
+~ beach: crab@44*1.4 dragon@72*1.3 trumpet@60,30*.7 grandma@88*1.2 crown@44,30*.5
+The crowd cheered! The dragon was so proud that he was not grumpy for a full three minutes. The princess gave Craig her crown. It was broken, but it fitted a crab. And now, if you travel by Craig's train, bring a friend, bring some bread, and be prepared to go sideways.
+> Bravo, Crab! Bravo, train!
+? What did Craig dream of driving? | locomotive | tractor | racing-car
+? What broke off in his claw? | brake=hammer | crown | bread
+? Which way did the train go in the end? | sideways=crab | up=rocket | down=hole

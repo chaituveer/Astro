@@ -1,0 +1,26 @@
+# listening pairs: words that differ by one sound; both have a picture
+p:pear/bear,pan/fan,pie/tie,pen/ten,pea>peas/bees>bee,pig/wig>big,cap/cat,cup/cut>cub,pot/hot,pin/bin,map/mat>mad,pony/bony>bone,pie/eye,pan/van,peach/beach,ship/chip>chick
+b:bear/pear,boat/goat,bee/tea,bin/pin,ball/wall>doll,bat/cat,bat/hat,beach/peach,bed/bread,book/hook,box/fox,bug/hug,bone/phone,bike/kite,bag/badge
+m:moon/spoon,mouse/house,mat>map/cat,map/cap,moose/goose,mouth/mouse,money/honey,mango/tango>taco,milk/silk>sick,night/light,melon/lemon,comb/cone,mitten>kitten/kitten
+t:tea/key,tie/pie,ten/hen>pen,two/shoe,tent/ten,tub>tube/cube>tooth,cat/cap,boat/bow>bone,tiger/tie,tooth/two,taxi/tacky>taco,tree/three,top>tap/hop>hot,kite/king,hat/hand
+d:dog/log,door/four,deer/ear,dice/ice,duck/truck,dish/fish,bed/bell,dragon/wagon>dragon,dice/rice,door/corn,doughnut>donut/coconut,sad/sack>saw,red/rat,dove/glove,desert/dessert
+n:nose/rose,net/jet,nest/vest,night/kite,nut/hut,nine/wine>five,knot/pot,moon/moose,ten/tent,sun/sum>saw,pan/pad>pants,cone/comb,phone/foam>foot,nap/map,knot/hot
+k:key/tea,cat/hat,cat/bat,cap/map,car/star,cup/up,coat/goat,king/ring,kite/light,cake/snake,duck/dove,sock>socks/fox,book/hook,cow/owl,corn/horn>horse,cold/gold>golf
+g:goat/coat,goat/boat,goose/moose,egg/leg,bug/hug,bag/back>bat,log/lock,dog/dove,game/gem,girl/pearl>purple,pig/pin,gift/lift>leaf,frog/fox,golf/wolf,leg/lemon
+ng:ring/king,wing/king,king/kiss,ring/rain,wing/web,wing/wind,ring/red,king/kick>kite,strong/strawberry,wing/witch,ring/rice,king/key
+f:fan/van,fish/dish,fox/box,four/door,fire/tire>tired,feather/leather>letter,phone/cone,foot/boot,five/hive>dive,leaf/leg,fox/socks,feet>foot/seat>seal,fly/pie,fairy/hairy>ferry,elf/shelf>shell,fan/pan
+v:van/fan,van/pan,vest/nest,vase/face>vest,five/fire,dove/dog,glove/globe,wave/web,seven/heaven>eleven,violin/lion,village/van,volcano/volleyball,vest/chest>chess,vine>five/nine
+th:three/tree,thumb/drum,bath/bat,mouth/mouse,tooth/tube,thread/bread,teeth/tea,think/wink,thread/red,earth>Earth/ear,throw/crow,thin>think/fin>pin,bath/bag,three/free>fry
+s:sun/run,seal/wheel,sea>seal/key,sock>socks/rock,sick/thick>chick,soap/rope>road,soup/shoe,ice/eye,house/mouse,bus/bug,sad/hat,saw/door,sail>seal/whale,six/fix>fox,mouse/mouth,horse/house
+z:zoo/two,zoo/shoe,zebra/ziggy>zip,zip/ship,zip/lip>lipstick,nose/no,eyes/ice,rose/road,peas/peach,bees>bee/beach,cheese/chief>chef,paws/pot,zero/hero,puzzle/puddle>pudding
+sh:ship/zip,shoe/two,sheep/jeep,shell/bell,shark/park>star,shirt/dirt>dessert,fish/dish,dish/dice,shop/stop,shop/hop>hot,sheep/sleep,shower/flower,splash/crash,shell/shelf>elf,shorts/horse,shake/cake
+ch:cheese/peas,chair/bear,chick/brick,chick/chip>ship,chess/chest>dress,peach/peas,witch/wing,watch/wash>walk,beach/bee,chain/train,cherries/berries>blueberries,couch/cow,chicken/kitchen>kitten,chef/chess,chair/hair>hare
+j:jeep/sheep,jet/net,jar/car,juice/goose,jam>jar/ham>hammer,gem/hen>pen,judge/jug>juice,jeans/beans,cage>cake/page,giraffe/scarf,bridge/bridge>brick,jelly>jellyfish/belly>bell,badge/bag,jet/vest
+l:light/kite,log/dog,lamp/ramp>rat,lion/iron>fire,leg/egg,lime/time>tie,leaf/leash>lemon,lock/rock,lake>log/cake,ball/bat,bell/bed,whale/wheel,light/white,lemon/melon,shell/chef,owl/cow
+r:ring/wing,rock/lock,rain/train,rat/hat,red/bed,rocket/pocket>robot,rose/nose,rice/ice,rice/dice,road/toad>boat,run/sun,rabbit/habit>hat,carrot/parrot,rat/cat,red/bread,ring/king
+w:wing/ring,whale/sail>snail,wheel/seal,witch/fish,web/bed,watch/washing>wash,wave/cave>cake,worm/warm>web,water/daughter>door,wolf/golf,walk/fork>chalk,white/light,window/wind,wand/pond>swan,one/run
+y:yes/dress,yawn/corn,yo-yo/go>goat,yellow/hello,you/two,yawn/fawn>swan,yoga/yo-yo,yes/chess,yarn/barn>car,you/shoe,yummy/tummy>thumb,yellow/jello>jellyfish
+h:hat/cat,hat/bat,house/mouse,hand/sand>sandwich,horse/house,hen>hand/ten,hot/pot,hut/nut,heart/art>arm,honey/money,hook/book,hippo/hop>hot,hug/bug,hammer/hamster,hole/whole>bowling,hero/zero
+sbl:snail/nail>whale,star/car,spoon/moon,sled/red,stool>school/tool>two,swing>swim/wing,snake/lake>cake,spy/pie,skate/kate>kite,smile/mile>milk,stop/top>tie,swan/swim,spider/cider>tiger,squid/kid>kiss,snow/no,sneeze/knees>nose
+lbl:clap/cap,cloud/loud>owl,clock/lock,flag/leg,plane/rain,black/back>bag,blue/boo>boot,glove/love,fly/lie>light,plate/late>eight,globe/glove,clown/crown,flute/fruit>boot,sled/bed,slide/ride,plant/pan
+rbl:tree/tea,train/rain,bread/bed,crab/cab>cap,frog/fog>dog,drum/thumb,truck/duck,broom/boom>moon,brick/bike,crown/clown,dress/yes,grapes/gapes>apple,cry/pie,prince/princess,bridge/fridge>brick,three/tree

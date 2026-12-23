@@ -1,0 +1,26 @@
+# id|label|friend|nickname|by age|tip|syllables
+p|p|Pippin|popping sound|3|Lips together. Now let them pop!|pie, pea, paw, pay, pow
+b|b|Bobbin|bouncing sound|3|Lips together. Voice on, and let them bounce!|bee, bye, bay, boo, bar
+m|m|Mimi|yummy sound|3|Lips together, and hum, like something yummy.|me, my, moo, more, may
+t|t|Tutu|tapping sound|4|Put your tongue up, behind your top teeth. Now tap!|tea, tie, two, toe, tar
+d|d|Didi|drumming sound|3|Put your tongue up, behind your top teeth. Voice on, and tap!|day, do, dough, door, dig
+n|n|Nino|nose sound|3|Put your tongue up, behind your top teeth. Hum through your nose.|no, now, knee, new, nah
+k|k c|Koko|cawing sound|4|Open your mouth. The back of your tongue goes up, and pops!|key, car, coo, cow, kay
+g|g|Gogo|gulping sound|4|The back of your tongue goes up. Voice on, and gulp!|go, guy, goo, game, get
+ng|ng|Ding-Dong|singing sound|4|The back of your tongue goes up, and it stays there. Hum through your nose.|ring, king, song, wing, bang
+f|f|Fifi|bunny teeth sound|4|Put your top teeth on your bottom lip. Now blow, softly.|fee, far, four, foe, few
+v|v|Vivi|buzzy lip sound|5|Put your top teeth on your bottom lip. Voice on. Can you feel it buzz?|vee, vow, vie, voo, vet
+th|th|Thimble|tongue peek sound|6|Let your tongue peek out, between your teeth. Now blow, softly.|thigh, thaw, three, thumb, thin
+s|s|Sasa|snake sound|5|Teeth together. Keep your tongue behind your teeth. Now hiss, like a snake.|see, sigh, sew, sue, saw
+z|z|Zozo|bee sound|5|Teeth together. Keep your tongue behind your teeth. Voice on, like a bee.|zee, zoo, zap, zip, zone
+sh|sh|Shasha|quiet sound|5|Make your lips round. Now blow slowly, like you are telling someone to be quiet.|she, shoe, shy, show, shore
+ch|ch|Chacha|train sound|5|Make your lips round. Put your tongue up, and let it go, like a train.|chew, chow, chair, chin, chop
+j|j|Jojo|jumping sound|5|Make your lips round. Put your tongue up. Voice on, and let it jump!|jaw, joy, jay, jar, jeep
+l|l|Lola|la la sound|5|Lift the tip of your tongue, up behind your top teeth. Now sing!|la, low, lie, lay, loo
+r|r|Roro|roaring sound|6|Pull your tongue back. Let the sides touch your top back teeth. Now roar!|raw, row, ray, rye, roo
+w|w|Wowo|windy sound|3|Make your lips very round, like a kiss. Now open them.|we, why, way, woe, wow
+y|y|Yaya|yes sound|4|Smile! Your tongue goes up high, at the front.|you, yay, yoyo, yeah, yell
+h|h|Hoho|puffing sound|3|Open your mouth, and puff out some air, like you are steaming up a window.|he, high, hoe, how, hay
+sbl|st sp sn|Splosh|sliding snake sounds|6|First hiss, like a snake. Then slide into the next sound.|sky, spy, snow, stay, sleigh
+lbl|bl fl pl|Bloop|L team sounds|6|Get the first sound ready. Then lift your tongue for the L.|blue, fly, play, clay, glow
+rbl|br tr gr|Bramble|R team sounds|6|Say the first sound. Then pull your tongue back for the R.|try, grow, free, dry, crow

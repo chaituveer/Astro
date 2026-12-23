@@ -1,30 +1,19 @@
 {
   "name": "Astro's Speech Adventure",
   "short_name": "Astro",
-  "description": "Speech, phonics and voice practice games for children aged 3 to 8.",
+  "description": "Speech sound games, storybooks and phonics for children aged 3 to 8.",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#1b1458",
-  "theme_color": "#1b1458",
+  "background_color": "#8FDCF7",
+  "theme_color": "#8FDCF7",
   "lang": "en",
+  "categories": ["education", "kids"],
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

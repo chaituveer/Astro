@@ -1,0 +1,425 @@
+@p
+Pop the pink bubble.|bubbles
+Put the pen in the pot.|pen pot
+A pig can play the piano.|pig piano
+Pass the pizza to Grandpa.|pizza grandpa
+The puppy naps on the purple mat.|puppy purple
+Penguins love to paint and play.|penguin paint
+Peel the potato and put it in the pan.|potato pan
+The panda picked a pear for the party.|panda pear party
+A parrot popped up on top of the pumpkin.|parrot pumpkin
+Keep the popcorn away from the happy hippo.|popcorn hippo
+The pony pulled a pile of peaches up the path.|pony peach
+Please help Pip pack his puzzle and pencils.|puzzle pencil
+*Six plump puppies popped up in the pumpkin patch.|puppy pumpkin
+*Pip the pig piled up plates of purple pancakes.|pig pancakes
+*A pair of polite pandas picked peppers by the pond.|panda pepper
+*The ship tipped. The sheep slipped. The soup dripped on top of the captain's cap.|ship sheep soup
+@b
+The baby has a big ball.|baby ball
+A bee is on my boot.|bee boot
+The bus is by the bank.|bus bank
+Bring the big bucket to the beach.|bucket beach
+The bear took a bubble bath.|bear bubbles bath
+Ben put butter on his bread.|butter bread
+A bird built a nest in my basket.|bird basket
+The bunny bounced on the big bed.|bunny bed
+Bob the bat lost his baseball.|bat baseball
+Both boys rode their bikes to the beach.|boy bike beach
+The beaver balanced a banana on his back.|beaver banana
+Grab the crab before it bites the baby!|crab baby
+*A bold bug borrowed a bike and bumped into a bee.|bug bike bee
+*Betty's baby brother bought a big bag of beans.|baby bag beans
+*The bubble went up, up, up. Then it bumped a bird and burst.|bubbles bird
+*Bats at the back, bees in the box, and a bear behind the bed.|bat bee bear
+@m
+Mum made me some milk.|milk
+The mouse is under the moon.|mouse moon
+I am a hungry monkey.|monkey
+Mix the melon and the mango.|melon mango
+My map is in the museum.|map museum
+The monster hummed a merry tune.|monster music
+A mermaid swam home to her mum.|mermaid
+Tom found some money in the mud.|money
+My hamster jumped on a magnet.|hamster magnet
+The moose made a mess with the mushrooms.|moose mushroom
+Meet me in the morning by the mountain.|mountain
+My mum hums when she makes jam.|music
+*Milo made me a massive mango milkshake on Monday.|mango milk
+*Many merry monkeys marched to the museum for music.|monkey museum music
+*Mammoths make amazing muddy mountains.|mammoth mountain
+*The moon smiled at the mouse. "Come home," hummed his mum.|moon mouse
+@t
+Two tigers had tea.|tiger tea
+The cat sat on a hat.|cat hat
+Tap the top of the tent.|tent
+Ten tiny turtles went to town.|ten turtle
+Tell the teacher it is time for tennis.|teacher tennis
+The goat ate my best white coat.|goat coat
+I took a taxi to the toy shop.|taxi teddy
+Tom's teddy got wet in the teapot.|teddy teapot
+The rabbit bit a bit of lettuce.|rabbit lettuce
+It is too late to eat a tomato.|tomato
+Dad put eight hot potatoes on a plate.|eight potato plate
+Let the kitten sit on the little boat.|kitten boat
+*Ten tired tigers took two taxis to the tent.|tiger taxi tent
+*The tall teacher taught the turtle to tie a tight knot.|teacher turtle knot
+*A fat cat sat on a wet mat and ate a tart tomato.|cat tomato
+*The rocket went up at ten. It landed on a giant potato.|rocket potato
+@d
+The dog is under the bed.|dog bed
+Dad did a silly dance.|dance
+The duck said, "Good day!"|duck
+Dig a deep hole, Daddy.|hole
+My dinosaur lost his red dice.|dinosaur dice
+The doctor told Teddy to lie in bed.|doctor teddy bed
+A donkey danced down the road.|donkey road
+Do dolphins like donuts for dinner?|dolphin donut
+The dragon did not need a candle.|dragon candle
+Dan hid the medal behind the door.|medal door
+Sad Sid slid down the muddy slide.|sad slide
+Dad had to add a red window to the shed.|window red
+*Danny's dinosaur dug a dozen deep, dark holes.|dinosaur hole
+*Dizzy ducks dived down deep to find a diamond.|duck gem
+*Do not do the donkey dance on Dad's desk.|donkey dance
+*The dog dashed to the door. He did not see the muddy puddle. Splat!|dog door splash
+@n
+No, it is nine now.|no nine
+Nan has a new green pen.|grandma pen
+The ninja ran down the lane.|ninja run
+The lion lay down in the sun.|lion sun
+The penguin won the running race.|penguin run
+I need nine nuts and an onion.|nine nut onion
+Noodles are not nice on your nose.|noodles nose
+Never put honey in a new piano.|honey piano
+The moon shone on the tiny pony.|moon pony
+Nina found nine coins in the garden.|coin garden
+Seven brown hens ran into the barn.|seven chicken
+In the night, no one can see the snow.|night snow
+*Nine nice ninjas need new noodles at noon.|nine ninja noodles
+*No one knows the name of the new nurse.|doctor
+*Dan's van ran in the sun, but Nan's van ran in the rain.|van sun rain
+*Nan ran home at noon. She had nine buns and no napkin.|grandma bread
+@k
+The cat can kick.|cat
+A duck can quack and walk.|duck walk
+Look, a cake in the kitchen!|cake
+The cow likes to keep cool.|cow
+Come and count the cookies.|cookie
+I can ride my bike in the park.|bike
+The king took the key to the castle.|king key castle
+A monkey cooked a cake for the cows.|monkey cake cow
+Quick, catch the kite by the truck!|kite truck
+Jack likes milk and cake with his book.|milk cake book
+The kangaroo packed a coat and a camera.|kangaroo coat camera
+Can you carry the carrots to the kitchen?|carrot
+*The cook took a good look at the cuckoo clock.|chef clock
+*Can a camel carry cucumbers in a canoe?|camel cucumber canoe
+*A crazy crab cracked a coconut with a rock.|crab coconut rock
+*Katie called the cat. The cat came back and curled up on the couch.|cat couch
+@g
+Go and get the goat.|goat
+Gus has green goggles.|goggles green
+Give the gift to the girl.|gift girl
+The dog got a big egg.|dog egg
+Get the bug out of my bag!|bug bag
+A big pig dug in the garden.|pig garden
+A goose and a frog gave me a hug.|goose frog hug
+The guitar is too big for the tiger.|guitar tiger
+The ghost giggled at the garden gate.|ghost giggle garden
+My dragon is good at golf.|dragon golf
+The gorilla got gum on his leg.|gorilla leg
+Grandma gave the eagle eight eggs.|grandma eagle egg
+*Greedy green geese gobble grapes in the garden.|goose grapes garden
+*The giggling girl gave a gorilla a golden egg.|girl gorilla egg
+*A frog and a dog got lost in the fog on a log.|frog dog log
+*Go, dog, go! The big dog grabbed the bag and began to dig.|dog bag
+@ng
+The king can sing.|king
+I am going to bring a ring.|ring
+The bird has a long wing.|bird wing
+Ding dong! The phone is ringing.|phone
+We are painting and drawing.|paint
+The singer is singing a song.|singer music
+Hang the washing on the long string.|shirt
+I love skipping, running and jumping.|run
+Something is moving in the kitchen.|mouse
+Bring everything for the morning picnic.|basket
+The monkey is swinging along the string.|monkey
+The king is wearing nothing on his toes!|king foot
+*The singing king was wearing a sparkling ring.|king ring
+*Spring is bringing things with wings and long songs.|butterfly bird
+*The young king is bringing the wrong ring to the wedding.|king ring wedding
+*Morning and evening, running and resting, the king keeps on singing.|king music
+@f
+A fish has fins.|fish
+Feed the fish on Friday.|fish
+The fox found a feather.|fox feather
+My foot is off the floor.|foot
+Five fat frogs fell off.|five frog
+The elf has a funny laugh.|elf laugh
+Four fairies fly over the farm.|four fairy farmer
+The elephant is afraid of feathers.|elephant feather
+A wolf with a scarf played golf.|wolf scarf golf
+Phil the dolphin found a phone.|dolphin phone
+The giraffe ate the leaf off the roof.|giraffe leaf
+The firefighter fixed my waffle.|firefighter waffle
+*Four fine foxes found fifty-five feathers.|four fox feather
+*Fifi the fish flipped off the ferry for fun.|fish ferry
+*If a wolf and an elf play golf, the elf will laugh.|wolf elf golf
+*The farmer fell in the food. His friends laughed until five.|farmer laugh five
+@v
+Vera has a van.|van
+I love my violin.|love violin
+Give the dove a wave.|dove hello
+The vampire is very shy.|vampire
+Five gloves are in the vase.|five gloves vase
+Seven vests are in the oven!|seven vest
+Drive the van over the river.|van
+We have a video of the volcano.|video volcano
+The beaver gave Eve a clover.|beaver clover
+Dave never leaves olives for Eve.|olive
+Every villager loves to move to the music.|village music
+My velvet glove is very, very heavy.|glove
+*Seven clever beavers dived over heavy waves.|seven beaver wave
+*Vera's violin gives everyone in the valley a shiver.|violin
+*Every evening Vic visits the village with a van of vegetables.|van vegetables village
+*The volcano gave a shiver. Every villager moved over the river.|volcano village
+@th
+I think so.|think
+My thumb is thin.|thumb
+Thank you for the bath.|thank you bath
+Beth has a healthy tooth.|tooth
+I heard thunder on Thursday.|thunder
+A sloth has three teeth.|sloth three teeth
+Both thumbs go on the Earth.|thumb Earth
+I think the path goes north.|compass
+Keith threw something in the bath.|throw bath
+The mammoth is thirsty for broth.|mammoth soup
+Nothing is as thick as this thread.|thread
+It is Theo's fourth birthday this month.|birthday four
+*Three thin thieves thought a thousand thoughts.|three thought
+*Thirty-three thirsty panthers had a bath.|panther bath
+*The sloth has both thumbs in his mouth.|sloth thumb mouth
+*Beth lost a tooth on Thursday. She said thank you to the tooth fairy.|tooth thank you fairy
+@s
+I see a sock.|socks
+The sun is so nice.|sun
+The seal sat on my sandwich.|seal sandwich
+Sam has a horse and a mouse.|horse mouse
+A snake can not wear socks.|snake socks
+Miss Goose has a nice dress.|goose dress
+The bus goes past my house.|bus house
+Suzy sings a song to the seal.|seal music
+The dinosaur ate all the rice.|dinosaur rice
+The princess put ice in the soup.|princess ice soup
+On Sunday we sail across the sea.|boat
+A mouse sits inside the castle and sips juice.|mouse castle juice
+*Six silly seals sat in the sun singing songs.|six seal sun
+*Sally sells sixty sweet strawberries on Sunday.|strawberry
+*The horse raced past the house to see the circus.|horse house circus
+*The sun was setting. "Let us see the stars," said Sam.|sunset star
+@z
+The zebra is at the zoo.|zebra zoo
+Zip up your jeans.|zip jeans
+Zoe has zero keys.|zero key
+The bees buzz by my nose.|bee nose
+Please close the scissors.|scissors
+My eyes are as big as peas.|eyes peas
+Cheese makes the lizard sneeze.|cheese lizard sneeze
+The wizard loses his puzzles.|wizard puzzle
+These noodles are for the zebras.|noodles zebra
+Daisy has roses and bees by her window.|rose bee window
+The music was amazing at the museum.|music museum
+Freeze! There is a fuzzy bug on your glasses.|bug glasses
+*Zany zebras zoom in zigzags at the zoo.|zebra zoo
+*The lazy lizard dozes while the busy bees buzz.|lizard bee
+*These cheesy noodles please the noisy wizards.|cheese noodles wizard
+*Zack's zebra sneezes. His glasses fly over the roses.|zebra sneeze glasses rose
+@sh
+She has a new shoe.|shoe
+The shark is very shy.|shark
+Wash the shirt, please.|shirt
+I wish I had a ship.|ship
+The fish is in the dish.|fish dish
+Shh! The sheep is sleeping.|sheep
+Shake the brush and wash the shell.|paintbrush shell
+The chef made a mushroom dish.|chef mushroom
+A sheep should not wear shorts.|sheep shorts
+The shiny fish rushed past the ship.|fish ship
+She rushed to the shop for fresh sushi.|shop sushi
+Sasha wishes for a splash in the ocean.|splash wave
+*Shy sheep should share short shiny shells.|sheep shell
+*Shelly the shark shops for shoes she should not wear.|shark shoe
+*Shut the shop, wash the dish, and brush the sheep.|shop dish sheep
+*The ship shook in the splashing ocean. She rushed to the shore.|ship wave
+@ch
+I chose the cheese.|cheese
+Watch the chicken run.|chicken
+The chick is on a chair.|chick chair
+Each child has a peach.|child peach
+Reach out and catch the chocolate.|chocolate
+The witch has cherries for lunch.|witch cherries lunch
+The teacher can catch a chicken.|teacher chicken
+Which chair is the teacher's?|chair teacher
+Chop the chilli for the chicken lunch.|chilli lunch
+Charlie chased a chipmunk to the beach.|chipmunk beach
+Cheer for the children in the chess match!|child chess
+The champion chose a watch and a couch.|watch couch
+*Cheeky chicks chomp on chunky cheese.|chick cheese
+*Which witch watched the chipmunk munch lunch?|witch chipmunk lunch
+*Charlie chose a chair, a watch and a peach.|chair watch peach
+*The children chased the chicken. It chirped and marched to the kitchen.|child chicken
+@j
+Jump over the jar.|jar
+Jack has a magic gem.|gem
+Jane's jeans are huge.|jeans
+The jeep is on the bridge.|jeep bridge
+A jellyfish can not juggle.|jellyfish juggle
+The judge ate some jelly.|judge
+The giraffe likes orange juice.|giraffe orange juice
+The genie jumped out of the jar.|genie jar
+The gentle giant has a badge.|badge
+George put ginger in the fudge.|ginger
+Jenny keeps a hedgehog in her jacket.|hedgehog
+The jet flew over a giant orange.|jet orange
+*Jolly giraffes juggle giant jars of jam.|giraffe juggle jar
+*The judge jogged over the bridge in orange jeans.|judge bridge jeans
+*A genius genie can change a cabbage into a gem.|genie gem
+*Jack and Jane jumped in the jeep. They enjoyed a journey to the jungle.|jeep
+@l
+Look at the lion.|lion
+The ball fell on the bell.|ball bell
+Lola lost a little leaf.|leaf
+Call the little owl.|owl
+The llama has a long leg.|llama leg
+I like a lemon lollipop.|lemon lollipop
+The yellow balloon is full.|yellow balloon
+Lily will sell all the apples.|apple
+A snail and a whale told a tale.|snail whale
+The lobster is late for school.|lobster school
+The lizard likes to lick lollipops.|lizard lollipop
+Let Uncle Paul hold the little turtle.|turtle
+*Lucky little lions love lazy, long lunches.|lion lunch
+*Eleven elephants leaned on the yellow wall.|elephant yellow
+*The small owl fell asleep on a pile of wool.|owl yarn
+*Luke looked at the lake. A little fish leapt in the cool water.|fish water
+@r
+The rabbit runs.|rabbit run
+I can ride a rocket.|rocket
+The robot is very red.|robot red
+Run out of the rain!|run rain
+Ruby has a ring and a ribbon.|ring ribbon
+The rhino wrote a story.|rhino write
+The parrot is sorry for the carrot.|parrot carrot
+Read the rest of the story to Rory.|book
+The fairy rides a very red rooster.|fairy rooster
+Roll the rock to the right of the road.|rock road
+The raccoon ran around the rose garden.|raccoon rose garden
+The giraffe wore a mirror and a sari.|giraffe mirror sari
+*Rory the red rhino rarely rides a rickety rocket.|rhino rocket
+*Ruby the robot rarely runs in the rain.|robot run rain
+*Every morning the parrot races the rooster around the road.|parrot rooster road
+*The rabbit read a really hard riddle. The raccoon got it right.|rabbit raccoon
+@w
+We want water.|water
+One worm is wet.|one worm
+Where is the white whale?|white whale
+The wolf will walk away.|wolf walk
+Which waffle would you want?|waffle
+Wash the wheel with warm water.|wheel water
+Wave to the wizard in the window.|wizard window
+The witch has a wonderful wand.|witch wand
+We watched a whale wave its tail.|whale
+A woman walked away with my watch.|woman walk watch
+Will wears wool on windy Wednesdays.|yarn wind
+The spider's web was wide and wonderful.|web
+*Wet white whales went west on Wednesday.|whale
+*Why would a worm want a watch?|worm watch
+*One wise wizard woke up with a wet waffle on his wand.|wizard waffle wand
+*The wolf went walking. He wished for warm weather and watermelon.|wolf walk watermelon
+@y
+Yes, you can!|yes you
+Your yo-yo is yellow.|yo-yo yellow
+Did you yawn yesterday?|yawn
+The unicorn is young.|unicorn
+You can use my yo-yo.|you yo-yo
+Yell if you are young!|shout
+I am not yawning yet.|yawn
+Yellow yogurt is yummy.|yellow yummy
+Your yarn is in my yard.|yarn
+Yoga is good for you and your unicorn.|yoga unicorn
+The onion made you yell yesterday.|onion shout
+You and your uncle used a yellow canoe.|yellow canoe
+*You yelled at the yellow yo-yo yesterday.|yellow yo-yo
+*A young unicorn yawned and used your yoga mat.|unicorn yawn yoga
+*Yes, yes, yes! You can use your yummy yellow yogurt.|yes yummy
+*Are you up yet? Your yo-yo is in the yard with the yellow yarn.|yo-yo yarn
+@h
+Hello, horse!|hello horse
+He has a hat.|hat
+Help! My hand is hot.|hand hot
+The hippo is hungry.|hippo
+Who hid in my house?|house
+Hold the hammer, Henry.|hammer
+How high can a horse hop?|horse
+The hedgehog is happy here.|hedgehog happy
+Harry the hamster hides his honey.|hamster honey
+The ghost had a hole in his hat.|ghost hole hat
+The hero has a helicopter.|hero helicopter
+Hannah hid a huge heart behind the hut.|heart hut
+*Happy hippos hop over heavy houses.|happy hippo house
+*Henry has half a head of hair and a huge hat.|hat
+*Hannah's hamster has hiccups behind the house.|hamster house
+*Who helped the hedgehog home? The horse did. He had a helicopter.|hedgehog horse helicopter
+@sbl
+Stop at the star.|stop star
+The snail is so slow.|snail
+Smile at the snowman.|smile snowman
+A spider has a spoon.|spider spoon
+The skunk can skate.|skunk skate
+A swan swam past my sled.|swan
+The spy lost his stripy scarf.|spy scarf
+Sleepy Stan slept on the steps.|sleep
+The squid squirted the scooter.|squid scooter
+A small spaceship stopped at school.|spaceship school
+My sister spilled spaghetti on the stairs.|spaghetti
+Snakes never sneeze on snowy streets.|snake sneeze snow
+*Six sleepy snails slid slowly down the steep slide.|six snail slide
+*The smart spider spun a sparkly star.|spider star
+*Stan the swan swam in a stripy swimsuit.|swan swimsuit
+*Stella stood still. A small snowflake stuck to her scarf.|snowflake scarf
+@lbl
+The clock is black.|clock black
+A blue plane can fly.|blue plane
+Clap for the clown.|clap clown
+The flag is on the plate.|flag plate
+Please glue my glasses.|glasses
+The flamingo plays the flute.|flamingo flute
+A fly slept on my glove.|fly glove
+Blow the clouds off the planet.|cloud planet
+The clever sloth climbed slowly.|sloth climb
+Flo placed flowers on the globe.|flower globe
+Plant the clover close to the slide.|clover slide
+The clumsy clown slipped on a plum.|clown
+*Clever clowns clap and play blue flutes.|clown flute
+*Fluffy black clouds float slowly over the playground.|cloud
+*Please place the plain blue plates by the plants.|plate plant
+*Blake climbed the cliff. He planted a flag and clapped.|climb flag clap
+@rbl
+The frog is green.|frog green
+A crab can not drive.|crab drive
+Bring the bread, Grandpa.|bread grandpa
+Three dragons cried.|three dragon cry
+The train is in front.|train
+Draw a tree with a crayon.|tree crayon
+The princess tripped on her dress.|princess dress
+The truck dropped a trumpet.|truck trumpet
+The prince broke the bridge.|prince bridge
+Grandma drives a crazy green tractor.|grandma tractor
+Fred threw a crown across the track.|crown track
+The crow tried to drink the cream.|crow
+*Three green frogs crossed the creek on a truck.|three frog truck
+*Brave Brenda brought brown bread for breakfast.|bread
+*A grumpy dragon dreamed of great green grapes.|dragon grapes
+*The train crossed the bridge. A crowd of crabs cried, "Bravo!"|train bridge crab

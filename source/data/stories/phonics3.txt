@@ -1,0 +1,192 @@
+# oa | Goat's Boat | phon:oa | boat
+~ river: goat@30*1.3 toolbox@52 wood@70 sun@84,64
+Goat loved to float. So Goat made a boat. She made it out of an old oak door, and she gave it a good coat of paint. [w:"Now,"] said Goat, [w:"will it float?"]
+> Will it float? Will it float?
+~ river: canoe@50*2 goat@50,16*1.1 sparkles@74,50
+It did float! Goat was so happy that she wrote a note. It said, all aboard my boat! She stuck it on a post by the road.
+~ river: canoe@56*2 goat@56,16*1.1 frog@22*1.1 suitcase=luggage@36*.9
+First came Toad. He had a load of soap. [m:"Can I come on your boat? I am going up the coast to sell my soap."] [w:"Hop on!"] said Goat. The boat went down a bit.
+> Will it float? Will it float?
+~ river: canoe@60*2 goat@66,16*1 frog@54,16*.9 polar-bear@22*1.5 coat@40
+Next came Bear. He had a long, thick coat, and a loaf of toast. [b:"I have a sore throat,"] he croaked. [b:"I need the sea air."] [w:"Hop on!"] said Goat. The boat went down a lot.
+> Will it float? Will it float?
+~ river: canoe@60*2 goat@70,16*1 frog@52,16*.8 polar-bear@60,18*1.1 gorilla@20*1.4 coal=bucket@36
+Then came Gorilla, with a sack of coal and a cello. Then came a foal, and an oboe band. [w:"Hop on!"] said Goat. The water was right up at the top of the boat. The toast was starting to soak.
+~ river: canoe@50,-4*2.2 polar-bear@50,14*1.1 goat@64,12*.9 gorilla@36,14*1.1 frog@74,10*.8 honeybee@50,66*.7
+Nobody moved. Nobody dared to moan. And the boat did float, just. Then a very small moth flew over the road. [s:"Is there room for me?"] she said. She sat down on Goat's nose.
+> Oh no! Will it float?
+~ river: canoe@50,-20*2.2 bubbles@30,20*1.2 bubbles@66,30*1.2 polar-bear@28,4*1.1 gorilla@74,4*1.1
+Glug! The boat went down like a stone. Splash, splosh, splash! Bear was afloat on his back. Gorilla was afloat in his cello. Goat blew a bubble. [w:"I did not know that a moth could be so heavy,"] she said.
+~ river: frog@30,6*1 lotion-bottle@50,4 bubbles@36,44*1.3 bubbles@60,50*1.5 bubbles@80,40*1.2 goat@72,4*1
+Then Toad began to jump up and down. [m:"My soap! My soap is afloat!"] The river was full of foam. It was white and soapy and as high as a house. It lifted them all up, and it carried them down to the coast.
+~ beach: goat@26*1.2 polar-bear@50*1.5 frog@70*1 gorilla@86*1.4 sparkles@50,64
+They landed on the beach in a big, soapy heap. They were very wet. They were very clean. [b:"That was the best boat trip of my life,"] said Bear. [w:"Good,"] said Goat. [w:"Next time, I will make a bigger boat. And no moths."]
+> Soap can float! Soap can float!
+? What was Goat's boat made of? | door | chocolate-bar | paper=newspaper
+? Who was the last to get on? | butterfly | polar-bear | gorilla
+? What floated them to the beach? | lotion-bottle | balloon | duck
+
+# oo | Goose on the Moon | phon:oo | moon
+~ farm +night: goose@40*1.3 full-moon@76,60*1.5 broom@60
+Goose was a very tidy goose. She swept her room every day at noon. One night, she looked up at the moon. [w:"Ooh, look at that!"] said Goose. [w:"The moon has spots on it. It needs a good clean."]
+~ farm +night: goose@30*1.2 rocket@62*1.7 broom@80 spoon@48*.7
+[w:"I will be back by noon,"] she told the rooster. She took her broom, a scoop, and some food. She got in a rocket shaped like a boot.
+> Zoom, zoom, to the moon!
+~ space: rocket@44,30*1.6 goose@44,48*.6 comet@80,60 ringed-planet@20,56*1.2 star@66,20*.6
+Zoom! She flew past the clouds. She flew past a balloon. She looped the loop, and she looped it again, because it made her tummy feel so good.
+> Zoom, zoom, to the moon!
+~ moon: goose@36*1.3 rocket@78*1.5 globe-showing-europe-africa@18,62*1.1
+Goose stood on the moon. It was cool, and it was smooth, and it was very, very dusty. [w:"Oooh,"] said Goose. [w:"This will take more than one broom."] But she took a deep breath, and she began to swoosh.
+> Swoosh, swoosh, sweep the moon!
+~ moon: goose@44*1.2 broom@56,6*1.1 dashing-away@72,20 hole@24
+She swept all afternoon. She swept the dust out of the holes. She swept behind the rocks. Then her broom went, boop! It poked something soft. [s:"Ouch!"] said the something.
+~ moon: goose@30*1.2 alien-monster@60*1.1 alien@78*1.1 red-exclamation-mark@60,46*.7
+Out of a hole came a moon goon. He was blue. Then out came two more, then a whole troop. They did not look cross. They looked gloomy. [s:"You are sweeping up our food,"] they said. [s:"We eat dust."]
+~ moon: goose@30*1.2 alien-monster@56*1 alien@72*1 pot-of-food@44*.8 spoon@86*.8
+[w:"You eat dust? You poor things!"] said Goose. She took out her spoons, and she cooked them all noodle soup. The moon goons took one small spoonful. Their mouths made a big, round O. [s:"Ooooh!"]
+> Ooh! Ooh! That is good food!
+~ moon: goose@36*1.2 alien-monster@56,14*1 alien@72,8*1 musical-notes@50,60 musical-note@84,50
+So the goons took the broom. They swept, and she cooked. Then they had a party, and they danced to a moon tune. By noon, the moon was so clean that it shone like a new spoon.
+~ farm +night: goose@30*1.2 full-moon@74,56*2 rooster@52*1 sparkles@74,60*1.4
+Goose flew home. That night, everyone on the farm looked up. [m:"Ooh! The moon is so bright!"] said the rooster. Goose just smiled. And if you look very, very closely, you may see one tiny blue goon, with one tiny broom.
+> Good night, moon! Good night, goose!
+? What did Goose take to the moon? | broom | umbrella | drum
+? What did the moon goons eat before? | dust=dashing-away | cheese-wedge | cookie
+? What did Goose cook for them? | pot-of-food | pizza | french-fries
+
+# ar | A Car to Mars | phon:ar | car
+~ town +night: racing-car@50*1.6 girl@24*1.3 star@78,62*.8
+Carla had a car. It was not a smart car. It was made from a cart, and a jam jar, and part of an old guitar. But that car could go far. [k:"I will drive to the stars!"] said Carla.
+> How far? Far, far, far!
+~ space: racing-car@40,30*1.4 girl@40,48*.7 dashing-away@18,30 glowing-star@72,60*.8 glowing-star@86,34*.6 globe-showing-americas=globe-showing-europe-africa@14,-10*1.4
+She started it up in the yard, in the dark. Vroom! It went up past the park. It went up past the larks. Soon, the farm was as small as a marble.
+> How far? Far, far, far!
+~ space: racing-car@36,26*1.4 girl@36,44*.7 red-circle@78,40*2 satellite@18,60
+First, she got to the moon. [k:"Not far enough,"] said Carla. Next, she got to a bright red planet. It had a sign that said, Mars. Please park your car. So she parked.
+~ desert: racing-car@22*1.3 girl@38*1.2 red-exclamation-mark@60,40*.7 alien@78*1.3
+On Mars, it was hard to breathe, so she put the jam jar on her head. Something was in the dark. Bark! Bark! Bark! [k:"That is a dog,"] said Carla. [k:"But are there dogs on Mars?"]
+~ desert: girl@24*1.2 alien@54*1.3 dog-face@74*1.1 zzz=musical-note@74,44*.6
+It was not a dog. It was a Martian called Bart, and he had a Martian pet called Shark. Shark had a long tail and a loud bark. [b:"Argh!"] said Bart. That means hello on Mars.
+> Argh! Argh! Hello, Mars!
+~ desert: girl@24*1.2 alien@50*1.3 crying-face@50,56*.7 birthday-cake@74*.9
+Bart looked very sad. It was the day of his party. He had balloons. He had cards. He had an iced tart. But no one had come. Mars is just too far. [b:"It is hard,"] said Bart, [b:"to be a Martian on your own."]
+~ desert: girl@30*1.2 guitar@48*1.1 alien@68*1.3 musical-notes@50,56 dog-face@86*1
+Carla ran to her car. She pulled off the part that was a guitar. Then she sang the loudest party song from here to the stars. Bart clapped with all of his arms. Shark barked along.
+> Sing a song! Ha, ha, ha, Mars!
+~ desert: girl@26*1.1 alien@46*1.2 dog-face@62*1 balloon@80*1.2 birthday-cake@92*.8 shooting-star@20,64
+They played party games in the dark. They ate the tart. They had a race from the car to the far side of a crater. Bart laughed so hard that both of his hearts went, thump, thump, thump.
+~ space: racing-car@50,30*1.6 girl@44,50*.7 dog-face@57,50*.6 red-circle@84,50*1.6 two-hearts@20,50*.7
+[k:"I must start for home,"] said Carla. [k:"But I will come back next March!"] Up went the car, with a wave from Bart. Halfway home, she heard it, right behind her seat. Bark! Bark! Bark! [k:"Oh dear, Shark!"]
+> How far? Not far now!
+? What was Carla's car made from? | guitar | piano | drum
+? What does argh mean on Mars? | waving-hand | stop-sign | sleeping-face
+? Who was hiding in the car? | dog-face | black-cat | alien
+
+# a_e | Snake Bakes a Cake | phon:a_e | cake
+~ kitchen: snake@44*1.4 bowl-with-spoon@70 egg@84*.7
+Snake woke up late. It was the day of the big bake sale. [k:"I will bake a cake!"] said Snake. There was just one small problem. A snake has no hands.
+> Shake, shake, bake a cake!
+~ kitchen: snake@40*1.4 egg@64*.9 egg@76,14*.8 sweat-droplets@70,30*.7
+Snake held an egg in his tail. He gave it a shake. Splat! It hit the plate. He gave the next one a shake. Splat! It hit the gate. In the end, he put the eggs in shell and all.
+~ kitchen +fog: snake@50*1.4 bucket@74*1.1 dashing-away@30,40*1.2
+Then he shook in the flour. He shook and he shook. It made such a haze that you could not see the kitchen. Now he was a white snake, from his face to the end of his tail.
+> Shake, shake, bake a cake!
+~ kitchen: snake@44*1.4 cooking@72*1.1 red-exclamation-mark@50,46*.7 hourglass-done@88*.9
+He laid the cake in the oven. [k:"Now I must wait,"] said Snake. But it was hot in the kitchen, and the cake smelled great. Snake lay down with his chin on a plate. He made one big mistake. He did not stay awake.
+~ kitchen +fog: snake@40*1.4 fire@72*1.2 dashing-away@72,46*1.2
+Beep! Beep! Beep! Snake woke up. There was smoke in the place! He took out the cake with a rake. It was black. It was flat. It was the same shape as a skate. [k:"I hate this cake,"] said Snake.
+~ kitchen: snake@40*1.4 custard@66*.9 pancakes@84 loudly-crying-face=crying-face@40,50*.6
+He made one more. That one had salt in it by mistake. He made one more. That one ran away down the drain. It was ten to eight, and the sale was at eight! Snake put his face in the icing, and he cried.
+> Oh, for goodness sake! No cake!
+~ kitchen: snail@24*1 snake@56*1.6 strawberry@50,30*.6 candle@66,30*.6 sparkles@80,44
+Snail came in. She looked at the plate. Snake was all curled up on it, round and round and round. He was white with flour, and pink with icing. [w:"Snake!"] said Snail. [w:"You made it! What an amazing cake!"]
+~ stage: snake@50,10*1.5 1st-place-medal@70,30*.8 pig@20*1.2 rabbit@84*1.2 hugging-face=star-struck@20,56*.6
+Snail took the plate to the sale, before Snake could say a thing. Everyone came to gaze at it. [b:"It is so lifelike!"] said Pig. The judge gave it first place. Then Pig came close with a fork. [b:"May I taste it?"]
+~ stage: snake@50,20*1.6 pig@22*1.2 rabbit@80*1.2 red-exclamation-mark@34,50*.7 fork-and-knife@12,14*.7
+[k:"Wait!"] said the cake. Pig fainted. Rabbit ran three times around the lake. Snake got to keep his prize, but he had to say sorry to Pig. So he baked him a cake. It was awful. Pig ate the lot.
+> Shake, shake, bake a cake!
+? Why was it hard for Snake to bake? | raised-hand | nose | ear
+? What went wrong with the first cake? | fire | ice | bee
+? What did Snail think Snake was? | birthday-cake | hat | rope=knot
+
+# i_e | Mice on a Bike | phon:i_e | bike
+~ town: bicycle@56*1.7 mouse@20*.9 mouse@32*.9 mouse@84*.9
+Five white mice found a bike. It was a fine bike, but it was the wrong size. It was a bike for a giant. Or, at least, for a child of nine. [s:"If we all try,"] said the mice, [s:"we can ride it."]
+> Hold on tight! Ride, mice, ride!
+~ town: bicycle@50*1.8 mouse@38,42*.7 mouse@50,46*.7 mouse@62,42*.7 mouse@42,4*.7 mouse@60,4*.7
+Two mice sat on the pedals. Two mice held the bars. And the last mouse, whose name was Clive, sat on the bell. Ting! [s:"That is my job,"] said Clive. [s:"I am the bell."]
+~ hill: bicycle@50,16*1.6 mouse@42,44*.6 mouse@52,46*.6 mouse@60,42*.6 dashing-away@24,20
+At first, it was quite nice. The sun did shine. The bike went in a fine, straight line. Then they got to the top of a hill, and it was a very wide, very high hill.
+> Hold on tight! Ride, mice, ride!
+~ road: bicycle@60*1.7 mouse@52,34*.6 mouse@62,38*.6 mouse@70,34*.6 dashing-away@36 dashing-away@24,14*.8 red-exclamation-mark@84,50*.7
+Whee! They went down at a mile a minute. [s:"Where are the brakes?"] cried the mice. The brakes were on the bars, and the bars were a very long way up. [s:"Ting!"] said Clive. It did not help.
+~ road: bicycle@60*1.6 mouse@54,32*.6 mouse@66,34*.6 black-cat@20*1.4 lime=lemon@80*.7 lemon@90*.7
+They went right by a man with nine limes. They went right by a cat with a slice of pie. The cat had a think. Pie is nice. But mice are nicer! The cat ran after the bike.
+> Hold on tight! Ride, mice, ride!
+~ hill: bicycle@46,14*1.5 mouse@40,42*.6 mouse@52,44*.6 kite@74,62*1.3 black-cat@14*1.3
+Then, whoosh! They ran into the line of a kite. The kite was bright, and the wind was wild. The line got tied to the bike. And the bike, with five mice, began to rise!
+~ sky: bicycle@50,20*1.4 mouse@44,44*.6 mouse@55,46*.6 kite@64,66*1.3 cloud@20,30*1.2 cloud@84,16*1.2
+They had to hide their eyes. Then Clive had a look. [s:"Oh my,"] said Clive. [s:"We are flying!"] They could see for miles and miles. They saw the white tops of the mountains, and the tide, and one tiny, cross cat.
+> High, high, up in the sky!
+~ town +night: bicycle@50*1.7 mouse@44,34*.6 mouse@56,36*.6 kite@72,14*.9 crescent-moon@18,62
+They came down at night time, as light as a feather, right outside their own front door. The kite sat down beside them with a sigh. Not one mouse had a bump. Not one mouse had a bite.
+~ room +night: mouse@20*.9 mouse@34*.9 mouse@48*.9 mouse@62*.9 mouse@80*1 bell@80,34*.8 pie@50,34*.8
+That night, they all had a slice of pie. [s:"Tomorrow,"] said one, [s:"shall we try the car?"] [s:"No!"] cried the rest. But deep in the night, from Clive's side of the bed, came a tiny, happy sound. [s:"Ting!"]
+> Good night, mice! Sleep tight!
+? How many mice were on the bike? | keycap-5 | keycap-2 | keycap-9
+? What was Clive's job? | bell | wheel | kite
+? What lifted the bike up in the sky? | kite | balloon | bird
+
+# o_e | Who Is on the Bone Phone? | phon:o_e | bone
+~ field: mouse=mole:badger@44*1.2 hole@68*1 bone@24
+Mole lived in a hole. It was a {cosy|cozy} hole, but he was all alone. One day, he poked his nose up and he found a bone. It was a long bone. It was shaped just like a phone.
+~ cave: badger@44*1.3 bone@58,30*.9 speech-balloon@72,50
+[m:"I will phone someone,"] said Mole. He held the bone up to his ear. [m:"Hello? This is Mole. I am at home. Is anyone home?"] Of course, no one spoke. It was a bone.
+> Hello? Hello? Who is on the phone?
+~ cave: badger@36*1.3 bone@50,28*.9 red-exclamation-mark@66,50*.7
+Mole phoned his bone every day. He told it jokes. He told it what he had for lunch. And then, one day, it spoke! [b:"Hello?"] said the bone. Mole froze.
+> Hello? Hello? Who is on the phone?
+~ cave: badger@40*1.3 bone@54,28*.9 musical-notes@76,52
+[m:"This is Mole,"] said Mole. [b:"I hope you are well, Mole,"] said the bone in a low, slow tone. [m:"I am now,"] said Mole. He was so happy that his toes glowed.
+~ cave: badger@40*1.3 bone@54,28*.9 thought-balloon@74,50*1.1 rose@20
+From then on, they spoke every day. The bone told Mole all about the big wide world. It told him about roses, and snow, and the smell of toast. [m:"I wish I could see it,"] said Mole. [m:"But I do not go out on my own."]
+~ cave: badger@40*1.3 bone@54,28*.9 red-question-mark@74,50*.9
+[m:"May I ask you something?"] said Mole. [m:"What is it like, to be a bone?"] There was a long pause. [b:"A bone?"] said the bone. [b:"I am not a bone. I am a dog called Rover. And you, I suppose, are the one who stole my bone!"]
+> Oh no! Oh no! It is Rover's bone!
+~ cave: badger@34*1.2 bone@46 hole@74,50*1 dog-face@74,48*.9
+Mole looked up. There, at the top of the hole, was one big brown nose. Rover had been there the whole time! He had been trying to dig up his bone, and he had heard Mole say hello. It seemed rude not to say hello back.
+~ field: badger@34*1.2 dog@66*1.4 bone@50*.9
+[m:"I am so sorry,"] said Mole. [m:"Here is your bone. I suppose you will go home now."] Rover looked at the bone. Rover looked at Mole. He broke... into a big smile. [b:"Bones are nice,"] said Rover. [b:"But I can't tell jokes to a bone."]
+~ field: badger@38*1.2 dog@60*1.4 rose@14 rose@84 red-heart@50,56*.7 snow=sun@84,64
+So Rover showed Mole the roses. He showed him the road, and the rope swing, and the smell of toast. And the bone? They chose to leave it in the hole. You never know who might phone.
+> Hello? Hello? Friends on the phone!
+? What did Mole use for a phone? | bone | banana | shoe=running-shoe
+? Who was really talking? | dog-face | bone | owl
+? What did Rover show to Mole? | rose | moon=full-moon | fish
+
+# u_e | The Huge Blue Cube | phon:u_e | ice
+~ field: ice@50*2.2 horse=mule:donkey@18*1.3 sparkles@50,64
+In the middle of June, a huge blue cube fell out of the sky. Boom! It landed in Luke the mule's field. It was as big as a house. It was as smooth as a tune.
+> What is in the huge blue cube?
+~ field: ice@56*2.2 donkey@16*1.2 musical-notes@56,66
+Luke put his ear on the cube. It was cool. And it was humming a cute little tune. Hmm, hmm, hmm, hmm. [m:"How unusual,"] said Luke.
+~ field: ice@60*2.2 pig@22*1.2 goat@36*1.1 donkey@8*1.1
+Everyone came to look. [b:"It is an ice cube,"] said Pig, [b:"from a giant's drink."] [w:"It is a dice,"] said Goat. [w:"But some rude person has pinched the dots."] No one knew the truth.
+> What is in the huge blue cube?
+~ field: ice@60*2.2 hammer@36,20 pig@20*1.2 prune=grapes@84*.8
+Pig hit it with a hammer. Boing! Goat used a tube of glue and a very long prune. Do not ask me why. It was no use. The cube did not open. It just hummed its tune.
+~ field: ice@60*2.2 rooster@24*1.2 loudspeaker=megaphone@38,20 red-exclamation-mark@14,46*.7
+The rooster was in a bad mood. [m:"I refuse to live next to a rude, humming cube! I am going to make a fuss!"] He crowed at it. He crowed for an hour. The cube went quiet. Then, very softly, it began to cry.
+> Do not be rude to the cube!
+~ field +night: ice@60*2.2 donkey@28*1.3 crescent-moon@16,64 sweat-droplets@74,30*.7
+That night, only Luke stayed. He felt sorry for the cube. [m:"I am not much use,"] said Luke. [m:"I can't use tools. But I do know one tune."] And Luke began to hum. Hmm, hmm, hmm, hmm.
+~ field +night: ice@60*2.2 donkey@24*1.3 musical-notes@24,56 musical-notes@60,66 sparkles@80,44
+The cube stopped crying. Hmm, hmm, hmm, hmm, it hummed. Luke hummed the next bit. The cube hummed the bit after that. It was a perfect duet. And with the very last note, the huge blue cube went... click.
+~ field +night: ice@72*1.4 alien@44*1.2 alien-monster@58*.9 donkey@20*1.3
+A door slid open. Out came a cute blue creature with a flute. Behind her came a few more, and they had tubas, and a lute. [s:"Excuse us,"] she said. [s:"We are on a music tour. We got confused, and we took the wrong route."]
+~ field +night: alien@50,4*1.1 alien-monster@64,4*.9 donkey@30*1.3 pig@84*1.1 goat@14*1 musical-notes@50,58 confetti-ball@72,60*.8
+So they put on a huge show, right there in the field, under the June moon. Luke hummed. The cube hummed. Even the rooster tapped his foot. [s:"You must join our group,"] said the blue creature. And that is how a mule got to go on tour in a cube.
+> Hum, hum, hum, a cute blue tune!
+? What fell out of the sky? | ice | star=glowing-star | apple=red-apple
+? Who made the cube cry? | rooster | donkey | pig
+? What made the cube open? | musical-notes | hammer | key

@@ -43,7 +43,7 @@ export function Mouth({ v = 0, x = 0, y = 0, s = 1, lip = null }) {
     case 3: m = <g>{hole(19, 9)}<rect x="-14" y="-9" width="28" height="7" rx="3" fill={W} /><path d="M-11 0 Q0 -4 11 0 L10 12 Q0 19 -10 12Z" fill={T} stroke="#D94C6E" strokeWidth="2" /></g>; break
     case 4: m = <g>{hole(18, 11)}<rect x="-13" y="-11" width="26" height="7" rx="3" fill={W} /><path d="M-9 11 Q-10 -4 0 -5 Q10 -4 9 11Z" fill={T} /></g>; break
     case 5: m = <g><rect x="-21" y="-9" width="42" height="18" rx="8" fill={W} {...st} /><path d="M-19 0 H19" stroke="#B9C2D8" strokeWidth="2.4" /><path d="M-10 -7V7M0 -7V7M10 -7V7" stroke="#DCE1EE" strokeWidth="1.6" /></g>; break
-    case 6: m = <g><rect x="-14" y="-12" width="28" height="24" rx="12" fill={D} {...st} strokeWidth="6" /><rect x="-9" y="-9" width="18" height="7" rx="3" fill={W} /><rect x="-8" y="3" width="16" height="5" rx="2.5" fill={W} /></g>; break
+    case 6: m = <g><rect x="-14" y="-12" width="28" height="24" rx="12" fill={D} {...st} strokeWidth="6" /><rect x="-9.5" y="-8.5" width="19" height="8" rx="2.5" fill={W} /><rect x="-9" y="1" width="18" height="7" rx="2.5" fill={W} /></g>; break
     case 7: m = <g>{hole(17, 13, 13)}<path d="M-13 9 Q0 -5 13 9 Q8 13 0 13 Q-8 13 -13 9Z" fill={T} /></g>; break
     case 8: m = <g><rect x="-15" y="-11" width="30" height="22" rx="11" fill={D} {...st} strokeWidth="5" /><rect x="-9" y="-10" width="18" height="5" rx="2.5" fill={W} /><path d="M-9 8 Q0 -2 9 8 Q0 12 -9 8Z" fill={T} /></g>; break
     case 9: m = <ellipse rx="9" ry="9.5" fill={D} {...st} strokeWidth="6.4" />; break

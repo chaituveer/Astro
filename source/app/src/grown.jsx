@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { LuX, LuCheck, LuCopy, LuTrash2, LuVolume2, LuDownload, LuMic, LuChevronDown, LuArrowRight, LuLock } from 'react-icons/lu'
 import { useS, set, get, friend, patchFriend, stageOf, wipe } from './store.js'
-import { FRIENDS, FR, LEVELS, levelsFor, minLevel, tx, word, wordsFor, ui, shuffle, STORIES } from './data.js'
+import { FRIENDS, FR, LEVELS, levelsFor, startLevel, tx, word, wordsFor, ui, shuffle, STORIES } from './data.js'
 import { Round, Pill, Pic, useLater } from './ui.jsx'
 import { Friend } from './friends.jsx'
 import { MouthSide, MouthFront } from './mouth.jsx'
@@ -24,7 +24,7 @@ const Sw = ({ k, t, d, on }) => <label className="sw"><input type="checkbox" che
 export function Grown({ onHome, onCheck, onLang }) {
   const st = useS(), f = FR[st.sid || 's'], fr = friend(st, st.sid || 's'), [copied, setCopied] = useState(''), [sure, setSure] = useState(''), m = useMic(), off = useOffline(), inst = useInstall(), log = st.log, last = log.slice(-12), week = new Set(log.filter(e => Date.now() - new Date(e.d + 'T12:00').getTime() < 7.5 * 864e5).map(e => e.d)).size, tries = log.reduce((a, e) => a + e.n + (e.x || 0), 0), top = Math.max(20, ...last.map(e => e.n + (e.x || 0)))
   const csv = 'Date,Sound,Level,Tries,Extra tries in games,Clear,Nearly,Try again,Clear %,How it sounded,Minutes,Finished\n' + log.map(e => [e.d, `"${String(e.s).replace(/"/g, '""')}"`, e.lv ? `"${e.lv}"` : '', e.n, e.x || 0, e.got, e.close, e.again, pct(e) ?? '', FEEL[e.feel] || '', Math.max(1, Math.round(e.sec / 60)), e.full ? 'yes' : 'no'].join(',')).join('\n')
-  const lv = levelsFor(st.sid || 's'), cur = LEVELS[fr.lv || minLevel(st.sid || 's')] ? (fr.lv || minLevel(st.sid || 's')) : 1
+  const lv = levelsFor(st.sid || 's'), cur = lv.includes(fr.lv) ? fr.lv : startLevel(st.sid || 's')
   return <div className="grown"><header><h1>For grown-ups</h1><button type="button" className="x" aria-label="Close" onClick={() => { sfx('back'); onHome() }}><LuX size={26} strokeWidth={3} /></button></header>
     <main>
       <section className="block two"><div className="now"><div style={{ width: 110 }}><Friend id={f.id} stage={stageOf(fr.xp)} /></div><div><h2>Practising: {gn(f)}</h2><p>{f.n}, the {f.nick}. {fr.xp ? `${fr.xp} ${fr.xp === 1 ? 'adventure' : 'adventures'} finished.` : 'Not started yet.'}</p></div></div>

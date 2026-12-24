@@ -3,7 +3,7 @@ import sys,json
 from playwright.sync_api import sync_playwright
 SIZES={'phone':(390,844),'tablet':(1180,820),'tabletp':(820,1180),'laptop':(1440,900),'small':(360,640),'phonel':(844,390)}
 def store(**k):
-    s=dict(v=3,acc='us',accSet=True,sid='s',fr={'s':dict(xp=3,lv=1,up=0,seen={})},stars=0,stk=[],log=[],lock=False,quiet=True,sfx=True,score=False,breakMin=20,last='',days=0,games={},read={},mic='no',big=True); s.update(k); return s
+    s=dict(v=3,acc='us',accSet=True,sid='s',fr={'s':dict(xp=3,lv=1,up=0,seen={})},stars=0,stk=[],log=[],lock=False,quiet=True,sfx=True,score=False,breakMin=20,last='',days=0,games={},read={},mic='no',big=True,fix=1); s.update(k); return s
 def run(size,steps,st=None,out='shots',prefix='',mic=False):
     w,h=SIZES[size]
     with sync_playwright() as p:

@@ -288,3 +288,5 @@ img{-webkit-user-drag:none}
 /* the turtle looks the way he walks */
 .walker .pic{scale:-1 1}
 .short .picker{padding-bottom:calc(var(--u)*2.2)}.short .picks .turts{height:calc(var(--u)*9)}.short .picks .bigcard b{line-height:1.05}
+/* in a low window the path is drawn higher, so the button for the next game never covers Astro's feet */
+.short .pathway .stone,.short .pathway .wanderer{margin-top:calc(var(--u)*-5)}.short .pathway .trail{translate:0 calc(var(--u)*-5)}

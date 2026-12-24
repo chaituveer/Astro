@@ -18,7 +18,10 @@ export function wordsFor(sid, pos) {
   return cache[key] = WORDS.map((_, i) => word(i)).filter(w => (w.pl[sid] || '').includes(pos))
 }
 export const levelsFor = sid => LEVELS.map((l, i) => i).filter(i => { const l = LEVELS[i].id; return l === 'snd' || l === 'phr' || l === 'sen' || l === 'hard' || wordsFor(sid, l).length >= 4 })
-export const minLevel = sid => levelsFor(sid).find(i => i > 0)
+/* a level with only a handful of words is there to choose by hand, but nobody is sent to it: it would be the same few words again and again */
+const roomy = (sid, i) => i === 0 || i > 3 || wordsFor(sid, LEVELS[i].id).length >= 8
+export const startLevel = sid => levelsFor(sid).find(i => i > 0 && roomy(sid, i))
+export const nextLevel = (sid, lv, by) => { const L = levelsFor(sid).filter(i => i === lv || roomy(sid, i)); return L[Math.max(0, Math.min(L.length - 1, L.indexOf(lv) + by))] }
 const R = () => Math.random()
 export const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1));[a[i], a[j]] = [a[j], a[i]] } return a }
 export const pick = a => a[Math.floor(R() * a.length)]

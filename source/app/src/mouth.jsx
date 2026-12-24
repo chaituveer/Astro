@@ -7,17 +7,19 @@ import { useFrames, useMic } from './mic.js'
 import { FR, soundItems, tx } from './data.js'
 import { l, g, RAMP, Mouth } from './paint.jsx'
 /* A side view of the mouth, drawn from numbers so it can move.
-   t = tongue (back, middle, front, tip), lip = [gap, push forward, lower lip up to teeth], nose = air through the nose, voice = throat buzzes, air = where air comes out */
+   t = tongue (back, middle, front, tip), lip = [gap, push forward, lower lip up to teeth], jaw = how far the lower teeth drop (-17: the teeth meet), nose = air through the nose, voice = throat buzzes, air = where air comes out */
 const REST = [[196, 178], [164, 168], [130, 176], [107, 187]]
+const TIP = [[196, 180], [160, 171], [124, 141], [106, 139]] /* the tip touches the bumpy ridge behind the top teeth */
 export const SHAPE = {
   p: { t: REST, lip: [0, 0, 0], stop: 1 }, b: { t: REST, lip: [0, 0, 0], voice: 1, stop: 1 }, m: { t: REST, lip: [0, 0, 0], voice: 1, nose: 1 },
-  t: { t: [[196, 180], [160, 172], [124, 156], [105, 151]], lip: [15, 0, 0], stop: 1 }, d: { t: [[196, 180], [160, 172], [124, 156], [105, 151]], lip: [15, 0, 0], voice: 1, stop: 1 }, n: { t: [[196, 180], [160, 172], [124, 156], [105, 151]], lip: [15, 0, 0], voice: 1, nose: 1 },
+  t: { t: TIP, lip: [15, 0, 0], jaw: -5, stop: 1 }, d: { t: TIP, lip: [15, 0, 0], jaw: -5, voice: 1, stop: 1 }, n: { t: TIP, lip: [15, 0, 0], jaw: -5, voice: 1, nose: 1 },
   k: { t: [[196, 128], [172, 146], [138, 180], [112, 192]], lip: [19, 0, 0], stop: 1 }, g: { t: [[196, 128], [172, 146], [138, 180], [112, 192]], lip: [19, 0, 0], voice: 1, stop: 1 }, ng: { t: [[198, 134], [172, 148], [138, 180], [112, 192]], lip: [17, 0, 0], voice: 1, nose: 1 },
   f: { t: REST, lip: [7, 0, 1], air: 1 }, v: { t: REST, lip: [7, 0, 1], voice: 1, air: 1 }, th: { t: [[196, 180], [160, 170], [118, 168], [82, 167]], lip: [18, 0, 0], air: 1 },
-  s: { t: [[196, 178], [160, 164], [124, 159], [104, 164]], lip: [11, 0, 0], air: 1 }, z: { t: [[196, 178], [160, 164], [124, 159], [104, 164]], lip: [11, 0, 0], voice: 1, air: 1 },
-  sh: { t: [[196, 172], [164, 148], [134, 149], [114, 163]], lip: [13, 1, 0], air: 1 }, ch: { t: [[196, 172], [162, 150], [128, 146], [109, 153]], lip: [13, 1, 0], stop: 1, to: 'sh' }, j: { t: [[196, 172], [162, 150], [128, 146], [109, 153]], lip: [13, 1, 0], voice: 1, stop: 1, to: 'sh' },
-  l: { t: [[194, 176], [156, 182], [122, 168], [105, 150]], lip: [17, 0, 0], voice: 1, air: 1 }, r: { t: [[190, 164], [164, 146], [138, 148], [124, 166]], lip: [12, .6, 0], voice: 1, air: 1 },
-  w: { t: [[196, 142], [170, 154], [138, 180], [113, 190]], lip: [6, 1.2, 0], voice: 1, air: 1 }, y: { t: [[194, 162], [158, 134], [128, 146], [106, 180]], lip: [12, -.3, 0], voice: 1, air: 1 }, h: { t: [[196, 182], [164, 178], [130, 184], [108, 192]], lip: [22, 0, 0], air: 1 },
+  /* the teeth meet for these five. s and z: a tiny gap behind the top teeth. sh: the gap is further back, and the lips push out */
+  s: { t: [[196, 178], [160, 163], [126, 144], [108, 149]], lip: [16, 0, 0], jaw: -17, air: 1 }, z: { t: [[196, 178], [160, 163], [126, 144], [108, 149]], lip: [16, 0, 0], jaw: -17, voice: 1, air: 1 },
+  sh: { t: [[196, 172], [166, 146], [138, 140], [118, 156]], lip: [15, 1, 0], jaw: -17, air: 1 }, ch: { t: [[196, 172], [162, 144], [128, 133], [111, 141]], lip: [15, 1, 0], jaw: -17, stop: 1, to: 'sh' }, j: { t: [[196, 172], [162, 144], [128, 133], [111, 141]], lip: [15, 1, 0], jaw: -17, voice: 1, stop: 1, to: 'sh' },
+  l: { t: [[194, 176], [158, 183], [126, 160], [106, 139]], lip: [17, 0, 0], jaw: 2, voice: 1, air: 1 }, r: { t: [[190, 164], [164, 146], [138, 148], [124, 166]], lip: [12, .6, 0], jaw: -4, voice: 1, air: 1 },
+  w: { t: [[196, 142], [170, 154], [138, 180], [113, 190]], lip: [6, 1.2, 0], jaw: -3, voice: 1, air: 1 }, y: { t: [[194, 162], [158, 134], [128, 146], [106, 180]], lip: [12, -.3, 0], jaw: -5, voice: 1, air: 1 }, h: { t: [[196, 182], [164, 178], [130, 184], [108, 192]], lip: [22, 0, 0], air: 1 },
 }
 const SEQ = { sbl: ['s', 't'], lbl: ['b', 'l'], rbl: ['g', 'r'] }
 const OPEN = { t: [[196, 182], [164, 178], [130, 184], [108, 192]], lip: [22, 0, 0], air: 1 }
@@ -27,8 +29,8 @@ export function MouthSide({ id, play = true }) {
   const [k, setK] = useState(0), seq = SEQ[id], base = SHAPE[seq ? seq[k % 2] : id] || SHAPE.s, moving = !!(seq || base.stop)
   useEffect(() => { if (!moving || !play) return; const t = setInterval(() => setK(x => x + 1), seq ? 900 : 760); return () => clearInterval(t) }, [id, play])
   const rel = !seq && base.stop && k % 2, S = rel ? (base.to ? { ...SHAPE[base.to], voice: base.voice } : { ...OPEN, t: base.lip[0] === 0 ? REST : OPEN.t, voice: base.voice }) : base
-  const q = useTween([...S.t.flat(), ...S.lip, S.nose ? 1 : 0]), T = [[q[0], q[1]], [q[2], q[3]], [q[4], q[5]], [q[6], q[7]]], [gap, push, up, nose] = q.slice(8), jaw = Math.max(0, gap * .55)
-  const lx = 78 - push * 13, tongue = spline([[214, 236], ...T]) + ` C${T[3][0] - 7} ${T[3][1] + 5} ${T[3][0] - 1} ${T[3][1] + 13} ${T[3][0] + 12} ${Math.max(T[3][1] + 14, 196)} C${T[3][0] + 26} ${212 + jaw} 150 ${222 + jaw} 176 240Z`
+  const q = useTween([...S.t.flat(), ...S.lip, S.nose ? 1 : 0, S.jaw ?? Math.max(0, S.lip[0] * .55)]), T = [[q[0], q[1]], [q[2], q[3]], [q[4], q[5]], [q[6], q[7]]], [gap, push, up, nose, jaw] = q.slice(8)
+  const lx = 78 - push * 13, tongue = spline([[214, 236], ...T]) + ` C${T[3][0] - 7} ${T[3][1] + 5} ${T[3][0] - 1} ${T[3][1] + 13} ${T[3][0] + 12} ${Math.max(T[3][1] + 14, 196 + Math.min(0, jaw))} C${T[3][0] + 26} ${212 + jaw} 150 ${222 + jaw} 176 240Z`
   return <svg viewBox="26 34 240 246" className="side" role="img" aria-label="A side view that shows where the tongue and lips go">
     <path d={`M146 40 C208 36 252 78 252 146 C252 196 246 236 250 284 L158 284 C158 270 150 262 134 ${256 + jaw} C112 ${254 + jaw} 92 ${246 + jaw} 88 ${226 + jaw} C86 ${216 + jaw} 90 ${208 + jaw} 88 ${200 + jaw} L88 146 C80 142 62 142 52 134 C46 128 60 112 68 98 C76 66 104 42 146 40Z`} fill="#FFD9B4" />
     <path d="M70 126 C88 112 120 104 160 106 C190 108 212 116 222 132 L222 150 C206 134 186 124 160 122 C126 120 100 126 82 134Z" fill="#F7A7A0" opacity=".75" />

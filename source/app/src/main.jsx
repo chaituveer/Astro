@@ -15,7 +15,7 @@ import { Gate, Grown, SoundCheck, Flag, accName } from './grown.jsx'
 import { Talk, sfx, wake, loadPack } from './audio.js'
 import { closeMic, micState } from './mic.js'
 import { useS, set, get, friend, patchFriend, stageOf, today, doneToday } from './store.js'
-import { FRIENDS, FR, LEVELS, levelsFor, minLevel, items, ui, shuffle, tx, REELS } from './data.js'
+import { FRIENDS, FR, LEVELS, levelsFor, startLevel, nextLevel, items, ui, shuffle, tx, REELS } from './data.js'
 import { autoSave, stopSaving } from './offline.js'
 import { openBundle } from './pics.js'
 
@@ -30,19 +30,19 @@ const PLACES = {
   letters: { n: 'Letters', p: 'abc', c: 'sun', C: Letters }, riddles: { n: 'Riddles', p: 'wrapped-gift', c: 'violet', C: Riddles }, knock: { n: 'Knock, knock!', p: 'door', c: 'teal', C: Knock },
   talk: { n: 'Picture talk', p: 'framed-picture', c: 'sky', C: PictureTalk }, echo: { n: 'Echo Cave', p: 'mountain', c: 'plum', C: Echo }, volcano: { n: 'Volume Volcano', p: 'volcano', c: 'red', C: Volcano }, turtle: { n: 'Turtle Lagoon', p: 'turtle', c: 'grass', C: Turtle }, mouth: { n: 'Mouth mirror', p: 'mouth', c: 'pink', C: Meet },
 }
-const lvOf = (s, id) => { const L = levelsFor(id), v = friend(s, id).lv; return L.includes(v) ? v : minLevel(id) }
-const gameItems = (key, sid, lv, seen) => { const g = GAMES[key]; let L = lv; if ((g.pic || g.short) && (LEVELS[lv].id === 'sen' || LEVELS[lv].id === 'hard')) L = 4; if (g.pic && L === 0) L = minLevel(sid); return items(sid, L, g.k, seen) }
+const lvOf = (s, id) => { const L = levelsFor(id), v = friend(s, id).lv; return L.includes(v) ? v : startLevel(id) }
+const gameItems = (key, sid, lv, seen) => { const g = GAMES[key]; let L = lv; if ((g.pic || g.short) && (LEVELS[lv].id === 'sen' || LEVELS[lv].id === 'hard')) L = 4; if (g.pic && L === 0) L = startLevel(sid); return items(sid, L, g.k, seen) }
 
 /* ── today's adventure ── warm up, listen, play, listen, play, stretch */
 const TRIES = { munch: 8, bubbles: 15, rocket: 9, hop: 7, torch: 10, egg: 9, pairs: 8, race: 18, train: 10, web: 9, machine: 4 }
 function plan(st, sid) {
-  const lv = lvOf(st, sid), L = levelsFor(sid), up = L[Math.min(L.length - 1, L.indexOf(lv) + 1)], fr = friend(st, sid), used = st.games, by = ks => shuffle(ks).sort((a, b) => (used[a] || 0) - (used[b] || 0))
+  const lv = lvOf(st, sid), up = lv ? nextLevel(sid, lv, 1) : startLevel(sid), wd = lv || up /* the sound alone gets dull: half of those games use real words */, fr = friend(st, sid), used = st.games, by = ks => shuffle(ks).sort((a, b) => (used[a] || 0) - (used[b] || 0))
   const voice = by(Object.keys(GAMES).filter(k => !GAMES[k].ear && k !== 'machine')), ears = by(['which', 'silly', 'sort'])
-  const S = [{ k: 'meet' }, { k: ears[0] }, { k: voice[0], lv }, { k: voice[1], lv }, { k: ears[1] }, { k: voice[2], lv }]
+  const S = [{ k: 'meet' }, { k: ears[0] }, { k: voice[0], lv }, { k: voice[1], lv: wd }, { k: ears[1] }, { k: voice[2], lv }]
   if (lv >= 4) S.push({ k: voice[3], lv })
-  S.push(lv >= 4 ? { k: 'machine' } : { k: voice[3], lv: up }); if (fr.xp > 1 && lv > 1) S[0] = { k: 'meet', n: 5 }
+  S.push(lv >= 4 ? { k: 'machine' } : { k: voice[3], lv: up }); if (fr.xp > 1 && lv) S[0] = { k: 'meet', n: 5 }
   /* enough tries to do some good: when the day's games are short ones, one more goes in before the last */
-  const tries = S.reduce((n, x) => n + (TRIES[x.k] || 0), S[0].n || 8); if (tries < 48) S.splice(S.length - 1, 0, { k: voice[4], lv })
+  const tries = S.reduce((n, x) => n + (TRIES[x.k] || 0), S[0].n || 8); if (tries < 48) S.splice(S.length - 1, 0, { k: voice[4], lv: wd })
   return S
 }
 function Adventure({ sid, onHome, at = '' }) {
@@ -55,7 +55,7 @@ function Adventure({ sid, onHome, at = '' }) {
   const stop = () => { Talk.stop(); if (sess.n > 0) log(false); onHome() }
   const next = () => { const k = steps[i].k; if (k !== 'meet') set(s => ({ games: { ...s.games, [k]: Date.now() } })); if (i + 1 >= steps.length) { log(true); set({ last: today() }); patchFriend(sid, f => ({ xp: f.xp + 1 })); setEnd('grow') } else { setI(i + 1); setMid(true) } }
   const feel = f => {
-    set(s => ({ log: s.log.map((e, k) => k === s.log.length - 1 ? { ...e, feel: f } : e) })); patchFriend(sid, q => { const L = levelsFor(sid), at = L.indexOf(lvOf(get(), sid)); let up = q.up || 0; up = f === 'easy' ? Math.max(1, up + 1) : f === 'hard' ? Math.min(-1, up - 1) : 0; if (up >= 2 && at < L.length - 1) return { lv: L[at + 1], up: 0 }; if (up <= -2 && at > 1) return { lv: L[at - 1], up: 0 }; return { up } }); setEnd('bye')
+    set(s => ({ log: s.log.map((e, k) => k === s.log.length - 1 ? { ...e, feel: f } : e) })); patchFriend(sid, q => { const lv = lvOf(get(), sid); let up = q.up || 0; up = f === 'easy' ? Math.max(1, up + 1) : f === 'hard' ? Math.min(-1, up - 1) : 0; const to = up >= 2 ? nextLevel(sid, lv, 1) : up <= -2 ? nextLevel(sid, lv, -1) : lv; return to === lv ? { up } : { lv: to, up: 0 } }); setEnd('bye')
   }
   const its = useMemo(() => { const s = steps[i], g = GAMES[s.k]; return s.lv != null && g ? gameItems(s.k, sid, s.lv, { ...friend(get(), sid).seen, ...sess.seen }) : null }, [i])
   if (end === 'grow') return <Grow sid={sid} from={was} to={stageOf(friend(st, sid).xp)} onDone={() => setEnd('gift')} onHome={() => { giveAny(); onHome() }} />

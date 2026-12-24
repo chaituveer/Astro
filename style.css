@@ -269,3 +269,16 @@ img{-webkit-user-drag:none}
 .gap3{gap:calc(var(--u)*2.4)}.pairrow{gap:calc(var(--u)*2.4)}.wide .pairrow{flex-direction:row;gap:calc(var(--u)*5)}.wonside{display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*3)}
 .grewbox{width:calc(var(--u)*25);transition:.6s}.grewbox.up{animation:nudge .8s}.wide .grewbox{width:calc(var(--u)*23)}
 .screen.present,.screen.grow,.screen.checkin,.screen.bye,.screen.wonit,.screen.rest{gap:0;padding-bottom:calc(var(--u)*.8)}
+/* an empty stretch of the top bar must never block what is under it */
+.top,.pagetop{pointer-events:none}.top>*,.pagetop>*{pointer-events:auto}.top>.grow,.top>.gap6,.top>.dots,.pagetop>.dots{pointer-events:none}
+.tall .footin{display:contents}.wide .footin{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;padding:calc(var(--u)*1.7) 0 calc(var(--u)*.3)}
+.wide .sillygame .footin,.wide .sortgame .footin{flex-direction:column-reverse;gap:calc(var(--u)*2)}.short .sillygame .footin,.short .sortgame .footin{gap:calc(var(--u)*1.3)}
+.wide .quiz .trio .pic{width:min(calc(var(--u)*17),calc(var(--h) - var(--u)*29))!important;height:min(calc(var(--u)*17),calc(var(--h) - var(--u)*29))!important}
+.turtleart{flex:1;min-height:0;width:100%;max-width:calc(var(--u)*46);position:relative;overflow:hidden;border-radius:calc(var(--u)*3);background:#DDF6FF;box-shadow:0 0 0 calc(var(--u)*.7) var(--paper),0 calc(var(--u)*1.2) calc(var(--u)*2.2) rgba(var(--shadow),.3);margin:calc(var(--u)*1) 0 calc(var(--u)*2)}.tall .turtleart{width:calc(100% - var(--u)*1.4)}.wide .turtleart{margin-top:calc(var(--u)*-6)}.turtleart svg{display:block}
+/* the hint opens in the top bar, and then Astro waits in the empty right corner, so he never stands on the game */
+.stage .help{left:auto;right:calc(var(--u)*1.3 + var(--sar));top:calc(var(--u)*.7 + var(--sat))}.stage .help.open{right:auto;left:calc(var(--u)*8.5 + var(--sal));top:calc(var(--u)*.7 + var(--sat))}
+.wide .help .speech{max-width:calc(var(--u)*42)}.tall .help .speech{max-width:calc(100vw - var(--u)*16.8);padding:calc(var(--u)*1) calc(var(--u)*1.4)}.tall .help .astrobtn{align-items:flex-start}.roomy .help .speech{max-width:calc(var(--u)*31)}
+.tall:not(.roomy) .tiles.games .pic{width:min(calc(var(--u)*6.4),calc((var(--h) - var(--u)*14.4)/5 - var(--u)*6.9))!important;height:min(calc(var(--u)*6.4),calc((var(--h) - var(--u)*14.4)/5 - var(--u)*6.9))!important}
+.holdhint{text-align:center}
+.wide .turtle>.foot{position:static!important;min-height:0;padding-top:calc(var(--u)*1.2)}.short .turtle>.foot{padding:0}.wide .turtle>.foot .round{position:absolute;right:calc(var(--u)*3 + var(--sar));top:calc(var(--u)*8.4 + var(--sat));z-index:3}
+.wide .turtle .dots{flex:none;margin:0 auto;background:rgba(59,35,82,.3);padding:calc(var(--u)*.6) calc(var(--u)*1.1);border-radius:99px}

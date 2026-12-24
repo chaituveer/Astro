@@ -10,7 +10,7 @@ import { useFrames, useMic, useListen, mic } from './mic.js'
 import { FR, tx, ui, word, wordItem, items, shuffle, pick, REELS, LETTERS, TURTLE, VOLCANO, JOKES, RIDDLES, TALK, STORIES, WORDS } from './data.js'
 import { useS, set, friend, stageOf } from './store.js'
 import { RAMP, g, l, INK } from './paint.jsx'
-import { tagOf } from './stories.jsx'
+import { tagOf, Shelf } from './stories.jsx'
 
 /* ── The silly machine: three reels, one silly sentence, all full of the friend's sound ── */
 export function Machine({ sid, onDone, onHome, n = 5 }) {
@@ -44,7 +44,7 @@ export function Echo({ sid, onHome }) {
 /* ── Turtle Lagoon: the turtle only walks slowly, and only while you talk ── */
 const syl = w => Math.max(1, (w.toLowerCase().replace(/[^a-z]/g, '').replace(/e$/, '').match(/[aeiouy]+/g) || []).length)
 /* one short sentence from each page of a story, with the place of its words in the recording of that page */
-const cutLines = s => s.pg.map(p => { const W = tx(p.t).split(' '); let a = 0; const L = []; W.forEach((w, i) => { if (/[.!?…][”"’]?$/.test(w)) { const n = i - a + 1; if (n >= 3 && n <= 10) L.push({ t: W.slice(a, i + 1).join(' ').replace(/[“”"]/g, ''), w: [a, i], clip: p.a, sc: p.sc }); a = i + 1 } }); return L.sort((x, y) => Math.abs(6 - (x.w[1] - x.w[0])) - Math.abs(6 - (y.w[1] - y.w[0])))[0] }).filter(Boolean).slice(0, 8)
+const cutLines = s => s.pg.map(p => { const W = tx(p.t).split(' '); let a = 0; const L = []; W.forEach((w, i) => { if (/[.!?…][”"’]?$/.test(w)) { const n = i - a + 1; if (n >= 3 && n <= 10) L.push({ t: W.slice(a, i + 1).join(' ').replace(/[“”"]/g, ''), w: [a, i], clip: p.a, sc: p.sc }); a = i + 1 } }); const far = x => Math.abs(6 - (x.w[1] - x.w[0])) + (/^[a-z]/.test(x.t) ? 9 : /^(And|But|Pieces)\b/.test(x.t) ? 2.5 : 0); return L.sort((x, y) => far(x) - far(y))[0] }).filter(Boolean)
 export function Turtle({ sid, onHome, onDone }) {
   const [mode, setMode] = useState(null), [book, setBook] = useState(null), { tall } = useStage()
   if (mode === 3 && !book) return <Shelf sid={sid} onHome={() => setMode(null)} onOpen={id => setBook(STORIES.find(x => x.id === id))} />
@@ -59,10 +59,10 @@ function TurtleWalk({ list, onHome, onDone }) {
   useEffect(() => { if (m === 'on' || !hold) return; let t = performance.now(); const iv = setInterval(() => { const n = performance.now(); step((n - t) / 1000, true); t = n }, 40); return () => clearInterval(iv) }, [hold, m, i, done])
   let acc = 0; const at = words.map((w, k) => { const a = acc / sum; acc += W[k]; return [a, acc / sum] }), cur = at.findIndex(([a, z]) => pos >= a && pos < z)
   const hear = () => it.clip ? Talk.play(it.clip, { words: it.w, rate: .86 }) : it.a ? Talk.play(it.a) : null
-  return <div className={'screen turtle' + (hold ? ' holding' : '')}>{it.sc ? <div className="turtlescene" ref={box}>{b ? <Scene sc={it.sc} W={b.w} H={b.h} /> : null}</div> : <Place bg="beach" />}<Top onHome={onHome} n={list.length} at={i + (done ? 1 : 0)} />
-    {it.p && it.p.length ? <div className="turtlepics">{it.p.map(p => <Pic key={p} p={p} s={13} className="popin" />)}</div> : <span className="grow" />}
+  return <div className={'screen turtle' + (hold ? ' holding' : '')}><Place bg="beach" /><Top onHome={onHome} n={list.length} at={i + (done ? 1 : 0)} />
+    {it.sc ? <div className="turtleart" ref={box}>{b ? <Scene sc={it.sc} W={b.w} H={b.h} /> : null}</div> : it.p && it.p.length ? <div className="turtlepics">{it.p.map(p => <Pic key={p} p={p} s={13} className="popin" />)}</div> : <span className="grow" />}
     <div className="path"><p className="slowwords">{words.map((w, k) => <span key={k} className={'w' + (k === cur || done ? ' hit' : pos >= at[k][1] ? ' past' : '')} style={{ flexGrow: 0 }}>{w}</span>)}</p>
-      <div className="sandtrack"><i style={{ width: pos * 100 + '%' }} /><button type="button" className={'walker' + (hold ? ' on' : ' pulse')} aria-label="Hold the turtle and talk slowly" style={{ left: 4 + pos * 88 + '%' }} onPointerDown={e => { wake(); setHold(true); try { e.currentTarget.setPointerCapture(e.pointerId) } catch (x) { } }} onPointerUp={() => setHold(false)} onPointerCancel={() => setHold(false)} onContextMenu={e => e.preventDefault()}><Pic p="turtle" s={13} style={{ transform: '' }} /></button><Pic p="lotus" s={6} className="finish" /></div></div>
+      <div className="sandtrack"><i style={{ width: pos * 100 + '%' }} /><button type="button" className={'walker' + (hold ? ' on' : ' pulse')} aria-label="Hold the turtle and talk slowly" style={{ left: 14 + pos * 76 + '%' }} onPointerDown={e => { wake(); setHold(true); try { e.currentTarget.setPointerCapture(e.pointerId) } catch (x) { } }} onPointerUp={() => setHold(false)} onPointerCancel={() => setHold(false)} onContextMenu={e => e.preventDefault()}><Pic p="turtle" s={13} style={{ transform: '' }} /></button><Pic p="lotus" s={6} className="finish" /></div></div>
     <footer className="foot center">{it.a || it.clip ? <Round c="sun" s={9} icon={LuVolume2} k={.56} label="Hear it slowly" snd={null} onClick={hear} /> : null}<p className="holdhint">{m === 'on' ? 'Hold the turtle, and talk slowly.' : 'Hold the turtle while you talk slowly.'}</p></footer><Burst go={done ? i + 1 : 0} n={18} /></div>
 }
 

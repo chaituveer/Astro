@@ -27,7 +27,9 @@ G=['Feed me','Bubbles','Rocket','River hop','Torch','Eggs','Pairs','Moon race','
 for k,n in enumerate(G): PL['game '+n]=('',[C('.door',1),C('.tile',k),'wait 700']); PL['game '+n+' later']=('',[C('.door',1),C('.tile',k),'wait 700','play','play','play'])
 for k,n in enumerate(['Letters','Echo','Riddles','Knock','Picture talk','Volcano','Turtle','Mouth']): PL['explore '+n]=('',[C('.door',2),C('.tile',k),'wait 700']); PL['explore '+n+' later']=('',[C('.door',2),C('.tile',k),'wait 700','play','play'])
 PL['turtle phrases']=('',[C('.door',2),C('.tile',6),'wait 400',C('.picks .bigcard',1),'wait 500']); PL['turtle stories']=('',[C('.door',2),C('.tile',6),'wait 400',C('.picks .bigcard',3),'wait 500']); PL['turtle story']=('',[C('.door',2),C('.tile',6),'wait 400',C('.picks .bigcard',3),'wait 500',C('.book',1),'wait 500'])
-PLAY="""(()=>{const q=s=>[...document.querySelectorAll(s)].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&!e.disabled});const e=q('.stop.go,.mebtn,.saycard .mic, .saybtn')[0]||q('button[aria-label="I said it"]')[0]||q('.bubble,.egg,.memcard,.trio .bigcard,.spin,.dice,.lever,.faces button,.sillygame .face,.cavemouth')[0];if(e){e.click();return e.className||e.getAttribute('aria-label')}const b=q('button').filter(x=>!/^(Stop|Go home|Close|Back)/.test(x.getAttribute('aria-label')||x.textContent));if(b.length){b[b.length-1].click();return 'last '+(b[b.length-1].getAttribute('aria-label')||b[b.length-1].textContent).slice(0,20)}return 0})()"""
+PLAY="""(()=>{const q=s=>[...document.querySelectorAll(s)].filter(e=>{const r=e.getBoundingClientRect();return r.width>4&&!e.disabled});const e=q('.stop.go,.mebtn,.saycard .mic, .saybtn')[0]||q('button[aria-label="I said it"]')[0]||q('.die,button[aria-label^="Spin"]')[0]||q('.bubble,.egg,.flip,.memcard,.trio .bigcard,.spin,.dice,.lever,.faces button,.sillygame .face,.cavemouth')[0];if(e){e.click();return e.className||e.getAttribute('aria-label')}const b=q('button').filter(x=>!/^(Stop|Go home|Close|Back)/.test(x.getAttribute('aria-label')||x.textContent));if(b.length){b[b.length-1].click();return 'last '+(b[b.length-1].getAttribute('aria-label')||b[b.length-1].textContent).slice(0,20)}return 0})()"""
+for k,n in((0,'Feed me'),(1,'Bubbles'),(4,'Torch'),(5,'Eggs'),(7,'Moon race'),(10,'Silly machine')): PL['scored '+n]=('score',[C('.door',1),C('.tile',k),'wait 700']+['untilhand',C('.ear.hand'),'wait 300'])
+PL['scored warm up']=('score',[C('.door',2),C('.tile',7),'wait 500',C('.foot .pill'),'wait 300',C('.ear.hand'),'wait 300'])
 if __name__=='__main__':
     want=[s for s in(sys.argv[1].split(',') if len(sys.argv)>1 and sys.argv[1]!='all' else SIZES)]; only=sys.argv[2].split(',') if len(sys.argv)>2 else None; T={}; n=0; t0=time.time()
     with sync_playwright() as p:
@@ -36,20 +38,28 @@ if __name__=='__main__':
             w,h=SIZES[z]; c=b.new_context(viewport={'width':w,'height':h},reduced_motion='reduce'); g=c.new_page(); E=[]; g.on('pageerror',lambda e:E.append(str(e)[:160]))
             for name,(start,steps) in PL.items():
                 if only and not any(o in name for o in only): continue
-                st=store(stk=[dict(i=i,pg=None if i<3 else i%6,x=30,y=40) for i in range(9)],log=[dict(d='2026-12-2%d'%k,s='s as in sun',lv='Words',n=40+k,got=30,close=5,again=5,sec=400,full=True) for k in range(5)],fr={'s':dict(xp=5,lv=2,up=0,seen={})}) if start!='new' else None
+                st=store(stk=[dict(i=i,pg=None if i<3 else i%6,x=30,y=40) for i in range(9)],log=[dict(d='2026-12-2%d'%k,s='s as in sun',lv='Words',n=40+k,got=30,close=5,again=5,sec=400,full=True) for k in range(5)],fr={'s':dict(xp=5,lv=2,up=0,seen={})},score=start=='score') if start!='new' else None
                 g.goto('about:blank'); g.goto('http://127.0.0.1:8123/404.txt'); g.evaluate("s=>{localStorage.clear();if(s)localStorage.setItem('astro-3',s)}",json.dumps(st) if st else None); g.goto('http://127.0.0.1:8123/'+(start if start.startswith('#') else '')); g.wait_for_timeout(330)
                 ok=True
                 for s in steps:
                     if s.startswith('wait'): g.wait_for_timeout(int(s.split()[1]))
                     elif s=='play': g.evaluate(PLAY); g.wait_for_timeout(700)
+                    elif s=='untilhand':
+                        for _ in range(14):
+                            if g.evaluate("!!document.querySelector('.ear.hand:not([disabled])')"): break
+                            if g.evaluate("!!document.querySelector('.dark')"): g.evaluate("(()=>{const d=document.querySelector('.dark'),h=document.querySelector('.hid:not(.lit)');if(!h)return;const r=h.getBoundingClientRect();for(const t of['pointerdown','pointermove','pointerup','click'])d.dispatchEvent(new PointerEvent(t,{bubbles:true,clientX:r.left+r.width/2,clientY:r.top+r.height/2,pointerId:1,isPrimary:true}));h.click&&h.click()})()")
+                            else: g.evaluate(PLAY)
+                            g.wait_for_timeout(450)
                     elif s=='quiz': g.evaluate("(()=>{const a=document.querySelectorAll('.trio .bigcard:not([disabled])');if(a.length){for(const x of a)x.click();return}const b=[...document.querySelectorAll('button')].filter(x=>/Next|Go on|arrow/i.test(x.getAttribute('aria-label')||x.textContent));if(b.length)b[b.length-1].click()})()"); g.wait_for_timeout(350)
                     else: ok=g.evaluate(s) and ok; g.wait_for_timeout(260)
                 g.wait_for_timeout(260); r=g.evaluate(JS); n+=1
                 if not ok: T.setdefault((name,'test could not get there',''),[]).append(z)
+                if r['out'] or E: print('  ..',z,'|',name,'|',r['out'][:4],E[:1],flush=True)
                 for kind,who,how in r['out']: T.setdefault((name,kind,who),[]).append(z+(' '+how if kind!='text cut' else ''))
                 if not r['exit'] and name not in('home','home night','hello'): T.setdefault((name,'NO WAY OUT',r['scr'][:30]),[]).append(z)
                 if r['side']: T.setdefault((name,'page wider than window',''),[]).append(z)
                 if E: T.setdefault((name,'ERROR',E[0]),[]).append(z); E.clear()
+                if g.evaluate("/Oops/.test(document.body.innerText)"): T.setdefault((name,'CRASHED',''),[]).append(z); print('  ..',z,'|',name,'| CRASHED',flush=True)
             c.close()
         b.close()
     print(n,'screens looked at in %.0fs,'%(time.time()-t0),len(T),'kinds of problem')

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, useLayoutEffect } from 'react'
 import { LuVolume2, LuCheck, LuDices, LuArrowRight } from 'react-icons/lu'
 import { useStage, useBox, Top, Round, Pill, Pic, SayCard, Ear, useSay, Burst, TalkingFriend, AstroButton, useLater, useSess, Dots } from './ui.jsx'
 import { Back, Front, Figure, CUSTOM } from './scene.jsx'
@@ -12,16 +12,22 @@ import { FR, ui, word, pairs, shuffle, pick, WRONG, wordsFor, tx } from './data.
 /* full-screen place behind a game */
 export function Place({ bg, fl, dim }) { const { W, H } = useStage(); return <svg className="place" width={W} height={H} viewBox={`0 0 ${W} ${H}`} aria-hidden="true"><Back bg={bg} W={W} H={H} fl={fl} /><Front bg={bg} W={W} H={H} fl={fl} />{dim ? <rect width={W} height={H} fill="#fff" opacity={dim} /> : null}</svg> }
 /* every speaking game sits in the same frame: the play space, then the card to say, then the ear */
+/* In a wide window the word card sits beside the game. If the window is low, card and buttons are drawn a little smaller, so none of them is cut off. */
+function FootFit({ children }) {
+  const { tall } = useStage(), r = useRef(null)
+  useLayoutEffect(() => { const b = r.current, a = b.parentElement, go = () => { const k = tall ? 1 : Math.min(1, a.clientHeight / (b.offsetHeight || 1)); b.style.transform = k < .995 ? `scale(${k})` : '' }; go(); const o = new ResizeObserver(go); o.observe(a); o.observe(b); return () => o.disconnect() }, [tall])
+  return <div ref={r} className="footin">{children}</div>
+}
 export function Board({ bg, fl, onHome, n, at, say, help, children, foot, className = '', cardPic = true, small, right }) {
   return <div className={'board ' + className}>{typeof bg === 'string' ? <Place bg={bg} fl={fl} /> : bg}
     <Top onHome={onHome} n={n} at={at} right={right} />
     <main className="arena">{children}</main>
-    <footer className="foot">{foot || (say && say.item ? <><SayCard say={say} pic={cardPic} small={small} /><Ear say={say} /></> : null)}</footer>
+    <footer className="foot"><FootFit>{foot || (say && say.item ? <><SayCard say={say} pic={cardPic} small={small} /><Ear say={say} /></> : null)}</FootFit></footer>
     {help ? <Help k={help} /> : null}
   </div>
 }
 /* Astro waits in the corner. One tap and he explains the game. */
-export function Help({ k }) { const [open, setOpen] = useState(true); useEffect(() => { const t = setTimeout(() => setOpen(false), 6500); return () => clearTimeout(t) }, []); return <div className={'help' + (open ? ' open' : '')} onClick={() => setOpen(true)}><AstroButton say={k} s={8.6} text={open ? undefined : false} hush={false} /></div> }
+export function Help({ k }) { const [open, setOpen] = useState(true), { tall } = useStage(); useEffect(() => { const shut = () => setOpen(false), t = setTimeout(shut, 6500), tap = e => { if (!(e.target.closest && e.target.closest('.help'))) shut() }; addEventListener('click', tap, true); return () => { clearTimeout(t); removeEventListener('click', tap, true) } }, []); return <div className={'help' + (open ? ' open' : '')} onClick={() => setOpen(true)}><AstroButton say={k} s={open && !tall ? 7.4 : 5.6} text={open ? undefined : false} hush={false} /></div> }
 const stageFor = (s, id) => stageOf(friend(s, id).xp)
 
 /* 1. Feed the friend */
@@ -40,7 +46,7 @@ export function Munch({ sid, items, onDone, onHome }) {
 }
 
 /* 2. Bubble pop */
-const SPOTS = { tall: [[22, 20], [70, 15], [44, 42], [16, 64], [76, 52], [52, 76]], wide: [[14, 26], [42, 18], [74, 24], [26, 68], [56, 62], [86, 66]] }
+const SPOTS = { tall: [[24, 34], [73, 30], [48, 55], [20, 77], [76, 75], [50, 92]], wide: [[14, 26], [42, 18], [74, 24], [26, 68], [56, 62], [86, 66]] }
 const Bubble = ({ on }) => <svg viewBox="-60 -60 120 120" className="bub"><circle r="54" fill="#CFF6FF" opacity=".3" /><circle r="53" fill="none" stroke={on ? RAMP.sun[1] : '#fff'} strokeWidth={on ? 6 : 3.4} opacity=".95" /><path d="M-38 -20 Q-28 -40 -8 -44" stroke="#fff" strokeWidth="7" strokeLinecap="round" fill="none" opacity=".95" /><path d="M42 16 Q32 36 12 43" stroke="#FFC2EA" strokeWidth="6" strokeLinecap="round" fill="none" opacity=".85" /></svg>
 export function Bubbles({ items, onDone, onHome, reps = 3 }) {
   const { tall } = useStage(), L = items.slice(0, 5), [sel, setSel] = useState(-1), [gone, setGone] = useState([]), [pop, setPop] = useState(null), wait = useLater()

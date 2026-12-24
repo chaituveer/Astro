@@ -132,8 +132,8 @@ export function MicGate({ children, onBack }) {
   useEffect(() => { if (st.mic === 'yes' && micState() === 'off') openMic() }, [])
   if (m === 'on' || skip || st.mic === 'no' || m === 'blocked' || m === 'none' || (st.mic === 'yes' && m !== 'asking')) return children
   return <div className="gate"><Top onHome={onBack} />
-    <div className="gatein"><AstroButton say="earson" mood="listen" s={19} side="up" hush /><Pill c="teal" s={1.25} icon={LuMic} label="Turn on Astro's ears" onClick={() => openMic()}>{m === 'asking' ? 'Tap Allow' : 'Turn on ears'}</Pill>
-      <button type="button" className="textlink" onClick={() => { set({ mic: 'no' }); setSkip(true) }}>Play without a microphone</button><p className="fine">Sound stays on this device. It is not saved or sent anywhere.</p></div></div>
+    <Fit className="pairrow"><AstroButton say="earson" mood="listen" s={17} side="up" hush /><div className="gateside"><Pill c="teal" s={1.25} icon={LuMic} label="Turn on Astro's ears" onClick={() => openMic()}>{m === 'asking' ? 'Tap Allow' : 'Turn on ears'}</Pill>
+      <button type="button" className="textlink" onClick={() => { set({ mic: 'no' }); setSkip(true) }}>Play without a microphone</button><p className="fine">Sound stays on this device. It is not saved or sent anywhere.</p></div></Fit></div>
 }
 export const later = (f, ms) => { const t = setTimeout(f, ms); return () => clearTimeout(t) }
 export function useLater() { const T = useRef([]); useEffect(() => () => T.current.forEach(clearTimeout), []); return useCallback((f, ms) => { T.current.push(setTimeout(f, ms)) }, []) }

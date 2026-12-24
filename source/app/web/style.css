@@ -282,3 +282,6 @@ img{-webkit-user-drag:none}
 .holdhint{text-align:center}
 .wide .turtle>.foot{position:static!important;min-height:0;padding-top:calc(var(--u)*1.2)}.short .turtle>.foot{padding:0}.wide .turtle>.foot .round{position:absolute;right:calc(var(--u)*3 + var(--sar));top:calc(var(--u)*8.4 + var(--sat));z-index:3}
 .wide .turtle .dots{flex:none;margin:0 auto;background:rgba(59,35,82,.3);padding:calc(var(--u)*.6) calc(var(--u)*1.1);border-radius:99px}
+.gate{display:flex;flex-direction:column;align-items:center;padding-bottom:calc(var(--u)*1.5 + var(--sab))}.gateside{display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*1.2);max-width:calc(var(--u)*34)}.gateside .textlink{font-size:calc(var(--u)*2.1)}
+.tall .lgrid .ltile{max-height:calc((var(--h) - var(--u)*14.6)/6)}
+.rest .speech.lead{text-align:center;max-width:none;white-space:nowrap}

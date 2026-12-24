@@ -131,6 +131,7 @@ class Safe extends Component {
   componentDidCatch(e) { try { Talk.stop() } catch (x) { } console.error(e) }
   render() { return this.state.bad ? <div className="screen rest"><Place bg="hill" /><Fit className="gap3"><div style={{ width: 'calc(var(--u) * 20)' }}><LiveAstro mood="think" /></div><p className="speech lead">Oops! Let us start again.</p><Pill c="sun" s={1.4} icon={LuHouse} label="Go home" onClick={() => location.reload()}>Home</Pill></Fit></div> : this.props.children }
 }
+const Boom = () => { throw new Error('made on purpose, to see the screen for it') }
 /* for testing on my own machine only: #story=id,page opens one page of a story */
 const test = location.hostname === '127.0.0.1' && /^#story=([\w-]+),(\d+)/.exec(location.hash), testEnd = location.hostname === '127.0.0.1' && /^#end=(\w+)/.exec(location.hash)
 function App() {
@@ -144,7 +145,7 @@ function App() {
   const home = () => go('home'), key = r + JSON.stringify(arg)
   if (rest) return <Rest onOk={() => { t0.current = Date.now(); setRest(false) }} />
   switch (r) {
-    case 'testend': return <Adventure key="t" sid={sid} onHome={home} at={testEnd[1]} />
+    case 'testend': return testEnd[1] === 'won' ? <Won sid={sid} onAgain={home} onHome={home} /> : testEnd[1] === 'rest' ? <Rest onOk={home} /> : testEnd[1] === 'oops' ? <Boom /> : <Adventure key="t" sid={sid} onHome={home} at={testEnd[1]} />
     case 'test': return <Free sid={sid} C={Reader} props={{ id: test[1], from: +test[2], onClose: home }} onHome={home} onDone={home} />
     case 'hello': return <PickEnglish onDone={() => go(st.sid ? 'home' : 'first')} />
     case 'english': return <PickEnglish onDone={home} onBack={home} />

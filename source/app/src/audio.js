@@ -16,6 +16,8 @@ export function wake() {
 }
 export const isAwake = () => !!A && A.state === 'running'
 const packs = new Map(), order = []
+/* where a sentence starts and stops inside a longer recording, without a piece of the words next to it */
+const part = (W, [i, j], all) => { j = Math.min(j, W.length - 1); const a = W[i][0], z = W[j][1], p = i ? W[i - 1][1] : 0, n = W[j + 1] ? W[j + 1][0] - .12 : all; return [Math.max(0, p > a - .05 ? a - .1 : Math.max(a - .13, p)), Math.min(all, z + .14, n)] } /* a word can start up to an eighth of a second before its written time */
 const LEAD = .046 /* the silent start that every MP3 clip carries */
 export function loadPack(name, acc = get().acc) {
   const key = acc + '/' + name; if (packs.has(key)) return packs.get(key)
@@ -53,7 +55,7 @@ export const Talk = {
       const C = await Promise.all(ids.map(clip)); if (me !== job) return false
       if (A.state !== 'running') await A.resume().catch(() => { })
       let t = A.currentTime + .05; const mark = []
-      C.forEach((c, i) => { const all = Math.max(.05, c.buf.duration - LEAD), W = words && c.w, a = W ? Math.max(0, W[words[0]][0] - .05) : 0, b = W ? Math.min(all, W[Math.min(words[1], W.length - 1)][1] + .14) : all; const s = A.createBufferSource(); s.buffer = c.buf; s.playbackRate.value = rate; s.connect(out); s.start(t, LEAD + a, b - a); live.push(s); mark.push([t - a / rate, c, i]); t += (b - a) / rate + gap })
+      C.forEach((c, i) => { const all = Math.max(.05, c.buf.duration - LEAD), W = words && c.w, [a, b] = W ? part(W, words, all) : [0, all]; const s = A.createBufferSource(); s.buffer = c.buf; s.playbackRate.value = rate; if (W) { const v = A.createGain(), z = t + (b - a) / rate; v.gain.setValueAtTime(1, Math.max(t, z - .05)); v.gain.linearRampToValueAtTime(0, z); s.connect(v); v.connect(out) } else s.connect(out); s.start(t, LEAD + a, b - a); live.push(s); mark.push([t - a / rate, c, i]); t += (b - a) / rate + gap })
       const end = t - gap; let cur = -1, wd = -1
       return await new Promise(ok => {
         const tick = () => {

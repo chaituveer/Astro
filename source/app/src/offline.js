@@ -4,7 +4,7 @@ import { get } from './store.js'
 const NAME = 'astro-media-1', S = { state: 'none', pct: 0, mb: 0, on: false }, subs = new Set(); let list = null, run = 0
 const tell = p => { Object.assign(S, p); subs.forEach(f => f()) }
 export const mediaUrl = (path, v) => path + (v ? '?v=' + v : '')
-const can = () => 'caches' in window && 'serviceWorker' in navigator && (location.protocol === 'https:' && !/claudeusercontent|claude\.ai/.test(location.hostname) || location.hostname === 'localhost')
+const can = () => !window.ASTRO_BUNDLE && 'caches' in window && 'serviceWorker' in navigator && (location.protocol === 'https:' && !/claudeusercontent|claude\.ai/.test(location.hostname) || location.hostname === 'localhost')
 async function files() {
   if (!list) list = await fetch('files.json', { cache: 'no-cache' }).then(r => r.json())
   const a = get().acc, sid = get().sid, rank = f => /\/core/.test(f) ? 0 : /\/words/.test(f) ? 1 : f.startsWith('pics') ? 2 : f.includes('/s-' + sid + '.') ? 3 : /letters|talk/.test(f) ? 4 : /\/s-/.test(f) ? 5 : 6

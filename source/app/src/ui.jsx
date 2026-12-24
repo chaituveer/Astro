@@ -1,3 +1,4 @@
+import { picUrl } from './pics.js'
 import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { LuHouse, LuVolume2, LuMic, LuHand, LuEar, LuCheck, LuRotateCcw, LuArrowRight, LuArrowLeft, LuX, LuStar } from 'react-icons/lu'
 import { INK, RAMP } from './paint.jsx'
@@ -37,7 +38,7 @@ export const Pill = ({ c = 'sun', icon: I, label, onClick, children, className =
 /* a picture from the library, or one of our own drawings */
 export const Pic = ({ p, s = 12, className = '', style, alt = '' }) => CUSTOM[p]
   ? <svg className={'pic ' + className} viewBox="-64 -112 128 128" style={{ width: `calc(var(--u) * ${s})`, height: `calc(var(--u) * ${s})`, ...style }} role={alt ? 'img' : undefined} aria-label={alt || undefined} aria-hidden={alt ? undefined : true}>{CUSTOM[p]}</svg>
-  : <img className={'pic ' + className} src={`pics/${p}.webp`} alt={alt} draggable="false" decoding="async" style={{ width: `calc(var(--u) * ${s})`, height: `calc(var(--u) * ${s})`, ...style }} />
+  : <img className={'pic ' + className} src={picUrl(p)} alt={alt} draggable="false" decoding="async" style={{ width: `calc(var(--u) * ${s})`, height: `calc(var(--u) * ${s})`, ...style }} />
 /* ── Astro, tap to hear him ── */
 export const talkVis = f => onVis(f)
 export function AstroButton({ say, s = 14, mood = 'idle', text, side = 'right', className = '', hush }) {
@@ -60,6 +61,15 @@ export function Rainfall({ on, n = 60 }) {
   return on ? <div className="rainfall" aria-hidden="true">{bits.map((b, i) => <i key={i} className={'k' + b.k} style={{ left: b.x + '%', animationDuration: b.t + 's', animationDelay: b.w + 's', background: RAMP[b.c][1], rotate: b.r + 'deg' }} />)}</div> : null
 }
 export const Dots = ({ n, at }) => <div className="dots" role="img" aria-label={`${Math.min(at, n)} of ${n}`}>{Array.from({ length: n }, (_, i) => <i key={i} className={i < at ? 'on' : i === at ? 'now' : ''} />)}</div>
+/* Whatever is inside is always completely visible: if it does not fit the window, it is drawn a little smaller. */
+export function Fit({ children, className = '' }) {
+  const out = useRef(null), inn = useRef(null)
+  useLayoutEffect(() => {
+    const a = out.current, b = inn.current, go = () => { const k = Math.min(1, a.clientWidth / (b.offsetWidth || 1), a.clientHeight / (b.offsetHeight || 1)); b.style.transform = k < .995 ? `scale(${k})` : '' }
+    go(); const r = new ResizeObserver(go); r.observe(a); r.observe(b); return () => r.disconnect()
+  }, [])
+  return <div ref={out} className="fit"><div ref={inn} className={'fitin ' + className}>{children}</div></div>
+}
 export const Top = ({ onHome, n, at, right, icon, label = 'Stop and go back' }) => <header className="top"><Round c="white" s={6} icon={icon || LuX} label={label} onClick={onHome} snd="back" />{n ? <Dots n={n} at={at} /> : <span className="grow" />}{right || <span className="gap6" />}</header>
 
 /* ── one practice session: counts every try, whichever game it came from ── */

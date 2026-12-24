@@ -3,20 +3,21 @@ import { createRoot } from 'react-dom/client'
 import { LuLock, LuPlay, LuVolume2, LuArrowRight, LuArrowLeft, LuCheck, LuHouse, LuX, LuEar, LuSearch } from 'react-icons/lu'
 import { PaintBox, RAMP } from './paint.jsx'
 import { Defs, Scene } from './scene.jsx'
-import { StageBox, useStage, useBox, Round, Pill, Pic, Top, AstroButton, Dots, Session, makeSess, MicGate, Rainfall, Burst, TalkingFriend, useLater, talkVis } from './ui.jsx'
+import { StageBox, useStage, useBox, Round, Pill, Pic, Top, Fit, AstroButton, Dots, Session, makeSess, MicGate, Rainfall, Burst, TalkingFriend, useLater, talkVis } from './ui.jsx'
 import { LiveAstro } from './astro.jsx'
 import { Friend, LiveFriend, friendColor } from './friends.jsx'
 import { Place, Munch, Bubbles, Rocket, Hop, Torch, Eggs, Pairs, Race, Train, Web, Which, Silly, Sort } from './games.jsx'
 import { Machine, Echo, Turtle, Volcano, Riddles, Knock, PictureTalk, Letters } from './explore.jsx'
 import { Meet } from './mouth.jsx'
 import { Shelf, Reader } from './stories.jsx'
-import { Album, Present, STICK } from './album.jsx'
+import { Album, Present, giveAny, STICK } from './album.jsx'
 import { Gate, Grown, SoundCheck, Flag, accName } from './grown.jsx'
 import { Talk, sfx, wake, loadPack } from './audio.js'
 import { closeMic, micState } from './mic.js'
 import { useS, set, get, friend, patchFriend, stageOf, today, doneToday } from './store.js'
 import { FRIENDS, FR, LEVELS, levelsFor, minLevel, items, ui, shuffle, tx, REELS } from './data.js'
 import { autoSave, stopSaving } from './offline.js'
+import { openBundle } from './pics.js'
 
 /* ── what there is to play ── n = how many things to say, w = works for these levels */
 const GAMES = {
@@ -44,8 +45,8 @@ function plan(st, sid) {
   const tries = S.reduce((n, x) => n + (TRIES[x.k] || 0), S[0].n || 8); if (tries < 48) S.splice(S.length - 1, 0, { k: voice[4], lv })
   return S
 }
-function Adventure({ sid, onHome }) {
-  const st = useS(), steps = useMemo(() => plan(get(), sid), []), [i, setI] = useState(0), [mid, setMid] = useState(true), [end, setEnd] = useState(''), sess = useMemo(() => makeSess(sid, lvOf(get(), sid)), []), was = useMemo(() => stageOf(friend(get(), sid).xp), [])
+function Adventure({ sid, onHome, at = '' }) {
+  const st = useS(), steps = useMemo(() => plan(get(), sid), []), [i, setI] = useState(0), [mid, setMid] = useState(true), [end, setEnd] = useState(at), sess = useMemo(() => makeSess(sid, lvOf(get(), sid)), []), was = useMemo(() => stageOf(friend(get(), sid).xp), [])
   const log = (full, feel) => {
     const e = { d: today(), s: FR[sid].g, lv: LEVELS[sess.lv].n, n: sess.n, got: sess.got, close: sess.close, again: sess.again, sec: Math.round((Date.now() - sess.t0) / 1000), full, ...(feel ? { feel } : {}) }
     set(s => ({ log: [...s.log, e].slice(-400), days: s.log.some(x => x.d === e.d) ? s.days : s.days + 1 }))
@@ -57,10 +58,10 @@ function Adventure({ sid, onHome }) {
     set(s => ({ log: s.log.map((e, k) => k === s.log.length - 1 ? { ...e, feel: f } : e) })); patchFriend(sid, q => { const L = levelsFor(sid), at = L.indexOf(lvOf(get(), sid)); let up = q.up || 0; up = f === 'easy' ? Math.max(1, up + 1) : f === 'hard' ? Math.min(-1, up - 1) : 0; if (up >= 2 && at < L.length - 1) return { lv: L[at + 1], up: 0 }; if (up <= -2 && at > 1) return { lv: L[at - 1], up: 0 }; return { up } }); setEnd('bye')
   }
   const its = useMemo(() => { const s = steps[i], g = GAMES[s.k]; return s.lv != null && g ? gameItems(s.k, sid, s.lv, { ...friend(get(), sid).seen, ...sess.seen }) : null }, [i])
-  if (end === 'grow') return <Grow sid={sid} from={was} to={stageOf(friend(st, sid).xp)} onDone={() => setEnd('gift')} />
-  if (end === 'gift') return <Present onDone={() => setEnd('album')} />
+  if (end === 'grow') return <Grow sid={sid} from={was} to={stageOf(friend(st, sid).xp)} onDone={() => setEnd('gift')} onHome={() => { giveAny(); onHome() }} />
+  if (end === 'gift') return <Present onDone={() => setEnd('album')} onHome={onHome} />
   if (end === 'album') return <Album onDone={() => { const a = sess.got + sess.close + sess.again; if (a >= 10) { const p = sess.got / a; feel(p >= .8 ? 'easy' : p >= .5 ? 'half' : 'hard') } else setEnd('ask') }} />
-  if (end === 'ask') return <CheckIn sid={sid} n={sess.n} onPick={feel} />
+  if (end === 'ask') return <CheckIn sid={sid} n={sess.n} onPick={feel} onHome={onHome} />
   if (end === 'bye') return <Bye sid={sid} n={sess.n} onHome={onHome} />
   if (mid) return <Path i={i} n={steps.length} sid={sid} onGo={() => setMid(false)} onHome={stop} k={steps[i].k} />
   const s = steps[i], P = { sid, onHome: stop, onDone: next }
@@ -76,23 +77,23 @@ function Path({ i, n, sid, onGo, onHome, k }) {
     <div className="wanderer" style={{ left: me[0] + '%', top: me[1] + '%' }}><LiveAstro /></div>
     <button type="button" className="nextgame popin" onClick={() => { wake(); sfx('tap'); onGo() }} aria-label={'Play ' + G.n} style={{ '--a': RAMP[G.c][0], '--b': RAMP[G.c][1], '--c': RAMP[G.c][2] }}><Pic p={G.p} s={9} /><b>{G.n}</b><span className="go"><LuPlay size="calc(var(--u) * 4)" fill="currentColor" /></span></button></div>
 }
-function Grow({ sid, from, to, onDone }) {
+function Grow({ sid, from, to, onDone, onHome }) {
   const [s, setS] = useState(from), wait = useLater(); useEffect(() => { sfx('win'); wait(() => { if (to !== from) sfx('spark'); setS(to) }, 1300) }, [])
-  return <div className="screen grow"><Place bg="garden" /><Rainfall on n={50} /><div className={'growbox' + (s !== from ? ' up' : '')}><LiveFriend id={sid} stage={s} m={20} className="jump" /></div>{to !== from ? <AstroButton say="grow" mood="cheer" s={11} /> : null}<Pill c="sun" s={1.5} icon={LuArrowRight} label="Go on" className="pulse" onClick={onDone}>Hooray!</Pill></div>
+  return <div className="screen grow"><Place bg="garden" /><Rainfall on n={50} /><Top onHome={onHome} label="Go home" icon={LuHouse} /><Fit className="pairrow"><div className={'grewbox' + (s !== from ? ' up' : '')}><LiveFriend id={sid} stage={s} m={20} className="jump" /></div><div className="wonside">{to !== from ? <AstroButton say="grow" mood="cheer" s={11} /> : null}<Pill c="sun" s={1.5} icon={LuArrowRight} label="Go on" className="pulse" onClick={onDone}>Hooray!</Pill></div></Fit></div>
 }
-function CheckIn({ sid, n, onPick }) {
-  return <div className="screen checkin"><Place bg="sky" /><section className="askcard popin"><small className="forg">For the grown-up</small><h2>How did the <b>{FR[sid].g.split(' ')[0]}</b> sound today?</h2><p>{n} tries. Well done, both of you!</p><div className="trio">{[['easy', 'grinning-face-with-big-eyes', 'Clear', 'most of the time'], ['half', 'slightly-smiling-face', 'Half', 'clear about half the time'], ['hard', 'thinking-face', 'Not yet', 'hardly ever clear']].map(([k, p, t, d]) => <button type="button" key={k} className="bigcard" onClick={() => { sfx('good'); onPick(k) }}><Pic p={p} s={8} /><b>{t}</b><small>{d}</small></button>)}</div><p className="fine">Astro uses this to pick the right level next time.</p></section></div>
+function CheckIn({ sid, n, onPick, onHome }) {
+  return <div className="screen checkin"><Place bg="sky" /><Top onHome={onHome} label="Go home" icon={LuHouse} /><Fit><section className="askcard popin"><small className="forg">For the grown-up</small><h2>How did the <b>{FR[sid].g.split(' ')[0]}</b> sound today?</h2><p>{n} tries. Well done, both of you!</p><div className="trio">{[['easy', 'grinning-face-with-big-eyes', 'Clear', 'most of the time'], ['half', 'slightly-smiling-face', 'Half', 'clear about half the time'], ['hard', 'thinking-face', 'Not yet', 'hardly ever clear']].map(([k, p, t, d]) => <button type="button" key={k} className="bigcard" onClick={() => { sfx('good'); onPick(k) }}><Pic p={p} s={8} /><b>{t}</b><small>{d}</small></button>)}</div><p className="fine">Astro uses this to pick the right level next time.</p></section></Fit></div>
 }
 function Bye({ sid, n, onHome }) {
   const st = useS(), [box, b] = useBox(); useEffect(() => { const t = setTimeout(() => Talk.play(ui('homedone').a), 900); if (!get().quiet) return () => clearTimeout(t); clearTimeout(t) }, [])
-  return <div className="screen bye"><Place bg="beach" /><Rainfall on n={36} /><div className="byerow"><div style={{ width: 'calc(var(--u) * 19)' }}><LiveAstro mood="cheer" talk={talkVis} /></div><div style={{ width: 'calc(var(--u) * 17)' }}><LiveFriend id={sid} stage={stageOf(friend(st, sid).xp)} m={20} className="jump" /></div></div><p className="speech big" role="status">All done for today! Now you can play anything.</p><Pill c="sun" s={1.5} icon={LuHouse} label="Go home" className="pulse" onClick={onHome}>Home</Pill></div>
+  return <div className="screen bye"><Place bg="beach" /><Rainfall on n={36} /><Fit className="pairrow"><div className="byerow"><div style={{ width: 'calc(var(--u) * 19)' }}><LiveAstro mood="cheer" talk={talkVis} /></div><div style={{ width: 'calc(var(--u) * 17)' }}><LiveFriend id={sid} stage={stageOf(friend(st, sid).xp)} m={20} className="jump" /></div></div><div className="wonside"><p className="speech big" role="status">All done for today! Now you can play anything.</p><Pill c="sun" s={1.5} icon={LuHouse} label="Go home" className="pulse" onClick={onHome}>Home</Pill></div></Fit></div>
 }
 /* ── free play ── tries still count, and go in the record as extra */
 function Free({ sid, C, items: its, onHome, onDone, props = {} }) {
   const st = get(), sess = useMemo(() => makeSess(sid, lvOf(st, sid)), []), end = useCallback(go => { Talk.stop(); if (sess.n) { set(s => { const d = today(), g = FR[sid].g, k = s.log.map((e, i) => [e, i]).reverse().find(([e]) => e.d === d && e.s === g); if (k) { const L = s.log.slice(); L[k[1]] = { ...k[0], x: (k[0].x || 0) + sess.n }; return { log: L } } return { log: [...s.log, { d, s: g, lv: LEVELS[sess.lv].n, n: 0, x: sess.n, got: sess.got, close: sess.close, again: sess.again, sec: Math.round((Date.now() - sess.t0) / 1000), full: true }].slice(-400), days: s.log.some(e => e.d === d) ? s.days : s.days + 1 } }); patchFriend(sid, f => { const seen = { ...f.seen }; for (const q in sess.seen) seen[q] = (seen[q] || 0) + sess.seen[q]; return { seen } }) } go() }, [])
   return <Session value={sess}><MicGate onBack={onHome}><C sid={sid} items={its} onHome={() => end(onHome)} onDone={() => end(onDone)} {...props} /></MicGate></Session>
 }
-function Won({ onAgain, onHome, sid }) { useEffect(() => { sfx('win') }, []); return <div className="screen wonit"><Place bg="hill" /><Rainfall on n={40} /><div className="growbox"><LiveFriend id={sid} stage={stageOf(friend(get(), sid).xp)} m={20} className="jump" /></div><div className="row"><Round c="white" s={9} icon={LuHouse} label="Back to the games" onClick={onHome} /><Round c="sun" s={13} icon={LuPlay} label="Play again" className="pulse" onClick={onAgain} /></div></div> }
+function Won({ onAgain, onHome, sid }) { useEffect(() => { sfx('win') }, []); return <div className="screen wonit"><Place bg="hill" /><Rainfall on n={40} /><Fit className="pairrow"><div className="grewbox"><LiveFriend id={sid} stage={stageOf(friend(get(), sid).xp)} m={20} className="jump" /></div><div className="row"><Round c="white" s={9} icon={LuHouse} label="Back to the games" onClick={onHome} /><Round c="sun" s={13} icon={LuPlay} label="Play again" className="pulse" onClick={onAgain} /></div></Fit></div> }
 
 /* ── menus ── */
 const Tile = ({ g, onClick, ear }) => <button type="button" className={'tile' + (/night|plum/.test(g.c) ? ' inv' : '')} aria-label={g.n} style={{ '--a': RAMP[g.c][0], '--b': RAMP[g.c][1], '--c': RAMP[g.c][2] }} onClick={() => { wake(); sfx('tap'); onClick() }}>{g.p === 'abc' ? <span className="abc" aria-hidden="true"><i>a</i><i>b</i><i>c</i></span> : <Pic p={g.p} s={8} />}<b>{g.n}</b>{ear ? <span className="earmark"><LuEar size="calc(var(--u) * 2.2)" strokeWidth={3} /></span> : null}</button>
@@ -121,19 +122,19 @@ function Home({ go }) {
     <div className={'playbox' + (no ? ' nudge' : '')} key={'p' + no}><button type="button" className={'play' + (done ? ' again' : ' pulse')} aria-label={done ? "Play another adventure" : "Play today's adventure"} onClick={() => { wake(); sfx('spark'); go('play') }}><LuPlay size="calc(var(--u) * 8.4)" fill="currentColor" strokeWidth={2.2} /></button><p className="today">{done ? <><LuCheck size="calc(var(--u) * 2.4)" strokeWidth={4} /> Done today</> : "Today's adventure"}</p></div>
     <nav className="doors">{door('stories', 'open-book', 'Stories', 'coral')}{door('games', 'video-game', 'Games', 'sky')}{door('explore', 'world-map', 'Explore', 'grass')}{door('album', 'glowing-star', 'Stickers', 'violet')}</nav></div>
 }
-function Rest({ onOk }) { useEffect(() => { Talk.stop(); closeMic(); if (!get().quiet) Talk.play(ui('break').a) }, []); return <div className="screen rest"><Place bg="bedroom" fl={['night']} /><AstroButton say="break" mood="sleep" s={20} side="up" hush /><Pill c="white" s={1.1} icon={LuArrowRight} label="Carry on" onClick={onOk}>Carry on</Pill></div> }
+function Rest({ onOk }) { useEffect(() => { Talk.stop(); closeMic(); if (!get().quiet) Talk.play(ui('break').a) }, []); return <div className="screen rest"><Place bg="bedroom" fl={['night']} /><Fit className="gap3"><AstroButton say="break" mood="sleep" s={20} side="up" hush /><Pill c="white" s={1.1} icon={LuArrowRight} label="Carry on" onClick={onOk}>Carry on</Pill></Fit></div> }
 
 /* if anything ever breaks, a child sees Astro and a way home, not an empty page; progress is already saved */
 class Safe extends Component {
   state = { bad: false }
   static getDerivedStateFromError() { return { bad: true } }
   componentDidCatch(e) { try { Talk.stop() } catch (x) { } console.error(e) }
-  render() { return this.state.bad ? <div className="screen rest"><Place bg="hill" /><div style={{ width: 'calc(var(--u) * 22)' }}><LiveAstro mood="think" /></div><p className="speech lead">Oops! Let us start again.</p><Pill c="sun" s={1.4} icon={LuHouse} label="Go home" onClick={() => location.reload()}>Home</Pill></div> : this.props.children }
+  render() { return this.state.bad ? <div className="screen rest"><Place bg="hill" /><Fit className="gap3"><div style={{ width: 'calc(var(--u) * 20)' }}><LiveAstro mood="think" /></div><p className="speech lead">Oops! Let us start again.</p><Pill c="sun" s={1.4} icon={LuHouse} label="Go home" onClick={() => location.reload()}>Home</Pill></Fit></div> : this.props.children }
 }
 /* for testing on my own machine only: #story=id,page opens one page of a story */
-const test = location.hostname === '127.0.0.1' && /^#story=([\w-]+),(\d+)/.exec(location.hash)
+const test = location.hostname === '127.0.0.1' && /^#story=([\w-]+),(\d+)/.exec(location.hash), testEnd = location.hostname === '127.0.0.1' && /^#end=(\w+)/.exec(location.hash)
 function App() {
-  const st = useS(), [r, setR] = useState(() => test ? 'test' : !st.accSet ? 'hello' : !st.sid ? 'first' : 'home'), [arg, setArg] = useState(null), [rest, setRest] = useState(false), t0 = useRef(Date.now()), sid = st.sid || 's'
+  const st = useS(), [r, setR] = useState(() => test ? 'test' : testEnd ? 'testend' : !st.accSet ? 'hello' : !st.sid ? 'first' : 'home'), [arg, setArg] = useState(null), [rest, setRest] = useState(false), t0 = useRef(Date.now()), sid = st.sid || 's'
   const go = (n, a = null) => { Talk.stop(); setArg(a); setR(n) }
   useEffect(() => { const f = () => wake(); addEventListener('pointerdown', f); addEventListener('keydown', f); return () => { removeEventListener('pointerdown', f); removeEventListener('keydown', f) } }, [])
   useEffect(() => { const t = setInterval(() => { if (document.hidden) { t0.current += 15000; return } if (st.breakMin && r === 'home' && Date.now() - t0.current > st.breakMin * 6e4) { setRest(true) } }, 15000); return () => clearInterval(t) }, [st.breakMin, r])
@@ -143,6 +144,7 @@ function App() {
   const home = () => go('home'), key = r + JSON.stringify(arg)
   if (rest) return <Rest onOk={() => { t0.current = Date.now(); setRest(false) }} />
   switch (r) {
+    case 'testend': return <Adventure key="t" sid={sid} onHome={home} at={testEnd[1]} />
     case 'test': return <Free sid={sid} C={Reader} props={{ id: test[1], from: +test[2], onClose: home }} onHome={home} onDone={home} />
     case 'hello': return <PickEnglish onDone={() => go(st.sid ? 'home' : 'first')} />
     case 'english': return <PickEnglish onDone={home} onBack={home} />
@@ -162,5 +164,6 @@ function App() {
   }
 }
 document.addEventListener('gesturestart', e => e.preventDefault()); document.addEventListener('dblclick', e => e.preventDefault(), { passive: false })
-createRoot(document.getElementById('root')).render(<><PaintBox /><Defs /><StageBox><Safe><App /></Safe></StageBox></>)
-if ('serviceWorker' in navigator && (location.protocol === 'https:' && !/claudeusercontent|claude\.ai/.test(location.hostname) || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }))
+const start = () => createRoot(document.getElementById('root')).render(<><PaintBox /><Defs /><StageBox><Safe><App /></Safe></StageBox></>)
+if (window.ASTRO_BUNDLE) openBundle().catch(() => { }).then(start); else start()
+if ('serviceWorker' in navigator && !window.ASTRO_BUNDLE && (location.protocol === 'https:' && !/claudeusercontent|claude\.ai/.test(location.hostname) || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }))

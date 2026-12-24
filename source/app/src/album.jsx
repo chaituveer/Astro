@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { LuArrowLeft, LuArrowRight } from 'react-icons/lu'
-import { useBox, useStage, Round, Pic, Top, Dots, AstroButton, Rainfall, Burst, Pill, useLater } from './ui.jsx'
+import { LuArrowLeft, LuArrowRight, LuHouse } from 'react-icons/lu'
+import { useBox, useStage, Round, Pic, Top, Dots, AstroButton, Rainfall, Burst, Pill, Fit, useLater } from './ui.jsx'
 import { Back, Front } from './scene.jsx'
 import { Place } from './games.jsx'
 import { sfx, Talk } from './audio.js'
@@ -23,10 +23,13 @@ export function Album({ onHome, onDone }) {
     {drag ? <div className="dragging" style={{ left: drag.x, top: drag.y }}><Pic p={STICK[st.stk[drag.k].i % STICK.length]} s={10} /></div> : null}</div>
 }
 /* three presents, one choice */
-export function Present({ onDone }) {
-  const st = useS(), [got, setGot] = useState(null), wait = useLater(), have = new Set(st.stk.map(s => s.i % STICK.length)), opts = useMemo(() => { const free = STICK.map((_, i) => i).filter(i => !have.has(i)); return shuffle((free.length >= 3 ? free.slice(0, 14) : STICK.map((_, i) => i))).slice(0, 3) }, [])
+const freeOnes = st => { const have = new Set(st.stk.map(s => s.i % STICK.length)), free = STICK.map((_, i) => i).filter(i => !have.has(i)); return shuffle(free.length >= 3 ? free.slice(0, 14) : STICK.map((_, i) => i)) }
+/* a child who leaves before opening a present still gets a sticker */
+export const giveAny = () => giveSticker(freeOnes(get())[0])
+export function Present({ onDone, onHome }) {
+  const [got, setGot] = useState(null), { tall } = useStage(), wait = useLater(), opts = useMemo(() => freeOnes(get()).slice(0, 3), [])
   const take = k => { if (got != null) return; setGot(k); giveSticker(opts[k]); sfx('spark'); wait(() => sfx('win'), 380) }
-  return <div className="screen present"><Place bg="hill" /><Rainfall on={got != null} n={50} />
-    {got == null ? <><AstroButton say="present" mood="cheer" s={15} side="up" /><div className="trio gifts">{opts.map((o, k) => <button type="button" key={k} className="giftbtn bob" style={{ animationDelay: k * .25 + 's' }} aria-label={'Present ' + (k + 1)} onClick={() => take(k)}><Pic p="wrapped-gift" s={13} style={{ filter: `hue-rotate(${[0, 130, 230][k]}deg)` }} /></button>)}</div></>
-      : <><div className="won"><Burst go={1} n={24} /><Pic p={STICK[opts[got]]} s={26} className="popin big" /></div><AstroButton say="sticker" mood="cheer" s={11} /><Pill c="sun" s={1.5} icon={LuArrowRight} label="Put the sticker in the album" className="pulse" onClick={onDone}>Stick it!</Pill></>}</div>
+  return <div className="screen present"><Place bg="hill" /><Rainfall on={got != null} n={50} /><Top onHome={() => { if (got == null) giveAny(); onHome() }} label="Go home" icon={LuHouse} />
+    {got == null ? <Fit key="a" className="gap3"><AstroButton say="present" mood="cheer" s={tall ? 15 : 12} side={tall ? 'up' : 'right'} /><div className="trio gifts">{opts.map((o, k) => <button type="button" key={k} className="giftbtn bob" style={{ animationDelay: k * .25 + 's' }} aria-label={'Present ' + (k + 1)} onClick={() => take(k)}><Pic p="wrapped-gift" s={13} style={{ filter: `hue-rotate(${[0, 130, 230][k]}deg)` }} /></button>)}</div></Fit>
+      : <Fit key="b" className="pairrow"><div className="won"><Burst go={1} n={24} /><Pic p={STICK[opts[got]]} s={tall ? 26 : 23} className="popin big" /></div><div className="wonside"><AstroButton say="sticker" mood="cheer" s={11} /><Pill c="sun" s={1.5} icon={LuArrowRight} label="Put the sticker in the album" className="pulse" onClick={onDone}>Stick it!</Pill></div></Fit>}</div>
 }

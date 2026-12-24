@@ -1,6 +1,6 @@
 // Astro works without internet. The page itself is always checked for a newer version first;
 // voices and pictures never change under the same address, so the saved copy is used straight away.
-const SHELL = 'astro-shell-7091bb73f1', MEDIA = 'astro-media-1';
+const SHELL = 'astro-shell-e4368f0ee4', MEDIA = 'astro-media-1';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'files.json', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'fonts/reading.woff2', 'fonts/reading-bold.woff2', 'fonts/bagel.woff2'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil((async () => {

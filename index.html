@@ -10,8 +10,14 @@
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Astro"><meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/bagel.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/reading-bold.woff2" as="font" type="font/woff2" crossorigin>
-<style>html{background:#8FDCF7}.boot{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(#8FDCF7,#DDF4FD)}.boot img{width:132px;height:132px;animation:boot 1.1s ease-in-out infinite alternate}@keyframes boot{to{transform:translateY(-14px)}}@media (prefers-reduced-motion:reduce){.boot img{animation:none}}</style>
+<style>html{background:#8FDCF7}.boot{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(#8FDCF7,#DDF4FD)}.boot img{width:132px;height:132px;animation:boot 1.1s ease-in-out infinite alternate}@keyframes boot{to{transform:translateY(-14px)}}@media (prefers-reduced-motion:reduce){.boot img{animation:none}}.toold{max-width:22em;padding:1.5em;text-align:center;font:600 1.15em/1.5 Trebuchet MS,sans-serif;color:#3B2352}.toold img{animation:none;width:96px;height:96px}</style>
 <link rel="stylesheet" href="style.css">
 </head>
-<body><div id="root"><div class="boot"><img src="icon-192.png" alt="Astro is getting ready"></div></div><noscript>Astro needs JavaScript to play.</noscript><script src="app.js"></script></body>
+<body><div id="root"><div class="boot"><img src="icon-192.png" alt="Astro is getting ready"></div></div><noscript>Astro needs JavaScript to play.</noscript><script>
+/* A browser that is too old gets a plain message, not a broken game. Written for old browsers, so no new kinds of code in here. */
+(function(){function say(t){var r=document.getElementById('root');r.innerHTML='<div class="boot"><div class="toold"><img src="icon-192.png" alt=""><p></p></div></div>';r.getElementsByTagName('p')[0].appendChild(document.createTextNode(t))}
+var c=window.CSS&&CSS.supports;
+if(!(c&&CSS.supports('aspect-ratio','1')&&CSS.supports('inset','0')&&window.ResizeObserver&&(window.AudioContext||window.webkitAudioContext))){window.ASTRO_OLD=true;say('This browser is too old for Astro. Please update it, or open this page in a newer Chrome, Edge, Firefox or Safari.');return}
+window.addEventListener('load',function(){setTimeout(function(){if(document.querySelector('.boot'))say('Astro could not start. Please reload the page. If that does not help, try another browser.')},window.ASTRO_BUNDLE?25000:4000)})})()
+</script><script src="app.js"></script></body>
 </html>

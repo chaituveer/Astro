@@ -166,5 +166,5 @@ function App() {
 }
 document.addEventListener('gesturestart', e => e.preventDefault()); document.addEventListener('dblclick', e => e.preventDefault(), { passive: false })
 const start = () => createRoot(document.getElementById('root')).render(<><PaintBox /><Defs /><StageBox><Safe><App /></Safe></StageBox></>)
-if (window.ASTRO_BUNDLE) openBundle().catch(() => { }).then(start); else start()
+if (window.ASTRO_OLD) { /* index.html has already said that this browser is too old */ } else if (window.ASTRO_BUNDLE) openBundle().catch(() => { }).then(start); else start()
 if ('serviceWorker' in navigator && !window.ASTRO_BUNDLE && (location.protocol === 'https:' && !/claudeusercontent|claude\.ai/.test(location.hostname) || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }))

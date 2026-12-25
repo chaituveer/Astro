@@ -290,3 +290,20 @@ img{-webkit-user-drag:none}
 .short .picker{padding-bottom:calc(var(--u)*2.2)}.short .picks .turts{height:calc(var(--u)*9)}.short .picks .bigcard b{line-height:1.05}
 /* in a low window the path is drawn higher, so the button for the next game never covers Astro's feet */
 .short .pathway .stone,.short .pathway .wanderer{margin-top:calc(var(--u)*-5)}.short .pathway .trail{translate:0 calc(var(--u)*-5)}
+/* Older Chrome does not stretch what is inside a button. Without this the story books had no cover pictures there. */
+.book{align-items:stretch}
+/* Chrome before 104 does not know translate, scale and rotate as properties of their own. The same places, written the older way. */
+@supports not (translate:0){
+.eater,.eggbox,.runner,.goal,.load,.cavefriend,.walker,.fb,.doorway,.speech.joke,.nextgame{transform:translateX(-50%)}
+.nextgame:active{transform:translate(-50%,calc(var(--u)*.38))}
+.rocketgame .ship{transform:translateX(-50%);animation:none}
+.cavefriend.talk{animation:none}
+.spot,.hid,.stone,.albumpage .stick,.bigletter{transform:translate(-50%,-50%)}
+.bubble{animation:none}.bubble.sel{transform:translate(-50%,-50%) scale(1.22)}.hid.cur{transform:translate(-50%,-50%) scale(1.25)}
+.hopgame .pad{transform:translate(-50%,-50%);animation:none}.hopgame .pad .pic{transform:translateY(-36%)}.hopgame .pad .tag{transform:translateY(-80%)}
+.hopper{transform:translate(-50%,-88%)}.step{transform:translate(-50%,50%)}.wanderer{transform:translate(-50%,-92%)}
+.bigletter.tucked{transform:translate(-50%,-50%) scale(.62)}.wide .bigletter.tucked{transform:translate(-50%,-50%)}
+.stone.last .pic{transform:translateY(-22%)}.tall .pathway .trail{transform:translateY(calc(var(--u)*-7))}.short .pathway .trail{transform:translateY(calc(var(--u)*-5))}
+.dragging{transform:translate(-50%,-60%) scale(1.15)}.sec[open] summary svg{transform:rotate(180deg)}
+.walker .pic{transform:scaleX(-1)}.walker.on .pic{animation:none}
+}

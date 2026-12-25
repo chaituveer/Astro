@@ -36,8 +36,8 @@ export function Echo({ sid, onHome }) {
   useEffect(() => { if (say.mine && say.mine !== (take && take.src)) { const t = { ...say.mine, src: say.mine, id: (take ? take.id : 0) + 1 }; setTake(t); wait(() => back(t, fx), 260) } }, [say.mine])
   return <Board bg="cave" onHome={onHome} help="echo" className="echogame" say={say} foot={<><SayCard say={say} small /><div className="earpair"><Ear say={say} /><Round c="white" s={6.4} icon={LuArrowRight} label="Something else to say" onClick={() => { setTake(null); setI(i + 1) }} /></div></>}>
     <div className={'cavefriend' + (busy ? ' talk' : '')}><TalkingFriend id={sid} m={busy ? 10 : say.live ? 11 : 0} /></div>
-    <div className="voices">{VOICES.map(([f, p, n]) => <button type="button" key={f} className={'voice' + (fx === f ? ' on' : '')} aria-label={n} onClick={() => { setFx(f); sfx('tap'); wait(() => back(take, f), 180) }}><Pic p={p} s={5.2} /><b>{n}</b></button>)}</div>
-    {m !== 'on' ? <p className="note">Echo Cave needs the microphone.</p> : null}
+    <div className="voices">{m !== 'on' ? <p className="note">Echo Cave needs the microphone.</p> : null}{VOICES.map(([f, p, n]) => <button type="button" key={f} className={'voice' + (fx === f ? ' on' : '')} aria-label={n} onClick={() => { setFx(f); sfx('tap'); wait(() => back(take, f), 180) }}><Pic p={p} s={5.2} /><b>{n}</b></button>)}</div>
+    
   </Board>
 }
 

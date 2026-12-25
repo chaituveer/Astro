@@ -307,3 +307,7 @@ img{-webkit-user-drag:none}
 .dragging{transform:translate(-50%,-60%) scale(1.15)}.sec[open] summary svg{transform:rotate(180deg)}
 .walker .pic{transform:scaleX(-1)}.walker.on .pic{animation:none}
 }
+/* The picture on a card is really hidden until the card is halfway round. A browser that cannot turn things in 3D would otherwise show every picture from the start. */
+.flip .fr{visibility:hidden;transition:visibility 0s linear .2s}.flip.up .fr{visibility:visible;transition-delay:.1s}.flip .bk{transition:visibility 0s linear .1s}.flip.up .bk{visibility:hidden;transition-delay:.2s}
+.voices .note{position:static;grid-column:1/-1;justify-self:center;background:var(--paper);color:var(--ink);border-radius:99px;padding:calc(var(--u)*.7) calc(var(--u)*1.8);font-size:calc(var(--u)*2);font-weight:700}
+.reel .verb{flex:none;height:calc(var(--u)*10.4);width:100%}

@@ -29,12 +29,14 @@ export function useBox() {
   }, [])
   return [ref, b]
 }
+/* The size of an icon, in the app's own unit. It must be a style: Chrome before 2026 ignores calc() and var() in the width and height that react-icons writes on the picture itself, and then the icon fills everything. */
+export const sz = n => ({ width: `calc(var(--u) * ${n})`, height: `calc(var(--u) * ${n})` })
 export const Round = ({ c = 'sun', s = 8, icon: I, label, onClick, children, className = '', dis, k = .5, snd = 'tap', style, ...p }) =>
   <button type="button" className={'round ' + className} aria-label={label} title={label} disabled={dis} style={{ '--a': RAMP[c][0], '--b': RAMP[c][1], '--c': RAMP[c][2], '--s': s, ...style }} onClick={e => { wake(); snd && sfx(snd); onClick && onClick(e) }} {...p}>
-    {I ? <I size={`calc(var(--u) * ${s * k})`} strokeWidth={2.8} /> : children}</button>
+    {I ? <I style={sz(s * k)} strokeWidth={2.8} /> : children}</button>
 export const Pill = ({ c = 'sun', icon: I, label, onClick, children, className = '', s = 1, dis, snd = 'tap', style, ...p }) =>
   <button type="button" className={'pill ' + className} aria-label={label} disabled={dis} style={{ '--a': RAMP[c][0], '--b': RAMP[c][1], '--c': RAMP[c][2], '--k': s, ...style }} onClick={e => { wake(); snd && sfx(snd); onClick && onClick(e) }} {...p}>
-    {I ? <I size={`calc(var(--u) * ${3.2 * s})`} strokeWidth={2.8} /> : null}{children}</button>
+    {I ? <I style={sz(3.2 * s)} strokeWidth={2.8} /> : null}{children}</button>
 /* a picture from the library, or one of our own drawings */
 export const Pic = ({ p, s = 12, className = '', style, alt = '' }) => CUSTOM[p]
   ? <svg className={'pic ' + className} viewBox="-64 -112 128 128" style={{ width: `calc(var(--u) * ${s})`, height: `calc(var(--u) * ${s})`, ...style }} role={alt ? 'img' : undefined} aria-label={alt || undefined} aria-hidden={alt ? undefined : true}>{CUSTOM[p]}</svg>
@@ -48,7 +50,7 @@ export function AstroButton({ say, s = 14, mood = 'idle', text, side = 'right', 
   useEffect(() => { if (!hush && line && !st.quiet) { const t = setTimeout(go, 450); return () => clearTimeout(t) } }, [line && line.a])
   return <div className={`astrobtn ${side} ${className}`}>
     <button type="button" className="bare" aria-label={'Astro. Tap to hear: ' + (line ? line.t : '')} onClick={() => { wake(); go() }} style={{ width: `calc(var(--u) * ${s})` }}><LiveAstro mood={on ? 'happy' : mood} talk={talkVis} /></button>
-    {line && text !== false ? <button type="button" className="speech" onClick={() => { wake(); go() }}><span>{line.t}</span><LuVolume2 className="spk" size="calc(var(--u) * 2.4)" strokeWidth={3} /></button> : null}
+    {line && text !== false ? <button type="button" className="speech" onClick={() => { wake(); go() }}><span>{line.t}</span><LuVolume2 className="spk" style={sz(2.4)} strokeWidth={3} /></button> : null}
   </div>
 }
 /* ── little rewards ── */
@@ -104,8 +106,8 @@ export function useSay({ item, on = true, reps = 1, onTry, onDone, again = 0 }) 
 export function Ear({ say, s = 11 }) {
   const ring = useRef(null); const m = useMic()
   useFrames(m === 'on', M => { if (ring.current) ring.current.style.setProperty('--lv', say.listening ? M.level.toFixed(2) : 0) })
-  if (m !== 'on') return <button type="button" className="round ear hand pulse" style={{ '--a': RAMP.coral[0], '--b': RAMP.coral[1], '--c': RAMP.coral[2], '--s': s }} aria-label="I said it" disabled={!say.on || say.score} onClick={() => { wake(); say.said(null) }}><LuHand size={`calc(var(--u) * ${s * .54})`} strokeWidth={2.6} /></button>
-  return <div ref={ring} className={'ear mic' + (say.listening ? ' on' : '') + (say.live ? ' live' : '')} style={{ '--s': s }} role="img" aria-label={say.listening ? 'Astro is listening. Your turn!' : 'Wait'}><i /><i /><b><LuMic size={`calc(var(--u) * ${s * .5})`} strokeWidth={2.6} /></b></div>
+  if (m !== 'on') return <button type="button" className="round ear hand pulse" style={{ '--a': RAMP.coral[0], '--b': RAMP.coral[1], '--c': RAMP.coral[2], '--s': s }} aria-label="I said it" disabled={!say.on || say.score} onClick={() => { wake(); say.said(null) }}><LuHand style={sz(s * .54)} strokeWidth={2.6} /></button>
+  return <div ref={ring} className={'ear mic' + (say.listening ? ' on' : '') + (say.live ? ' live' : '')} style={{ '--s': s }} role="img" aria-label={say.listening ? 'Astro is listening. Your turn!' : 'Wait'}><i /><i /><b><LuMic style={sz(s * .5)} strokeWidth={2.6} /></b></div>
 }
 const Words = ({ t, on }) => <>{t.split(' ').map((w, i) => <span key={i} className={i === on ? 'w hit' : 'w'}>{w} </span>)}</>
 export function SayText({ item, wd }) {
@@ -122,7 +124,7 @@ export function SayCard({ say, small, pic = true, className = '' }) {
     <Round c="sun" s={small ? 6.4 : 7.4} icon={LuVolume2} k={.56} label={'Hear it: ' + item.t} className={'hearbtn' + (say.miss > 1 ? ' pulse' : '')} snd={null} onClick={() => say.hear()} />
     {say.mine ? <Round c="sky" s={small ? 5 : 5.6} icon={LuEar} label="Hear yourself" className="minebtn popin" snd={null} onClick={say.playMine} /> : null}
     {say.score ? <div className="score popin" role="group" aria-label="Grown-up: how was that one?"><Round c="grass" s={7} icon={LuCheck} label="Clear" snd={null} onClick={() => say.count('got')} /><Round c="sun" s={7} label="Nearly" snd={null} onClick={() => say.count('close')}><b className="tilde">~</b></Round><Round c="coral" s={7} icon={LuRotateCcw} label="Try again" snd="oops" onClick={() => say.count('again')} /></div> : null}
-    {say.reps > 1 && !say.score ? <div className="reps" role="img" aria-label={`${say.n} of ${say.reps}`}>{Array.from({ length: say.reps }, (_, i) => <i key={i} className={i < say.n ? 'on' : ''}><LuStar size="calc(var(--u) * 2.6)" strokeWidth={3} fill={i < say.n ? RAMP.sun[1] : 'none'} /></i>)}</div> : null}
+    {say.reps > 1 && !say.score ? <div className="reps" role="img" aria-label={`${say.n} of ${say.reps}`}>{Array.from({ length: say.reps }, (_, i) => <i key={i} className={i < say.n ? 'on' : ''}><LuStar style={sz(2.6)} strokeWidth={3} fill={i < say.n ? RAMP.sun[1] : 'none'} /></i>)}</div> : null}
   </section>
 }
 export function TalkingFriend({ id, m = 0, ...p }) { const [v, setV] = useState(null), st = useS(); useEffect(() => onVis(setV), []); return <LiveFriend id={id} m={v != null ? v : m} stage={stageOf(friend(st, id).xp)} title={FR[id].n} {...p} /> }

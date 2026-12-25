@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { LuX, LuCheck, LuCopy, LuTrash2, LuVolume2, LuDownload, LuMic, LuChevronDown, LuArrowRight, LuLock } from 'react-icons/lu'
 import { useS, set, get, friend, patchFriend, stageOf, wipe } from './store.js'
 import { FRIENDS, FR, LEVELS, levelsFor, startLevel, tx, word, wordsFor, ui, shuffle, STORIES } from './data.js'
-import { Round, Pill, Pic, useLater } from './ui.jsx'
+import { Round, Pill, Pic, useLater, sz } from './ui.jsx'
 import { Friend } from './friends.jsx'
 import { MouthSide, MouthFront } from './mouth.jsx'
 import { Talk, sfx, wake } from './audio.js'
@@ -15,7 +15,7 @@ export function Gate({ onOpen, onBack }) {
   const [q, setQ] = useState(() => [6 + Math.floor(Math.random() * 4), 5 + Math.floor(Math.random() * 5)]), [a, setA] = useState(''), [bad, setBad] = useState(false)
   const key = n => { const v = (a + n).slice(0, 2); setA(v); if (v.length === String(q[0] + q[1]).length) { if (+v === q[0] + q[1]) onOpen(); else { sfx('oops'); setBad(true); setTimeout(() => { setBad(false); setA(''); setQ([6 + Math.floor(Math.random() * 4), 5 + Math.floor(Math.random() * 5)]) }, 600) } } }
   useEffect(() => { const f = e => { if (/^\d$/.test(e.key)) key(e.key) }; addEventListener('keydown', f); return () => removeEventListener('keydown', f) })
-  return <div className="sheetwrap"><div className="gatecard" role="dialog" aria-label="For grown-ups"><Round c="white" s={5.4} icon={LuX} label="Close" className="closer" snd="back" onClick={onBack} /><LuLock size="calc(var(--u) * 3.4)" /><h2>For grown-ups</h2><p className={'sum' + (bad ? ' shake' : '')}>{q[0]} + {q[1]} = <b>{a || '?'}</b></p><div className="keys">{[1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map(n => <button type="button" key={n} onClick={() => { sfx('tap'); key(n) }}>{n}</button>)}</div></div></div>
+  return <div className="sheetwrap"><div className="gatecard" role="dialog" aria-label="For grown-ups"><Round c="white" s={5.4} icon={LuX} label="Close" className="closer" snd="back" onClick={onBack} /><LuLock style={sz(3.4)} /><h2>For grown-ups</h2><p className={'sum' + (bad ? ' shake' : '')}>{q[0]} + {q[1]} = <b>{a || '?'}</b></p><div className="keys">{[1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map(n => <button type="button" key={n} onClick={() => { sfx('tap'); key(n) }}>{n}</button>)}</div></div></div>
 }
 const pct = e => { const n = e.got + e.close + e.again; return n ? Math.round(e.got / n * 100) : null }
 const FEEL = { easy: 'Clear', half: 'Half', hard: 'Not yet' }

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { LuVolume2, LuCamera, LuCameraOff, LuArrowRight } from 'react-icons/lu'
 import { Board, Place } from './games.jsx'
-import { useSay, SayCard, Ear, Round, Pill, TalkingFriend, useStage, Top, useLater, Dots } from './ui.jsx'
+import { useSay, SayCard, Ear, Round, Pill, TalkingFriend, useStage, Top, useLater, Dots, sz } from './ui.jsx'
 import { Talk, sfx, wake } from './audio.js'
 import { useFrames, useMic } from './mic.js'
 import { FR, soundItems, tx } from './data.js'
@@ -60,6 +60,6 @@ export function Meet({ sid, onDone, onHome, n = 7 }) {
   return <Board bg="hill" onHome={onHome} n={list.length} at={Math.max(0, i)} say={say} cardPic={false} className="meet" small foot={i < 0 ? <Pill c="sun" s={1.35} icon={LuArrowRight} label="My turn" onClick={() => setI(0)}>My turn</Pill> : null}
     right={navigator.mediaDevices && navigator.mediaDevices.getUserMedia ? <Round c="white" s={6} icon={mir ? LuCameraOff : LuCamera} label={mir ? 'Close the mirror' : 'Open the mirror'} onClick={() => setMir(!mir)} /> : null}>
     <div className="coach"><div className="mouths"><div className="frame"><MouthSide id={sid} /></div><div className="frame small">{mir ? <Mirror onFail={() => setMir(false)} /> : <MouthFront id={sid} />}</div></div>
-      <div className="tiprow"><div className="tipfriend"><TalkingFriend id={sid} /></div><button type="button" className="speech" onClick={() => { wake(); tip() }}><span>{tx(f.tip)}</span><LuVolume2 className="spk" size="calc(var(--u) * 2.4)" strokeWidth={3} /></button></div>{i >= 0 && HOLD.includes(sid) && list[i] && list[i].kind === 'sound' ? <Stretch say={say} /> : null}</div>
+      <div className="tiprow"><div className="tipfriend"><TalkingFriend id={sid} /></div><button type="button" className="speech" onClick={() => { wake(); tip() }}><span>{tx(f.tip)}</span><LuVolume2 className="spk" style={sz(2.4)} strokeWidth={3} /></button></div>{i >= 0 && HOLD.includes(sid) && list[i] && list[i].kind === 'sound' ? <Stretch say={say} /> : null}</div>
   </Board>
 }

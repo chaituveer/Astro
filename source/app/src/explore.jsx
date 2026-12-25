@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { LuArrowRight, LuArrowLeft, LuPlay, LuVolume2, LuMic, LuHand, LuDices, LuRotateCcw, LuBookOpen } from 'react-icons/lu'
-import { useBox, useStage, Round, Pill, Pic, Top, Ear, useSay, SayCard, Burst, Rainfall, AstroButton, useLater, Dots, TalkingFriend, useSess } from './ui.jsx'
+import { useBox, useStage, Round, Pill, Pic, Top, Ear, useSay, SayCard, Burst, Rainfall, AstroButton, useLater, Dots, TalkingFriend, useSess, sz } from './ui.jsx'
 import { Scene } from './scene.jsx'
 import { Board, Place, Help } from './games.jsx'
 import { LiveAstro } from './astro.jsx'
@@ -95,7 +95,7 @@ export function Riddles({ onHome, onDone, n = 5 }) {
   useEffect(() => { const t = setTimeout(hear, 600); return () => clearTimeout(t) }, [i])
   const say = useSay({ item: ok ? wordItem(q.w[0]) : null, again: i, on: ok && !open, onTry: () => { setOpen(true); sfx('spark'); wait(() => { setOpen(false); setOk(false); setNo([]); if (i + 1 >= Q.length) { sfx('win'); wait(onDone || onHome, 1100) } else setI(i + 1) }, 1700) } })
   return <Board bg="room" fl={['night']} onHome={onHome} n={Q.length} at={i + (open ? 1 : 0)} say={say} className="riddles" foot={ok ? null : <div className="trio">{q.s.map(o => { const w = word(o); return <button type="button" key={o} className={'bigcard popin' + (no.includes(o) ? ' no' : '')} aria-label={w.t} onClick={() => { if (o === q.o[0]) { sfx('good'); setOk(true) } else { sfx('oops'); setNo([...no, o]) } }}><Pic p={w.p} s={8} /></button> })}</div>}>
-    <div className="riddlebox"><button type="button" className="ask" onClick={hear}><span className="astro"><LiveAstro mood={ok ? 'happy' : 'think'} talk={undefined} /></span><span className="speech big"><span>{tx(q.t)} What am I?</span><LuVolume2 className="spk" size="calc(var(--u) * 2.6)" strokeWidth={3} /></span></button><div className={'gift' + (open ? ' open' : '')}>{open ? <><Pic p={q.w[0].p} s={16} className="popin big" /><Burst go={i + 1} n={20} /></> : <Pic p="wrapped-gift" s={13} className={ok ? 'shake' : 'bob'} />}</div></div>
+    <div className="riddlebox"><button type="button" className="ask" onClick={hear}><span className="astro"><LiveAstro mood={ok ? 'happy' : 'think'} talk={undefined} /></span><span className="speech big"><span>{tx(q.t)} What am I?</span><LuVolume2 className="spk" style={sz(2.6)} strokeWidth={3} /></span></button><div className={'gift' + (open ? ' open' : '')}>{open ? <><Pic p={q.w[0].p} s={16} className="popin big" /><Burst go={i + 1} n={20} /></> : <Pic p="wrapped-gift" s={13} className={ok ? 'shake' : 'bob'} />}</div></div>
   </Board>
 }
 
@@ -118,7 +118,7 @@ export function PictureTalk({ onHome, onDone }) {
   useEffect(() => { const k = setTimeout(hear, 700); return () => clearTimeout(k) }, [i, t])
   const say = useSay({ item: hot ? { kind: 'sent', key: 'pt' + t + i, t: q.t, p: [], a: [q.a] } : null, on: !!hot, onTry: () => { sfx('spark'); wait(() => { setHot(null); setNo(0); if (i + 1 >= S.q.length) { sfx('win'); wait(onDone || onHome, 900) } else setI(i + 1) }, 1100) } })
   return <div className="screen talk"><div className="talkscene" ref={box}>{b ? <Scene sc={S.sc} W={b.w} H={b.h} hot={hot || (no > 1 ? q.p : null)} onTap={a => { if (hot) return; if (a === q.p) { sfx('good'); setHot(a) } else { sfx('oops'); setNo(no + 1) } }} /> : null}</div><Top onHome={onHome} n={S.q.length} at={i} />
-    <footer className="foot">{hot ? <><SayCard say={say} small /><Ear say={say} s={9.6} /></> : <button type="button" className="ask" onClick={hear}><span className="astro"><LiveAstro mood="point" /></span><span className="speech big"><span>{q.q}</span><LuVolume2 className="spk" size="calc(var(--u) * 2.6)" strokeWidth={3} /></span></button>}</footer></div>
+    <footer className="foot">{hot ? <><SayCard say={say} small /><Ear say={say} s={9.6} /></> : <button type="button" className="ask" onClick={hear}><span className="astro"><LiveAstro mood="point" /></span><span className="speech big"><span>{q.q}</span><LuVolume2 className="spk" style={sz(2.6)} strokeWidth={3} /></span></button>}</footer></div>
 }
 
 /* ── Letters: hear the sound, say the words, say the sentences ── */
@@ -134,6 +134,6 @@ function LetterPage({ k, onHome, onNext }) {
   const x = LETTERS.find(q => q.id === k), list = useMemo(() => [{ kind: 'sound', key: 'L' + k, t: x.g, p: [], a: [x.snd] }, ...x.w.map(w => Array.isArray(w) ? { kind: 'word', key: 'l' + w[0], t: w[0], p: [w[2]], a: [w[1]] } : wordItem(word(w))), ...x.s.map((s, i) => ({ kind: 'sent', key: 'ls' + k + i, t: tx(s.t), p: s.p, a: [s.a] }))], [k]), [i, setI] = useState(0), wait = useLater(), [got, setGot] = useState(false), it = list[i]
   const say = useSay({ item: it, again: i, on: !got, onTry: () => { sfx('good'); setGot(true) } }), go = d => { Talk.stop(); setGot(false); sfx('flip'); const q = i + d; if (q >= list.length) { sfx('spark'); onNext() } else setI(Math.max(0, q)) }
   return <Board bg="school" onHome={onHome} n={list.length} at={i} say={say} className="letterpage" foot={<><SayCard say={say} /><div className="earpair"><Round c="white" s={6.4} icon={LuArrowLeft} label="Back" dis={!i} snd={null} onClick={() => go(-1)} /><Ear say={say} s={9.6} /><Round c="sun" s={7.6} icon={LuArrowRight} label="Next" className={got ? 'pulse' : ''} snd={null} onClick={() => go(1)} /></div></>}>
-    <button type="button" className={'bigletter' + (i ? ' tucked' : '')} aria-label={'Hear the sound of ' + x.g} onClick={() => { wake(); Talk.play(x.snd) }}><b>{x.g}</b><LuVolume2 size="calc(var(--u) * 3)" strokeWidth={3} /></button><Burst go={got ? i + 1 : 0} />
+    <button type="button" className={'bigletter' + (i ? ' tucked' : '')} aria-label={'Hear the sound of ' + x.g} onClick={() => { wake(); Talk.play(x.snd) }}><b>{x.g}</b><LuVolume2 style={sz(3)} strokeWidth={3} /></button><Burst go={got ? i + 1 : 0} />
   </Board>
 }
